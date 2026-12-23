@@ -6,23 +6,61 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/airbnb/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L781) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L1)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Soft image cards, a pill search bar and a warm accent put photos and search context together.
+> **A weekend away**
+>
+> Plan two nights near the lake and check the total against the location.
 
-The main task comes first. **Trip details** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Map view` → `Pin 12 selected`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+May 08 – 10
+2 guests
+Return to list
+Hill house
+Hill house · $280 total
+Saved · #12
+Pin 12
+Pin 12 selected · $280
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airbnb-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/airbnb/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L1)
 
 [![Airbnb · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design.png)
 
+**Visual reference · 视觉参考**　Soft image cards, a pill search bar and a warm accent put photos and search context together.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/airbnb/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L1)
+Give both listings the same nightly price basis. Keep the stay total, dates and selected pin together when moving to the map. 两晚总价旁可切换均价，打开地图后保留日期、人数、选中房源和总价。
 
 **UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`
 
-Give both listings the same nightly price basis. Keep the stay total, dates and selected pin together when moving to the map. 两晚总价旁可切换均价，打开地图后保留日期、人数、选中房源和总价。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Totals only
+2 nights · May 08–10
+May 08 – 10
+2 guests
+Map view
+Hill house
+Hill house · $280 total · $140 / night
+Saved · #12
+Sunrise loft
+Sunrise loft · $320 total · $160 / night
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airbnb-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/airbnb/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L1)
 
 [![Airbnb · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design-ux.png)
 
@@ -30,11 +68,9 @@ Give both listings the same nightly price basis. Keep the stay total, dates and 
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#airbnb`
 
-`Map view` → `Pin 12 selected`
+Choose a version and reset before each action. Open **Trip details** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +84,7 @@ Keep dates and guests visible above results. Link a saved card to its map marker
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/airbnb.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/airbnb.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L781) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 ---
 

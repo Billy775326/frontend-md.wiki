@@ -35,7 +35,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Give wheel sizes a shared unit switch above the comparison. Preserve the powertrain and both trims across filtering.
 
-**UX.md**　`Use millimetres` → `457.2 mm`　·　Undo / 返回　`Use inches`
+**Base example · 基础示例**　`Differences only` → `1 difference`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bmw-design.png)
+
+**UX.md**　`Use millimetres` → `457.2 mm`　·　Undo / 返回　`Use inches`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bmw-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -44,9 +46,7 @@ Give wheel sizes a shared unit switch above the comparison. Preserve the powertr
 <details>
 <summary>Try both pages · 试一试　Differences only</summary>
 
-`Differences only` → `1 difference`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Vehicle guide**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Vehicle guide**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L1)
 
@@ -62,7 +62,9 @@ Give wheel sizes a shared unit switch above the comparison. Preserve the powertr
 
 Scrub between sectors using the numbered controls. Put elapsed time beside the selected interval so a driver need not subtract timestamps.
 
-**UX.md**　`Show splits` → `34 seconds`　·　Undo / 返回　`Hide splits`
+**Base example · 基础示例**　`Sector 2` → `00:34 — 01:02`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bmw-m-design.png)
+
+**UX.md**　`Show splits` → `34 seconds`　·　Undo / 返回　`Hide splits`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bmw-m-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -71,9 +73,7 @@ Scrub between sectors using the numbered controls. Put elapsed time beside the s
 <details>
 <summary>Try both pages · 试一试　Sector 2</summary>
 
-`Sector 2` → `00:34 — 01:02`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L15)
 
@@ -89,7 +89,9 @@ Scrub between sectors using the numbered controls. Put elapsed time beside the s
 
 Expose a numbered inspection key outside the photograph. Retain the camera number when moving between the silhouette and wheel.
 
-**UX.md**　`Show inspection key` → `01 · Front alloy`　·　Undo / 返回　`Hide key`
+**Base example · 基础示例**　`Inspect wheel` → `Detail 01`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bugatti-design.png)
+
+**UX.md**　`Show inspection key` → `01 · Front alloy`　·　Undo / 返回　`Hide key`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bugatti-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -98,9 +100,7 @@ Expose a numbered inspection key outside the photograph. Retain the camera numbe
 <details>
 <summary>Try both pages · 试一试　Inspect wheel</summary>
 
-`Inspect wheel` → `Detail 01`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Design notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Design notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L34)
 
@@ -116,7 +116,9 @@ Expose a numbered inspection key outside the photograph. Retain the camera numbe
 
 Let readers replace film with a chronological text index. Follow the selected season without starting playback.
 
-**UX.md**　`Text archive` → `Season index`　·　Undo / 返回　`Show film still`
+**Base example · 基础示例**　`1984 season` → `Monza · 1984`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design.png)
+
+**UX.md**　`Text archive` → `Season index`　·　Undo / 返回　`Show film still`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -125,9 +127,7 @@ Let readers replace film with a chronological text index. Follow the selected se
 <details>
 <summary>Try both pages · 试一试　1984 season</summary>
 
-`1984 season` → `Monza · 1984`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Archive notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Archive notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L50)
 
@@ -143,7 +143,9 @@ Let readers replace film with a chronological text index. Follow the selected se
 
 Put both finishes under the same studio light for comparison. Leave the selection and camera independent of comparison mode.
 
-**UX.md**　`Compare paints` → `Fixed lighting`　·　Undo / 返回　`Single car`
+**Base example · 基础示例**　`Glacier blue` → `Blue selected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/lamborghini-design.png)
+
+**UX.md**　`Compare paints` → `Fixed lighting`　·　Undo / 返回　`Single car`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/lamborghini-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -152,9 +154,7 @@ Put both finishes under the same studio light for comparison. Leave the selectio
 <details>
 <summary>Try both pages · 试一试　Glacier blue</summary>
 
-`Glacier blue` → `Blue selected`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Finish guide**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Finish guide**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L74)
 
@@ -170,7 +170,9 @@ Put both finishes under the same studio light for comparison. Leave the selectio
 
 Show the conflicting wheel sets before the replacement prompt. Mark the installed set explicitly and let cancellation preserve it.
 
-**UX.md**　`Compare wheel sets` → `Sport · Installed`　·　Undo / 返回　`Hide comparison`
+**Base example · 基础示例**　`Choose touring` → `Replace sport wheels?`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/renault-design.png)
+
+**UX.md**　`Compare wheel sets` → `Sport · Installed`　·　Undo / 返回　`Hide comparison`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/renault-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -179,9 +181,7 @@ Show the conflicting wheel sets before the replacement prompt. Mark the installe
 <details>
 <summary>Try both pages · 试一试　Choose touring</summary>
 
-`Choose touring` → `Replace sport wheels?`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Package details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Package details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L92)
 
@@ -197,7 +197,9 @@ Show the conflicting wheel sets before the replacement prompt. Mark the installe
 
 Keep a compact build receipt within reach of the paint step. Refresh only the changed finish on confirmation and retain seating and range.
 
-**UX.md**　`Review selections` → `Cabin · Five seats`　·　Undo / 返回　`Close receipt`
+**Base example · 基础示例**　`Edit finish` → `Finish options`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/tesla-design.png)
+
+**UX.md**　`Review selections` → `Cabin · Five seats`　·　Undo / 返回　`Close receipt`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/tesla-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -206,9 +208,7 @@ Keep a compact build receipt within reach of the paint step. Refresh only the ch
 <details>
 <summary>Try both pages · 试一试　Edit finish</summary>
 
-`Edit finish` → `Finish options`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Configuration**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Configuration**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L115)
 

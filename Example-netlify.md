@@ -6,23 +6,55 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/netlify/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L413) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L120)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Large rounded white stages frame content, with cyan reserved for the strongest action.
+> **Site previews**
+>
+> Review a saved edition while a new build completes.
 
-The main task comes first. **Build context** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Finish newer build` → `Build 42 ready`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Edition 41
+Pinned · Build 41
+Field notes
+Build 42 ready · Your preview stays on 41.
+Replay build
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/netlify-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/netlify/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L120)
 
 [![Netlify · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png)
 
+**Visual reference · 视觉参考**　Large rounded white stages frame content, with cyan reserved for the strongest action.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/netlify/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L148)
+Record review notes against build 41. A newer build may announce readiness but must never inherit a draft for the older preview. 验收意见绑定固定的构建 41，新构建就绪时不迁移草稿。
 
 **UX.md**　`Annotate build 41` → `Review for #41`　·　Undo / 返回　`Hide review note`
 
-Record review notes against build 41. A newer build may announce readiness but must never inherit a draft for the older preview. 验收意见绑定固定的构建 41，新构建就绪时不迁移草稿。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Edition 41
+Pinned · Build 41
+Field notes
+Finish newer build
+Hide review note
+Review for #41 ·
+Local draft · Edition 41
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/netlify-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/netlify/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L148)
 
 [![Netlify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)
 
@@ -30,11 +62,9 @@ Record review notes against build 41. A newer build may announce readiness but m
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#netlify`
 
-`Finish newer build` → `Build 42 ready`
+Choose a version and reset before each action. Open **Build context** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Annotate build 41` → `Review for #41`　·　Undo / 返回　`Hide review note`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Build context**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Build context**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +78,7 @@ Show a preview and its build status together. Open the selected preview in a sep
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/netlify.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/netlify.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L413) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 ---
 

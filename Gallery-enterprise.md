@@ -31,7 +31,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft.
 
-**UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`
+**Base example · 基础示例**　`Start inquiry` → `Inquiry draft`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design.png)
+
+**UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -40,9 +42,7 @@ Carry the selected service path into the inquiry. Let the visitor reopen the rou
 <details>
 <summary>Try both pages · 试一试　Start inquiry</summary>
 
-`Start inquiry` → `Inquiry draft`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Engagement**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Engagement**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L1)
 
@@ -58,7 +58,9 @@ Carry the selected service path into the inquiry. Let the visitor reopen the rou
 
 Pair the numbered exhibit with its sample base. Convert shares to counts without detaching the data from the quarter and report.
 
-**UX.md**　`Show team counts` → `48 hybrid teams`　·　Undo / 返回　`Hide counts`
+**Base example · 基础示例**　`View exhibit data` → `Survey responses`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mckinsey-design.png)
+
+**UX.md**　`Show team counts` → `48 hybrid teams`　·　Undo / 返回　`Hide counts`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mckinsey-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -67,9 +69,7 @@ Pair the numbered exhibit with its sample base. Convert shares to counts without
 <details>
 <summary>Try both pages · 试一试　View exhibit data</summary>
 
-`View exhibit data` → `Survey responses`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Methodology**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Methodology**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L11)
 
@@ -85,7 +85,9 @@ Pair the numbered exhibit with its sample base. Convert shares to counts without
 
 Prepare an evidence summary tied to the case number. Update the handoff owner independently of the two original scan events.
 
-**UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`
+**Base example · 基础示例**　`Assign to operations` → `Owner · Operations`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/palantir-design.png)
+
+**UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/palantir-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -94,9 +96,7 @@ Prepare an evidence summary tied to the case number. Update the handoff owner in
 <details>
 <summary>Try both pages · 试一试　Assign to operations</summary>
 
-`Assign to operations` → `Owner · Operations`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Shipment**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Shipment**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L26)
 

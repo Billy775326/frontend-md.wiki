@@ -6,23 +6,54 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/spotify/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L933) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L163)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Album artwork supplies color within layered near-black surfaces.
+> **Up next**
+>
+> Arrange the next two tracks without restarting the current song.
 
-The main task comes first. **Session** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Move Echo to next` → `Next · Echo`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Orbit
+Orbit · 01:12
+Play queue
+Next · Echo
+03 Iris
+Undo reorder
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spotify-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/spotify/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L163)
 
 [![Spotify · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png)
 
+**Visual reference · 视觉参考**　Album artwork supplies color within layered near-black surfaces.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spotify/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L193)
+Use a compact now-playing view while rearranging the queue. Preserve the playhead and cover identity throughout an undo. 折叠封面后仍保留当前曲目与进度，重排或撤销只更新接下来播放的歌曲。
 
 **UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`
 
-Use a compact now-playing view while rearranging the queue. Preserve the playhead and cover identity throughout an undo. 折叠封面后仍保留当前曲目与进度，重排或撤销只更新接下来播放的歌曲。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Expand cover
+Now playing · Orbit · 01:12
+Next · Iris
+03 · Echo
+Move Echo to next
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spotify-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spotify/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L193)
 
 [![Spotify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png)
 
@@ -30,11 +61,9 @@ Use a compact now-playing view while rearranging the queue. Preserve the playhea
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#spotify`
 
-`Move Echo to next` → `Next · Echo`
+Choose a version and reset before each action. Open **Session** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +77,7 @@ Keep the current track and transport fixed while reordering upcoming tracks. Off
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/spotify.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/spotify.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L933) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 ---
 

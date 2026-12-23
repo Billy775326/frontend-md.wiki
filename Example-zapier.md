@@ -6,23 +6,64 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/zapier/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L605) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L204)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Warm cream sections and coffee-colored text make a sequence easy to divide into readable steps.
+> **New lead automation**
+>
+> Map a lead from an incoming form to the contact directory.
 
-The main task comes first. **Workflow settings** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Change source field` → `Retest required`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+01 · Source
+Work email
+Customer form
+02 · Map contact
+Retest required
+Preview out of date
+03 · Notify
+Paused
+Restore tested mapping
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/zapier-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/zapier/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L204)
 
 [![Zapier · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/zapier-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/zapier-design.png)
 
+**Visual reference · 视觉参考**　Warm cream sections and coffee-colored text make a sequence easy to divide into readable steps.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/zapier/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L252)
+Follow the source field through the mapping before notifying. Mark stale downstream steps and suspend notification until the new mapping passes. 沿来源字段查看受影响步骤，改字段后旧测试失效，通知等待重测。
 
 **UX.md**　`Trace dependencies` → `Email → Map`　·　Undo / 返回　`Hide dependency path`
 
-Follow the source field through the mapping before notifying. Mark stale downstream steps and suspend notification until the new mapping passes. 沿来源字段查看受影响步骤，改字段后旧测试失效，通知等待重测。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Hide dependency path
+Customer form
+Email → Map [passed] → Notify [ready]
+01 · Source
+Email
+Customer form
+02 · Map contact
+Test passed
+Valid sample
+03 · Notify
+Ready
+Change source field
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/zapier-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/zapier/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L252)
 
 [![Zapier · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/zapier-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/zapier-design-ux.png)
 
@@ -30,11 +71,9 @@ Follow the source field through the mapping before notifying. Mark stale downstr
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#zapier`
 
-`Change source field` → `Retest required`
+Choose a version and reset before each action. Open **Workflow settings** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Trace dependencies` → `Email → Map`　·　Undo / 返回　`Hide dependency path`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +87,7 @@ Show a sample input, mapping and test result in the selected step. Mark dependen
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/zapier.md) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/zapier.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L605) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work)
 
 ---
 

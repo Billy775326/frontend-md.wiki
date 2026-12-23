@@ -6,23 +6,63 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/sentry/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L461) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L186)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Midnight violet and sharp lime create a strong focal contrast.
+> **Error triage**
+>
+> Prioritize failures by how many people they affect.
 
-The main task comes first. **Tracking window** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Sort by users` → `Most users first`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Sort by events
+Most users first
+Group | Events | Users
+Upload | 53 | 42
+Login | 420 | 6
+Selected: Login
+  auth.ts:87  Session expired
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sentry-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/sentry/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L186)
 
 [![Sentry · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png)
 
+**Visual reference · 视觉参考**　Midnight violet and sharp lime create a strong focal contrast.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sentry/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L243)
+Compare frequency against reach on separate scales. Keep the active stack tied to Login even if Upload moves to the first row. 分别标出高频故障和受影响人数最多的故障，改排序时保留登录异常堆栈。
 
 **UX.md**　`Compare impact` → `Widest reach`　·　Undo / 返回　`Close impact`
 
-Compare frequency against reach on separate scales. Keep the active stack tied to Login even if Upload moves to the first row. 分别标出高频故障和受影响人数最多的故障，改排序时保留登录异常堆栈。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Close impact
+Peak by metric
+Most frequent
+Login · 420 events
+Widest reach
+Upload · 42 users
+Sort by users
+Most events first
+Group | Events | Users
+Login | 420 | 6
+Upload | 53 | 42
+Selected: Login
+  auth.ts:87  Session expired
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sentry-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sentry/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L243)
 
 [![Sentry · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png)
 
@@ -30,11 +70,9 @@ Compare frequency against reach on separate scales. Keep the active stack tied t
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#sentry`
 
-`Sort by users` → `Most users first`
+Choose a version and reset before each action. Open **Tracking window** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Compare impact` → `Widest reach`　·　Undo / 返回　`Close impact`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Tracking window**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Tracking window**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +86,7 @@ Use emphasis for the active error group. Keep affected users and event counts in
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/sentry.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/sentry.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L461) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 ---
 

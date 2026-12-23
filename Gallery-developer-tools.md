@@ -46,7 +46,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Compare the active timeout against the approved revision, with the target branch above the diff. Invalidate approval if the inspected value changes.
 
-**UX.md**　`Compare approved value` → `Approved baseline · 45`　·　Undo / 返回　`Close comparison`
+**Base example · 基础示例**　`Load new revision` → `Approval required`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bitbucket-design.png)
+
+**UX.md**　`Compare approved value` → `Approved baseline · 45`　·　Undo / 返回　`Close comparison`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bitbucket-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -55,9 +57,7 @@ Compare the active timeout against the approved revision, with the target branch
 <details>
 <summary>Try both pages · 试一试　Load new revision</summary>
 
-`Load new revision` → `Approval required`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Change details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Change details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L1)
 
@@ -73,7 +73,9 @@ Compare the active timeout against the approved revision, with the target branch
 
 Make the unit edit independently rejectable. Recompute pending edits per hunk so accepting a size change cannot silently change the unit.
 
-**UX.md**　`Reject unit change` → `Unit retained`　·　Undo / 返回　`Reopen unit suggestion`
+**Base example · 基础示例**　`Accept first change` → `1 remaining`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cursor-design.png)
+
+**UX.md**　`Reject unit change` → `Unit retained`　·　Undo / 返回　`Reopen unit suggestion`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cursor-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -82,9 +84,7 @@ Make the unit edit independently rejectable. Recompute pending edits per hunk so
 <details>
 <summary>Try both pages · 试一试　Accept first change</summary>
 
-`Accept first change` → `1 remaining`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **File outline**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **File outline**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L16)
 
@@ -100,7 +100,9 @@ Make the unit edit independently rejectable. Recompute pending edits per hunk so
 
 Derive a tester handoff from the active build. Always include platform and channel with the link to prevent cross-device mixups.
 
-**UX.md**　`Prepare tester note` → `Internal · iOS`　·　Undo / 返回　`Discard note`
+**Base example · 基础示例**　`Android` → `Build A-28`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/expo-design.png)
+
+**UX.md**　`Prepare tester note` → `Internal · iOS`　·　Undo / 返回　`Discard note`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/expo-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -109,9 +111,7 @@ Derive a tester handoff from the active build. Always include platform and chann
 <details>
 <summary>Try both pages · 试一试　Android</summary>
 
-`Android` → `Build A-28`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L35)
 
@@ -127,7 +127,9 @@ Derive a tester handoff from the active build. Always include platform and chann
 
 Keep the parent question in the timeline when jumping to the last reply. Unfold only this thread and mark the destination.
 
-**UX.md**　`Jump to Jo` → `Linked reply`　·　Undo / 返回　`Return to thread`
+**Base example · 基础示例**　`Reveal 2 replies` → `Comment 18`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/github-design.png)
+
+**UX.md**　`Jump to Jo` → `Linked reply`　·　Undo / 返回　`Return to thread`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/github-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -136,9 +138,7 @@ Keep the parent question in the timeline when jumping to the last reply. Unfold 
 <details>
 <summary>Try both pages · 试一试　Reveal 2 replies</summary>
 
-`Reveal 2 replies` → `Comment 18`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Issue details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Issue details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L55)
 
@@ -154,7 +154,9 @@ Keep the parent question in the timeline when jumping to the last reply. Unfold 
 
 Trace the two blocked jobs back to Tests before retry. Explicitly exclude the successful build from the proposed run.
 
-**UX.md**　`Trace blockers` → `Tests → Docs`　·　Undo / 返回　`Hide dependencies`
+**Base example · 基础示例**　`Preview retry` → `3 jobs in scope`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitlab-design.png)
+
+**UX.md**　`Trace blockers` → `Tests → Docs`　·　Undo / 返回　`Hide dependencies`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitlab-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -163,9 +165,7 @@ Trace the two blocked jobs back to Tests before retry. Explicitly exclude the su
 <details>
 <summary>Try both pages · 试一试　Preview retry</summary>
 
-`Preview retry` → `3 jobs in scope`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Pipeline details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Pipeline details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L75)
 
@@ -181,7 +181,9 @@ Trace the two blocked jobs back to Tests before retry. Explicitly exclude the su
 
 Bookmark the failed line independently of the latest output. Preserve line numbers when switching between the error and the tail.
 
-**UX.md**　`Pin failure` → `082 · missing sample.csv`　·　Undo / 返回　`Remove bookmark`
+**Base example · 基础示例**　`Jump to error` → `Line 082`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jenkins-design.png)
+
+**UX.md**　`Pin failure` → `082 · missing sample.csv`　·　Undo / 返回　`Remove bookmark`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jenkins-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -190,9 +192,7 @@ Bookmark the failed line independently of the latest output. Preserve line numbe
 <details>
 <summary>Try both pages · 试一试　Jump to error</summary>
 
-`Jump to error` → `Line 082`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Build metadata**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Build metadata**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L86)
 
@@ -208,7 +208,9 @@ Bookmark the failed line independently of the latest output. Preserve line numbe
 
 Let the author inspect the plan in a quiet reading view before generating. Keep the sample separate from the editable personal brief.
 
-**UX.md**　`Review outline` → `1 · Reading list`　·　Undo / 返回　`Return to editing`
+**Base example · 基础示例**　`Try a sample` → `Sample outline`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/lovable-design.png)
+
+**UX.md**　`Review outline` → `1 · Reading list`　·　Undo / 返回　`Return to editing`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/lovable-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -217,9 +219,7 @@ Let the author inspect the plan in a quiet reading view before generating. Keep 
 <details>
 <summary>Try both pages · 试一试　Try a sample</summary>
 
-`Try a sample` → `Sample outline`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Project notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Project notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L96)
 
@@ -235,7 +235,9 @@ Let the author inspect the plan in a quiet reading view before generating. Keep 
 
 Build a single install list from compatible modules. Switching to version 4 must remove the legacy chart from the command and explain why.
 
-**UX.md**　`Prepare compatible install` → `image-tools legacy-charts`　·　Undo / 返回　`Close install list`
+**Base example · 基础示例**　`Nuxt 4` → `Needs version 3`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nuxt-design.png)
+
+**UX.md**　`Prepare compatible install` → `image-tools legacy-charts`　·　Undo / 返回　`Close install list`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nuxt-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -244,9 +246,7 @@ Build a single install list from compatible modules. Switching to version 4 must
 <details>
 <summary>Try both pages · 试一试　Nuxt 4</summary>
 
-`Nuxt 4` → `Needs version 3`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Project setup**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Project setup**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L116)
 
@@ -262,7 +262,9 @@ Build a single install list from compatible modules. Switching to version 4 must
 
 Resolve the ambiguous query before running a command. Let the calculator preview replace the calendar result without opening either application.
 
-**UX.md**　`Preview calculator` → `Calculator · Local`　·　Undo / 返回　`Back to matches`
+**Base example · 基础示例**　`Open calendar` → `Calendar opened`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/raycast-design.png)
+
+**UX.md**　`Preview calculator` → `Calculator · Local`　·　Undo / 返回　`Back to matches`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/raycast-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -271,9 +273,7 @@ Resolve the ambiguous query before running a command. Let the calculator preview
 <details>
 <summary>Try both pages · 试一试　Open calendar</summary>
 
-`Open calendar` → `Calendar opened`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Command details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Command details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L127)
 
@@ -289,7 +289,9 @@ Resolve the ambiguous query before running a command. Let the calculator preview
 
 Keep the workspace identity next to a first-run log. On retry append the recovered port so a failed launch cannot look like a lost workspace.
 
-**UX.md**　`Show launch history` → `Attempt 1`　·　Undo / 返回　`Hide history`
+**Base example · 基础示例**　`Retry first run` → `Running on port 3000`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replit-design.png)
+
+**UX.md**　`Show launch history` → `Attempt 1`　·　Undo / 返回　`Hide history`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replit-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -298,9 +300,7 @@ Keep the workspace identity next to a first-run log. On retry append the recover
 <details>
 <summary>Try both pages · 试一试　Retry first run</summary>
 
-`Retry first run` → `Running on port 3000`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Environment**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Environment**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L147)
 
@@ -316,7 +316,9 @@ Keep the workspace identity next to a first-run log. On retry append the recover
 
 Inspect the proposed city mapping by record. Line up both address values and keep the name column stable for verification.
 
-**UX.md**　`Compare city fields` → `Paris → Lyon`　·　Undo / 返回　`Show mapped table`
+**Base example · 基础示例**　`Billing city` → `Lyon`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/retool-design.png)
+
+**UX.md**　`Compare city fields` → `Paris → Lyon`　·　Undo / 返回　`Show mapped table`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/retool-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -325,9 +327,7 @@ Inspect the proposed city mapping by record. Line up both address values and kee
 <details>
 <summary>Try both pages · 试一试　Billing city</summary>
 
-`Billing city` → `Lyon`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Schema**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Schema**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L163)
 
@@ -343,7 +343,9 @@ Inspect the proposed city mapping by record. Line up both address values and kee
 
 Change the canvas width independently of upload state. Encode both in the share query, including when reproducing the error.
 
-**UX.md**　`Use 640 px canvas` → `w=640`　·　Undo / 返回　`Use 360 px canvas`
+**Base example · 基础示例**　`Error variant` → `Retry upload`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/storybook-design.png)
+
+**UX.md**　`Use 640 px canvas` → `w=640`　·　Undo / 返回　`Use 360 px canvas`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/storybook-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -352,9 +354,7 @@ Change the canvas width independently of upload state. Encode both in the share 
 <details>
 <summary>Try both pages · 试一试　Error variant</summary>
 
-`Error variant` → `Retry upload`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Component notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Component notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L186)
 
@@ -370,7 +370,9 @@ Change the canvas width independently of upload state. Encode both in the share 
 
 Expose the archived message in All mail even when the current invoice list is empty. Undo must restore its unread place.
 
-**UX.md**　`Check All mail` → `All mail · North Studio`　·　Undo / 返回　`Back to invoices`
+**Base example · 基础示例**　`Archive` → `No invoices left`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/superhuman-design.png)
+
+**UX.md**　`Check All mail` → `All mail · North Studio`　·　Undo / 返回　`Back to invoices`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/superhuman-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -379,9 +381,7 @@ Expose the archived message in All mail even when the current invoice list is em
 <details>
 <summary>Try both pages · 试一试　Archive</summary>
 
-`Archive` → `No invoices left`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L204)
 
@@ -397,7 +397,9 @@ Expose the archived message in All mail even when the current invoice list is em
 
 Allow the greeting exercise to load its own starting value without touching the counter. Reverse that action to recover the learner’s text.
 
-**UX.md**　`Preview default greeting` → `Starter · Good morning`　·　Undo / 返回　`Recover my greeting`
+**Base example · 基础示例**　`Reset counter` → `Count · 0`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/svelte-design.png)
+
+**UX.md**　`Preview default greeting` → `Starter · Good morning`　·　Undo / 返回　`Recover my greeting`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/svelte-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -406,9 +408,7 @@ Allow the greeting exercise to load its own starting value without touching the 
 <details>
 <summary>Try both pages · 试一试　Reset counter</summary>
 
-`Reset counter` → `Count · 0`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Lesson plan**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Lesson plan**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L219)
 
@@ -424,7 +424,9 @@ Allow the greeting exercise to load its own starting value without touching the 
 
 Show a breakpoint ruler with the active utility. Moving the specimen across md must change both the rule and column count.
 
-**UX.md**　`Measure breakpoint` → `408 px below md`　·　Undo / 返回　`Hide measurements`
+**Base example · 基础示例**　`Wide · 840 px` → `Three columns`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/tailwindcss-design.png)
+
+**UX.md**　`Measure breakpoint` → `408 px below md`　·　Undo / 返回　`Hide measurements`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/tailwindcss-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -433,9 +435,7 @@ Show a breakpoint ruler with the active utility. Moving the specimen across md m
 <details>
 <summary>Try both pages · 试一试　Wide · 840 px</summary>
 
-`Wide · 840 px` → `Three columns`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Style rules**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Style rules**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L230)
 
@@ -451,7 +451,9 @@ Show a breakpoint ruler with the active utility. Moving the specimen across md m
 
 Compare preview and production identifiers before requesting promotion. Keep the live target explicit even while inspecting a previous build.
 
-**UX.md**　`Compare environments` → `Live · a15d`　·　Undo / 返回　`Close environment diff`
+**Base example · 基础示例**　`Inspect previous` → `Commit 71cb`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vercel-design.png)
+
+**UX.md**　`Compare environments` → `Live · a15d`　·　Undo / 返回　`Close environment diff`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vercel-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -460,9 +462,7 @@ Compare preview and production identifiers before requesting promotion. Keep the
 <details>
 <summary>Try both pages · 试一试　Inspect previous</summary>
 
-`Inspect previous` → `Commit 71cb`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Project details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Project details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L245)
 
@@ -478,7 +478,9 @@ Compare preview and production identifiers before requesting promotion. Keep the
 
 Normalize each build stage against total build time. Let developers inspect the longest stage without losing the relative cost.
 
-**UX.md**　`Show time shares` → `76.4%`　·　Undo / 返回　`Use durations`
+**Base example · 基础示例**　`Inspect transform` → `plugin: styles`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vite-design.png)
+
+**UX.md**　`Show time shares` → `76.4%`　·　Undo / 返回　`Use durations`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vite-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -487,9 +489,7 @@ Normalize each build stage against total build time. Let developers inspect the 
 <details>
 <summary>Try both pages · 试一试　Inspect transform</summary>
 
-`Inspect transform` → `plugin: styles`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Build inputs**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Build inputs**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L260)
 
@@ -505,7 +505,9 @@ Normalize each build stage against total build time. Let developers inspect the 
 
 Show a working-directory diff beside the recalled command. Keep the current path visible while the user edits, with execution separate.
 
-**UX.md**　`Compare folders` → `Directory changed`　·　Undo / 返回　`Hide folder diff`
+**Base example · 基础示例**　`Recall command` → `Awaiting review`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/warp-design.png)
+
+**UX.md**　`Compare folders` → `Directory changed`　·　Undo / 返回　`Hide folder diff`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/warp-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -514,9 +516,7 @@ Show a working-directory diff beside the recalled command. Keep the current path
 <details>
 <summary>Try both pages · 试一试　Recall command</summary>
 
-`Recall command` → `Awaiting review`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Session details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Session details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L283)
 

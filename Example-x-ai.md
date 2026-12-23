@@ -6,23 +6,57 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/x.ai/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L189) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L278)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Outlined light pills sit on near-black pages with sparse dusk accents and geometric headings.
+> **Model releases**
+>
+> Review the output format before updating a client integration.
 
-The main task comes first. **Migration notes** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`v2.1` → `March 18`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+v2.0
+v2.1
+March 18 · Stable
+Structured replies
+The response now includes a typed result. Check clients that expect plain text.
+{"result":{"text":"hello"}}
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/x.ai-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/x.ai/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L278)
 
 [![xAI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/x.ai-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/x.ai-design.png)
 
+**Visual reference · 视觉参考**　Outlined light pills sit on near-black pages with sparse dusk accents and geometric headings.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/x.ai/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L411)
+Put a parser check directly below the response sample. Re-evaluate the same string client on each release so a breaking shape is easy to spot. 切换版本时拿同一旧客户端检查返回值，指出从字符串变成对象的具体影响。
 
 **UX.md**　`Test string client` → `String accepted`　·　Undo / 返回　`Close client check`
 
-Put a parser check directly below the response sample. Re-evaluate the same string client on each release so a breaking shape is easy to spot. 切换版本时拿同一旧客户端检查返回值，指出从字符串变成对象的具体影响。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+v2.0
+v2.1
+January 12 · Stable
+Text replies
+Response format · string
+hello
+Close client check
+String accepted
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/x.ai-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/x.ai/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L411)
 
 [![xAI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/x.ai-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/x.ai-design-ux.png)
 
@@ -30,11 +64,9 @@ Put a parser check directly below the response sample. Re-evaluate the same stri
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#x.ai`
 
-`v2.1` → `March 18`
+Choose a version and reset before each action. Open **Migration notes** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Test string client` → `String accepted`　·　Undo / 返回　`Close client check`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Migration notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Migration notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +80,7 @@ Use a version selector above a compact change summary. Put compatibility notes b
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/x.ai.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/x.ai.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L189) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 
 ---
 

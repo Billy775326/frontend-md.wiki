@@ -47,7 +47,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Follow one fixture by pitch ID through a score update. Let the reader isolate City and Park without losing the surrounding schedule.
 
-**UX.md**　`Follow pitch 02` → `Pitch 02 · 63′`　·　Undo / 返回　`All fixtures`
+**Base example · 基础示例**　`Refresh scores` → `Orchard 2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/1win-design.png)
+
+**UX.md**　`Follow pitch 02` → `Pitch 02 · 63′`　·　Undo / 返回　`All fixtures`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/1win-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -56,9 +58,7 @@ Follow one fixture by pitch ID through a score update. Let the reader isolate Ci
 <details>
 <summary>Try both pages · 试一试　Refresh scores</summary>
 
-`Refresh scores` → `Orchard 2`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Matchday**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Matchday**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L1)
 
@@ -74,7 +74,9 @@ Follow one fixture by pitch ID through a score update. Let the reader isolate Ci
 
 Let a reader mark the current bulletin before loading updates. Keep the earlier headline directly reachable as newer entries arrive.
 
-**UX.md**　`Mark 10:30` → `Marked · 10:30`　·　Undo / 返回　`Remove marker`
+**Base example · 基础示例**　`Show 3 updates` → `10:45`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/aljazeera-design.png)
+
+**UX.md**　`Mark 10:30` → `Marked · 10:30`　·　Undo / 返回　`Remove marker`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/aljazeera-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -83,9 +85,7 @@ Let a reader mark the current bulletin before loading updates. Keep the earlier 
 <details>
 <summary>Try both pages · 试一试　Show 3 updates</summary>
 
-`Show 3 updates` → `10:45`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Background**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Background**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L18)
 
@@ -101,7 +101,9 @@ Let a reader mark the current bulletin before loading updates. Keep the earlier 
 
 Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size.
 
-**UX.md**　`Compare storage` → `Twice the space`　·　Undo / 返回　`Close storage comparison`
+**Base example · 基础示例**　`512 GB` → `512 GB selected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design.png)
+
+**UX.md**　`Compare storage` → `Twice the space`　·　Undo / 返回　`Close storage comparison`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -110,9 +112,7 @@ Compare storage without repeating shared finishes and screen specifications. Kee
 <details>
 <summary>Try both pages · 试一试　512 GB</summary>
 
-`512 GB` → `512 GB selected`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Specifications**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Specifications**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L29)
 
@@ -128,7 +128,9 @@ Compare storage without repeating shared finishes and screen specifications. Kee
 
 Keep the frame and its capture settings together. Use a contact sheet to compare focal lengths without losing which camera took each shot.
 
-**UX.md**　`Compare shots` → `Coast · Air 2`　·　Undo / 返回　`Single frame`
+**Base example · 基础示例**　`Coast` → `24 mm`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dji-design.png)
+
+**UX.md**　`Compare shots` → `Coast · Air 2`　·　Undo / 返回　`Single frame`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dji-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -137,9 +139,7 @@ Keep the frame and its capture settings together. Use a contact sheet to compare
 <details>
 <summary>Try both pages · 试一试　Coast</summary>
 
-`Coast` → `24 mm`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Shoot notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Shoot notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L52)
 
@@ -155,7 +155,9 @@ Keep the frame and its capture settings together. Use a contact sheet to compare
 
 Separate test delivery from the subscriber count. Keep the full audience visibly pending after the editor receives the test.
 
-**UX.md**　`Audit recipients` → `0 of 1,208`　·　Undo / 返回　`Close audit`
+**Base example · 基础示例**　`Send test` → `Preview sent to editor`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ghost-design.png)
+
+**UX.md**　`Audit recipients` → `0 of 1,208`　·　Undo / 返回　`Close audit`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ghost-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -164,9 +166,7 @@ Separate test delivery from the subscriber count. Keep the full audience visibly
 <details>
 <summary>Try both pages · 试一试　Send test</summary>
 
-`Send test` → `Preview sent to editor`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L72)
 
@@ -182,7 +182,9 @@ Separate test delivery from the subscriber count. Keep the full audience visibly
 
 Tie the package check to model and OS together. Update the package identifier when the model changes so old downloads cannot carry over.
 
-**UX.md**　`Verify package` → `13 → 13A`　·　Undo / 返回　`Close package check`
+**Base example · 基础示例**　`Studio 14` → `Driver 14B`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/hp-design.png)
+
+**UX.md**　`Verify package` → `13 → 13A`　·　Undo / 返回　`Close package check`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/hp-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -191,9 +193,7 @@ Tie the package check to model and OS together. Update the package identifier wh
 <details>
 <summary>Try both pages · 试一试　Studio 14</summary>
 
-`Studio 14` → `Driver 14B`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L92)
 
@@ -209,7 +209,9 @@ Tie the package check to model and OS together. Update the package identifier wh
 
 Keep task names as the row entry and compare planned versus remaining work by model. Leave editing out of running rows.
 
-**UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
+**Base example · 基础示例**　`Search visibility` → `Task #2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design.png)
+
+**UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -218,9 +220,7 @@ Keep task names as the row entry and compare planned versus remaining work by mo
 <details>
 <summary>Try both pages · 试一试　Search visibility</summary>
 
-`Search visibility` → `Task #2`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L107)
 
@@ -236,7 +236,9 @@ Keep task names as the row entry and compare planned versus remaining work by mo
 
 Calculate a frame-rate gap only at matched resolution. Suspend the result while showing why a mixed-resolution ranking would mislead.
 
-**UX.md**　`Calculate FPS gap` → `9 fps`　·　Undo / 返回　`Hide gap`
+**Base example · 基础示例**　`Compare 4K` → `Different resolutions`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nvidia-design.png)
+
+**UX.md**　`Calculate FPS gap` → `9 fps`　·　Undo / 返回　`Hide gap`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nvidia-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -245,9 +247,7 @@ Calculate a frame-rate gap only at matched resolution. Suspend the result while 
 <details>
 <summary>Try both pages · 试一试　Compare 4K</summary>
 
-`Compare 4K` → `Different resolutions`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Test setup**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Test setup**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L126)
 
@@ -263,7 +263,9 @@ Calculate a frame-rate gap only at matched resolution. Suspend the result while 
 
 Pair the visual week with a count of recorded days. Retain the missing day in the sequence and exclude it from coverage.
 
-**UX.md**　`Check coverage` → `7 of 7 days`　·　Undo / 返回　`Close coverage`
+**Base example · 基础示例**　`Remove Wednesday` → `Wednesday missing`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/oura-design.png)
+
+**UX.md**　`Check coverage` → `7 of 7 days`　·　Undo / 返回　`Close coverage`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/oura-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -272,9 +274,7 @@ Pair the visual week with a count of recorded days. Retain the missing day in th
 <details>
 <summary>Try both pages · 试一试　Remove Wednesday</summary>
 
-`Remove Wednesday` → `Wednesday missing`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Coverage**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Coverage**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L137)
 
@@ -290,7 +290,9 @@ Pair the visual week with a count of recorded days. Retain the missing day in th
 
 Inspect the Travel board without unmounting the gallery. Update membership immediately as the Harbor image is saved or removed.
 
-**UX.md**　`Preview Travel board` → `No Harbor pin`　·　Undo / 返回　`Close board`
+**Base example · 基础示例**　`Save to Travel` → `Saved to Travel`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/pinterest-design.png)
+
+**UX.md**　`Preview Travel board` → `No Harbor pin`　·　Undo / 返回　`Close board`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/pinterest-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -299,9 +301,7 @@ Inspect the Travel board without unmounting the gallery. Update membership immed
 <details>
 <summary>Try both pages · 试一试　Save to Travel</summary>
 
-`Save to Travel` → `Saved to Travel`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Board notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Board notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L157)
 
@@ -317,7 +317,9 @@ Inspect the Travel board without unmounting the gallery. Update membership immed
 
 Let a buyer focus on edition differences. Preserve hardware selection and explain when the extra content cannot run.
 
-**UX.md**　`Edition differences` → `Expansion only`　·　Undo / 返回　`Full contents`
+**Base example · 基础示例**　`Previous console` → `Expansion unavailable`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/playstation-design.png)
+
+**UX.md**　`Edition differences` → `Expansion only`　·　Undo / 返回　`Full contents`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/playstation-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -326,9 +328,7 @@ Let a buyer focus on edition differences. Preserve hardware selection and explai
 <details>
 <summary>Try both pages · 试一试　Previous console</summary>
 
-`Previous console` → `Expansion unavailable`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L168)
 
@@ -344,7 +344,9 @@ Let a buyer focus on edition differences. Preserve hardware selection and explai
 
 Attach a time conversion to the mission clock independently of video. Propagate schedule changes to both zones together.
 
-**UX.md**　`Add Beijing time` → `22:00`　·　Undo / 返回　`UTC only`
+**Base example · 基础示例**　`Delay 30 min` → `14:30 UTC`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spacex-design.png)
+
+**UX.md**　`Add Beijing time` → `22:00`　·　Undo / 返回　`UTC only`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spacex-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -353,9 +355,7 @@ Attach a time conversion to the mission clock independently of video. Propagate 
 <details>
 <summary>Try both pages · 试一试　Delay 30 min</summary>
 
-`Delay 30 min` → `14:30 UTC`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L182)
 
@@ -371,7 +371,9 @@ Attach a time conversion to the mission clock independently of video. Propagate 
 
 Use a compact now-playing view while rearranging the queue. Preserve the playhead and cover identity throughout an undo.
 
-**UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`
+**Base example · 基础示例**　`Move Echo to next` → `Next · Echo`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spotify-design.png)
+
+**UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spotify-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -380,9 +382,7 @@ Use a compact now-playing view while rearranging the queue. Preserve the playhea
 <details>
 <summary>Try both pages · 试一试　Move Echo to next</summary>
 
-`Move Echo to next` → `Next · Echo`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L193)
 
@@ -398,7 +398,9 @@ Use a compact now-playing view while rearranging the queue. Preserve the playhea
 
 Offer a common zero point for auditioning takes of unequal length. Restore the original listening position only within the current duration.
 
-**UX.md**　`Audition from start` → `00:00 / 01:00`　·　Undo / 返回　`Restore playhead`
+**Base example · 基础示例**　`Take B` → `Clamped to 00:24`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/suno-design.png)
+
+**UX.md**　`Audition from start` → `00:00 / 01:00`　·　Undo / 返回　`Restore playhead`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/suno-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -407,9 +409,7 @@ Offer a common zero point for auditioning takes of unequal length. Restore the o
 <details>
 <summary>Try both pages · 试一试　Take B</summary>
 
-`Take B` → `Clamped to 00:24`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Recording notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Recording notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L211)
 
@@ -425,7 +425,9 @@ Offer a common zero point for auditioning takes of unequal length. Restore the o
 
 Pin a story by its publication time in the reading list. Keep it reachable even as the large cover headline changes.
 
-**UX.md**　`Save 09:18 story` → `Saved · 09:18`　·　Undo / 返回　`Remove saved story`
+**Base example · 基础示例**　`Refresh lead` → `New lead`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/theverge-design.png)
+
+**UX.md**　`Save 09:18 story` → `Saved · 09:18`　·　Undo / 返回　`Remove saved story`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/theverge-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -434,9 +436,7 @@ Pin a story by its publication time in the reading list. Keep it reachable even 
 <details>
 <summary>Try both pages · 试一试　Refresh lead</summary>
 
-`Refresh lead` → `New lead`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **More stories**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **More stories**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L232)
 
@@ -452,7 +452,9 @@ Pin a story by its publication time in the reading list. Keep it reachable even 
 
 Attach the composer to Robin’s reply. Keep the author and the in-progress text together when older replies expand above it.
 
-**UX.md**　`Reply to Robin` → `Draft for Robin`　·　Undo / 返回　`Hide reply`
+**Base example · 基础示例**　`Show earlier replies` → `Nora replied`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/threads-design.png)
+
+**UX.md**　`Reply to Robin` → `Draft for Robin`　·　Undo / 返回　`Hide reply`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/threads-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -461,9 +463,7 @@ Attach the composer to Robin’s reply. Keep the author and the in-progress text
 <details>
 <summary>Try both pages · 试一试　Show earlier replies</summary>
 
-`Show earlier replies` → `Nora replied`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Conversation details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Conversation details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L243)
 
@@ -479,7 +479,9 @@ Attach the composer to Robin’s reply. Keep the author and the in-progress text
 
 Offer a textual pickup card keyed to the active gate. Recompute the landmark and direction on entrance change before sharing.
 
-**UX.md**　`Preview pickup note` → `West · Bus stop`　·　Undo / 返回　`Return to map`
+**Base example · 基础示例**　`East entrance` → `Gate E`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/uber-design.png)
+
+**UX.md**　`Preview pickup note` → `West · Bus stop`　·　Undo / 返回　`Return to map`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/uber-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -488,9 +490,7 @@ Offer a textual pickup card keyed to the active gate. Recompute the landmark and
 <details>
 <summary>Try both pages · 试一试　East entrance</summary>
 
-`East entrance` → `Gate E`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Location details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Location details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L253)
 
@@ -506,7 +506,9 @@ Offer a textual pickup card keyed to the active gate. Recompute the landmark and
 
 Compare cycles as signed changes in each allowance’s own unit. Reverse the signs when the selected period changes.
 
-**UX.md**　`Compare cycles` → `−14 GB`　·　Undo / 返回　`Single cycle`
+**Base example · 基础示例**　`May cycle` → `Resets June 1`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vodafone-design.png)
+
+**UX.md**　`Compare cycles` → `−14 GB`　·　Undo / 返回　`Single cycle`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vodafone-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -515,9 +517,7 @@ Compare cycles as signed changes in each allowance’s own unit. Reverse the sig
 <details>
 <summary>Try both pages · 试一试　May cycle</summary>
 
-`May cycle` → `Resets June 1`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Plan details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Plan details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L271)
 
@@ -533,7 +533,9 @@ Compare cycles as signed changes in each allowance’s own unit. Reverse the sig
 
 Bring the weekly increase into the paragraph. Keep the exhibit reachable for readers who want to verify the subtraction for each corridor.
 
-**UX.md**　`Compare growth` → `North +13`　·　Undo / 返回　`Hide growth`
+**Base example · 基础示例**　`Open exhibit 3` → `Exhibit 3 · Source values`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/wired-design.png)
+
+**UX.md**　`Compare growth` → `North +13`　·　Undo / 返回　`Hide growth`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/wired-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -542,9 +544,7 @@ Bring the weekly increase into the paragraph. Keep the exhibit reachable for rea
 <details>
 <summary>Try both pages · 试一试　Open exhibit 3</summary>
 
-`Open exhibit 3` → `Exhibit 3 · Source values`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Reporting notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Reporting notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L290)
 

@@ -36,7 +36,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Edit the stage on record 31 itself. Both the row and the illustrated card must show that edit, even after switching views.
 
-**UX.md**　`Approve Orbit` → `Approved`　·　Undo / 返回　`Undo approval`
+**Base example · 基础示例**　`Gallery` → `Gallery view`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airtable-design.png)
+
+**UX.md**　`Approve Orbit` → `Approved`　·　Undo / 返回　`Undo approval`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airtable-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -45,9 +47,7 @@ Edit the stage on record 31 itself. Both the row and the illustrated card must s
 <details>
 <summary>Try both pages · 试一试　Gallery</summary>
 
-`Gallery` → `Gallery view`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Publication notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Publication notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L1)
 
@@ -63,7 +63,9 @@ Edit the stage on record 31 itself. Both the row and the illustrated card must s
 
 Separate missing values from conflicts before applying supplier data. Focus on the conflicting city without discarding the new headcount.
 
-**UX.md**　`Conflicts only` → `1 conflict`　·　Undo / 返回　`All fields`
+**Base example · 基础示例**　`Keep original city` → `City preserved`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/clay-design.png)
+
+**UX.md**　`Conflicts only` → `1 conflict`　·　Undo / 返回　`All fields`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/clay-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -72,9 +74,7 @@ Separate missing values from conflicts before applying supplier data. Focus on t
 <details>
 <summary>Try both pages · 试一试　Keep original city</summary>
 
-`Keep original city` → `City preserved`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Merge policy**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Merge policy**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L12)
 
@@ -90,7 +90,9 @@ Separate missing values from conflicts before applying supplier data. Focus on t
 
 Let the artist credit open from the work without losing the shortlist. Keep the saved count in view during the detour.
 
-**UX.md**　`View Arun` → `Arun · Identity portfolio`　·　Undo / 返回　`Back to results`
+**Base example · 基础示例**　`Save Orbit` → `2 saved`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dribbble-design.png)
+
+**UX.md**　`View Arun` → `Arun · Identity portfolio`　·　Undo / 返回　`Back to results`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dribbble-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -99,9 +101,7 @@ Let the artist credit open from the work without losing the shortlist. Keep the 
 <details>
 <summary>Try both pages · 试一试　Save Orbit</summary>
 
-`Save Orbit` → `2 saved`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Collection brief**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Collection brief**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L26)
 
@@ -117,7 +117,9 @@ Let the artist credit open from the work without losing the shortlist. Keep the 
 
 Bind resolution to pin 03 on the heading layer. Carry the state into close-up and allow reopening the discussion from the same pin.
 
-**UX.md**　`Resolve pin 03` → `03 ✓`　·　Undo / 返回　`Reopen pin 03`
+**Base example · 基础示例**　`Zoom to pin 3` → `200% · Heading`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/figma-design.png)
+
+**UX.md**　`Resolve pin 03` → `03 ✓`　·　Undo / 返回　`Reopen pin 03`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/figma-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -126,9 +128,7 @@ Bind resolution to pin 03 on the heading layer. Carry the state into close-up an
 <details>
 <summary>Try both pages · 试一试　Zoom to pin 3</summary>
 
-`Zoom to pin 3` → `200% · Heading`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Layers**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Layers**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L42)
 
@@ -144,7 +144,9 @@ Bind resolution to pin 03 on the heading layer. Carry the state into close-up an
 
 Measure the actual specimen against its requested width. Keep the ruler outside the artboard so it does not change the measurement.
 
-**UX.md**　`Compare to desktop` → `100% of desktop`　·　Undo / 返回　`Hide ruler`
+**Base example · 基础示例**　`Set 624 px` → `624 px · Custom`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/framer-design.png)
+
+**UX.md**　`Compare to desktop` → `100% of desktop`　·　Undo / 返回　`Hide ruler`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/framer-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -153,9 +155,7 @@ Measure the actual specimen against its requested width. Keep the ruler outside 
 <details>
 <summary>Try both pages · 试一试　Set 624 px</summary>
 
-`Set 624 px` → `624 px · Custom`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Viewport notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Viewport notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L56)
 
@@ -171,7 +171,9 @@ Measure the actual specimen against its requested width. Keep the ruler outside 
 
 Tie each ballot to the idea ID. Moving B changes only its slot, while undoing the vote returns exactly one credit.
 
-**UX.md**　`Vote for B` → `B · 5 votes`　·　Undo / 返回　`Withdraw vote`
+**Base example · 基础示例**　`Move idea B` → `now in slot 1`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/miro-design.png)
+
+**UX.md**　`Vote for B` → `B · 5 votes`　·　Undo / 返回　`Withdraw vote`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/miro-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -180,9 +182,7 @@ Tie each ballot to the idea ID. Moving B changes only its slot, while undoing th
 <details>
 <summary>Try both pages · 试一试　Move idea B</summary>
 
-`Move idea B` → `now in slot 1`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Facilitator notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Facilitator notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L72)
 
@@ -198,7 +198,9 @@ Tie each ballot to the idea ID. Moving B changes only its slot, while undoing th
 
 Offer independent resets for text and spacing with a live override count. The instance icon must survive either order of reset.
 
-**UX.md**　`Reset padding` → `2 overrides`　·　Undo / 返回　`Restore padding`
+**Base example · 基础示例**　`Reset label` → `Label restored`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sketch-design.png)
+
+**UX.md**　`Reset padding` → `2 overrides`　·　Undo / 返回　`Restore padding`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sketch-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -207,9 +209,7 @@ Offer independent resets for text and spacing with a live override count. The in
 <details>
 <summary>Try both pages · 试一试　Reset label</summary>
 
-`Reset label` → `Label restored`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Override settings**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Override settings**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L86)
 
@@ -225,7 +225,9 @@ Offer independent resets for text and spacing with a live override count. The in
 
 Let the caption blocker open its exact field in context. Retain the caption draft when fixing the independent title issue.
 
-**UX.md**　`Inspect image 01` → `Caption for image 01`　·　Undo / 返回　`Close image field`
+**Base example · 基础示例**　`Fix missing title` → `2 blockers left`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design.png)
+
+**UX.md**　`Inspect image 01` → `Caption for image 01`　·　Undo / 返回　`Close image field`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -234,9 +236,7 @@ Let the caption blocker open its exact field in context. Retain the caption draf
 <details>
 <summary>Try both pages · 试一试　Fix missing title</summary>
 
-`Fix missing title` → `2 blockers left`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Release checklist**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Release checklist**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L105)
 

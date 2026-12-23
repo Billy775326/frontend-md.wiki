@@ -6,23 +6,53 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/monday/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L557) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L118)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Multiple status colors coexist with a distinct indigo action accent.
+> **Release board**
+>
+> Prepare the preview for handoff and track the remaining copy review.
 
-The main task comes first. **Release notes** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Mark ready` → `Preview · Ready`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Task | Owner | Status
+Preview | Anya | Ready ✓
+Copy | Sam | In review
+Preview · Ready
+Undo update
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/monday-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/monday/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L118)
 
 [![monday.com · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/monday-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/monday-design.png)
 
+**Visual reference · 视觉参考**　Multiple status colors coexist with a distinct indigo action accent.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/monday/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L134)
+Rehearse a failed status save only on Preview. Restore that cell and keep the other owner and status untouched, then allow retry. 模拟单行保存失败，恢复原状态并保留重试，另一行无需回滚。
 
 **UX.md**　`Simulate save failure` → `Preview unchanged`　·　Undo / 返回　`Retry editing`
 
-Rehearse a failed status save only on Preview. Restore that cell and keep the other owner and status untouched, then allow retry. 模拟单行保存失败，恢复原状态并保留重试，另一行无需回滚。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Retry editing
+Task | Owner | Status
+Preview | Anya | Pending
+Copy | Sam | In review
+Save failed · Preview unchanged
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/monday-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/monday/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L134)
 
 [![monday.com · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/monday-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/monday-design-ux.png)
 
@@ -30,11 +60,9 @@ Rehearse a failed status save only on Preview. Restore that cell and keep the ot
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#monday`
 
-`Mark ready` → `Preview · Ready`
+Choose a version and reset before each action. Open **Release notes** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Simulate save failure` → `Preview unchanged`　·　Undo / 返回　`Retry editing`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +76,7 @@ Put a labeled status picker directly in the status cell. Announce the result and
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/monday.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/monday.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L557) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
 
 ---
 

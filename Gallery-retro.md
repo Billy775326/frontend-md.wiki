@@ -30,7 +30,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable.
 
-**UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`
+**Base example · 基础示例**　`Text index` → `Model D-440`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dell-1996-design.png)
+
+**UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dell-1996-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -39,9 +41,7 @@ Make the notebook code a direct keyboard destination from the colored directory.
 <details>
 <summary>Try both pages · 试一试　Text index</summary>
 
-`Text index` → `Model D-440`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Ordering guide**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Ordering guide**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L1)
 
@@ -57,7 +57,9 @@ Make the notebook code a direct keyboard destination from the colored directory.
 
 Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden.
 
-**UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`
+**Base example · 基础示例**　`Manuals` → `Guide 07`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design.png)
+
+**UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -66,9 +68,7 @@ Use a quiet text mode for the console menu. Preserve the selected media, its ite
 <details>
 <summary>Try both pages · 试一试　Manuals</summary>
 
-`Manuals` → `Guide 07`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Library guide**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Library guide**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L15)
 

@@ -35,7 +35,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Give both listings the same nightly price basis. Keep the stay total, dates and selected pin together when moving to the map.
 
-**UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`
+**Base example · 基础示例**　`Map view` → `Pin 12 selected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airbnb-design.png)
+
+**UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airbnb-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -44,9 +46,7 @@ Give both listings the same nightly price basis. Keep the stay total, dates and 
 <details>
 <summary>Try both pages · 试一试　Map view</summary>
 
-`Map view` → `Pin 12 selected`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L1)
 
@@ -62,7 +62,9 @@ Give both listings the same nightly price basis. Keep the stay total, dates and 
 
 Place a connector matrix under the product image. Highlight the selected generation while leaving the alternative visible for comparison.
 
-**UX.md**　`Compare connectors` → `Studio II · Adapter`　·　Undo / 返回　`Close matrix`
+**Base example · 基础示例**　`Generation 2` → `Adapter required`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/meta-design.png)
+
+**UX.md**　`Compare connectors` → `Studio II · Adapter`　·　Undo / 返回　`Close matrix`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/meta-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -71,9 +73,7 @@ Place a connector matrix under the product image. Highlight the selected generat
 <details>
 <summary>Try both pages · 试一试　Generation 2</summary>
 
-`Generation 2` → `Adapter required`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Product guide**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Product guide**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L19)
 
@@ -89,7 +89,9 @@ Place a connector matrix under the product image. Highlight the selected generat
 
 Separate historic votes from current eligibility. Keep the conditions readable after expiry and remove any suggestion of redemption.
 
-**UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`
+**Base example · 基础示例**　`Expire offer` → `Offer ended`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design.png)
+
+**UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -98,9 +100,7 @@ Separate historic votes from current eligibility. Keep the conditions readable a
 <details>
 <summary>Try both pages · 试一试　Expire offer</summary>
 
-`Expire offer` → `Offer ended`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L42)
 
@@ -116,7 +116,9 @@ Separate historic votes from current eligibility. Keep the conditions readable a
 
 Let shoppers pin their size before exploring colors. Show the exact in-stock combination and a direct way back from the unavailable finish.
 
-**UX.md**　`Find EU 42 colors` → `Slate · Available`　·　Undo / 返回　`Hide stock by color`
+**Base example · 基础示例**　`Sunset` → `Size 42 unavailable`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nike-design.png)
+
+**UX.md**　`Find EU 42 colors` → `Slate · Available`　·　Undo / 返回　`Hide stock by color`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nike-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -125,9 +127,7 @@ Let shoppers pin their size before exploring colors. Show the exact in-stock com
 <details>
 <summary>Try both pages · 试一试　Sunset</summary>
 
-`Sunset` → `Size 42 unavailable`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Product details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Product details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L57)
 
@@ -143,7 +143,9 @@ Let shoppers pin their size before exploring colors. Show the exact in-stock com
 
 Keep a minimal fitting note below the image. Carry color and size into the fabric inspection without covering the weave.
 
-**UX.md**　`Remember this look` → `Look 08 saved`　·　Undo / 返回　`Forget look`
+**Base example · 基础示例**　`Inspect weave` → `Linen detail`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design.png)
+
+**UX.md**　`Remember this look` → `Look 08 saved`　·　Undo / 返回　`Forget look`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -152,9 +154,7 @@ Keep a minimal fitting note below the image. Carry color and size into the fabri
 <details>
 <summary>Try both pages · 试一试　Inspect weave</summary>
 
-`Inspect weave` → `Linen detail`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Garment details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Garment details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L109)
 
@@ -170,7 +170,9 @@ Keep a minimal fitting note below the image. Carry color and size into the fabri
 
 Test long product names in a phone-width storefront before publishing. Preserve the live theme label outside the constrained preview.
 
-**UX.md**　`Preview phone` → `Phone · 320 px`　·　Undo / 返回　`Fit storefront`
+**Base example · 基础示例**　`Try Studio` → `Unpublished draft`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/shopify-design.png)
+
+**UX.md**　`Preview phone` → `Phone · 320 px`　·　Undo / 返回　`Fit storefront`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/shopify-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -179,9 +181,7 @@ Test long product names in a phone-width storefront before publishing. Preserve 
 <details>
 <summary>Try both pages · 试一试　Try Studio</summary>
 
-`Try Studio` → `Unpublished draft`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Store settings**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Store settings**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L72)
 
@@ -197,7 +197,9 @@ Test long product names in a phone-width storefront before publishing. Preserve 
 
 Summarize the drink separately from store availability. If the milk becomes unavailable, interrupt review while preserving the compatible choices.
 
-**UX.md**　`Review drink` → `West end · Grande`　·　Undo / 返回　`Edit drink`
+**Base example · 基础示例**　`Central station` → `Oat drink unavailable`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/starbucks-design.png)
+
+**UX.md**　`Review drink` → `West end · Grande`　·　Undo / 返回　`Edit drink`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/starbucks-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -206,9 +208,7 @@ Summarize the drink separately from store availability. If the milk becomes unav
 <details>
 <summary>Try both pages · 试一试　Central station</summary>
 
-`Central station` → `Oat drink unavailable`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Drink details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Drink details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L90)
 

@@ -44,7 +44,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Turn the migration paragraph into a small export checklist. Keep its progress visible while moving between notice and deadline.
 
-**UX.md**　`Show export steps` → `1 · Open Settings`　·　Undo / 返回　`Close steps`
+**Base example · 基础示例**　`Jump to June` → `June 30`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/arc-design.png)
+
+**UX.md**　`Show export steps` → `1 · Open Settings`　·　Undo / 返回　`Close steps`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/arc-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -53,9 +55,7 @@ Turn the migration paragraph into a small export checklist. Keep its progress vi
 <details>
 <summary>Try both pages · 试一试　Jump to June</summary>
 
-`Jump to June` → `June 30`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Reader resources**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Reader resources**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L1)
 
@@ -71,7 +71,9 @@ Turn the migration paragraph into a small export checklist. Keep its progress vi
 
 Keep one reply draft per check-in date. Answering the previous question must leave this week’s question and unfinished response intact.
 
-**UX.md**　`Draft May 8 reply` → `May 8 draft`　·　Undo / 返回　`Hide May 8 draft`
+**Base example · 基础示例**　`Reply to May 1` → `May 1 · Answered`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/basecamp-design.png)
+
+**UX.md**　`Draft May 8 reply` → `May 8 draft`　·　Undo / 返回　`Hide May 8 draft`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/basecamp-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -80,9 +82,7 @@ Keep one reply draft per check-in date. Answering the previous question must lea
 <details>
 <summary>Try both pages · 试一试　Reply to May 1</summary>
 
-`Reply to May 1` → `May 1 · Answered`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Team updates**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Team updates**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L16)
 
@@ -98,7 +98,9 @@ Keep one reply draft per check-in date. Answering the previous question must lea
 
 Review the same appointment in both cities together. Mark the date rollover explicitly so changing display zones cannot reschedule the meeting.
 
-**UX.md**　`Check both dates` → `Next day · 07:30`　·　Undo / 返回　`Single timezone`
+**Base example · 基础示例**　`Tokyo` → `May 06`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design.png)
+
+**UX.md**　`Check both dates` → `Next day · 07:30`　·　Undo / 返回　`Single timezone`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -107,9 +109,7 @@ Review the same appointment in both cities together. Mark the date rollover expl
 <details>
 <summary>Try both pages · 试一试　Tokyo</summary>
 
-`Tokyo` → `May 06`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Invitation**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Invitation**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L27)
 
@@ -125,7 +125,9 @@ Review the same appointment in both cities together. Mark the date rollover expl
 
 Show the selected page’s outline address outside the gradient preview. Recompute the parent section number after a move and keep the page order.
 
-**UX.md**　`Locate Timeline` → `02 / Launch / 02`　·　Undo / 返回　`Hide location`
+**Base example · 基础示例**　`Move section up` → `02 · Market`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gamma-design.png)
+
+**UX.md**　`Locate Timeline` → `02 / Launch / 02`　·　Undo / 返回　`Hide location`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gamma-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -134,9 +136,7 @@ Show the selected page’s outline address outside the gradient preview. Recompu
 <details>
 <summary>Try both pages · 试一试　Move section up</summary>
 
-`Move section up` → `02 · Market`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Speaker notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Speaker notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L50)
 
@@ -152,7 +152,9 @@ Show the selected page’s outline address outside the gradient preview. Recompu
 
 Open the nearest shared parent when a version lacks the topic. Keep the requested path so returning to v2 can recover the example.
 
-**UX.md**　`Open Imports overview` → `Imports overview · v2`　·　Undo / 返回　`Return to topic`
+**Base example · 基础示例**　`Version 1` → `Unavailable in v1`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitbook-design.png)
+
+**UX.md**　`Open Imports overview` → `Imports overview · v2`　·　Undo / 返回　`Return to topic`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitbook-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -161,9 +163,7 @@ Open the nearest shared parent when a version lacks the topic. Keep the requeste
 <details>
 <summary>Try both pages · 试一试　Version 1</summary>
 
-`Version 1` → `Unavailable in v1`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Related guides**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Related guides**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L61)
 
@@ -179,7 +179,9 @@ Open the nearest shared parent when a version lacks the topic. Keep the requeste
 
 Isolate the customer view from the internal handoff. Render only the current unsent customer reply and restore both drafts on return.
 
-**UX.md**　`Preview customer message` → `Customer preview`　·　Undo / 返回　`Back to handoff`
+**Base example · 基础示例**　`Cancel transfer` → `Transfer canceled`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/intercom-design.png)
+
+**UX.md**　`Preview customer message` → `Customer preview`　·　Undo / 返回　`Back to handoff`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/intercom-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -188,9 +190,7 @@ Isolate the customer view from the internal handoff. Render only the current uns
 <details>
 <summary>Try both pages · 试一试　Cancel transfer</summary>
 
-`Cancel transfer` → `Transfer canceled`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Case details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Case details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L79)
 
@@ -206,7 +206,9 @@ Isolate the customer view from the internal handoff. Render only the current uns
 
 Move between the two selected plans without leaving the split view. Recalculate remaining questions from the active result and retain the mobile scope.
 
-**UX.md**　`Inspect question plan` → `Orion · 8 pending`　·　Undo / 返回　`Hide plan`
+**Base example · 基础示例**　`Mobile support answers` → `#3 · Complete`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/linear.app-design.png)
+
+**UX.md**　`Inspect question plan` → `Orion · 8 pending`　·　Undo / 返回　`Hide plan`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/linear.app-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -215,9 +217,7 @@ Move between the two selected plans without leaving the split view. Recalculate 
 <details>
 <summary>Try both pages · 试一试　Mobile support answers</summary>
 
-`Mobile support answers` → `#3 · Complete`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Plan settings**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Plan settings**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L97)
 
@@ -233,7 +233,9 @@ Move between the two selected plans without leaving the split view. Recalculate 
 
 Let reviewers return from a seek to the original comment time. Leave the editable comment pinned to its creation instant.
 
-**UX.md**　`Pin comment time` → `Pinned · 00:16`　·　Undo / 返回　`Unpin time`
+**Base example · 基础示例**　`Seek to 01:10` → `Player · 01:10`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/loom-design.png)
+
+**UX.md**　`Pin comment time` → `Pinned · 00:16`　·　Undo / 返回　`Unpin time`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/loom-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -242,9 +244,7 @@ Let reviewers return from a seek to the original comment time. Leave the editabl
 <details>
 <summary>Try both pages · 试一试　Seek to 01:10</summary>
 
-`Seek to 01:10` → `Player · 01:10`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Chapters**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Chapters**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L112)
 
@@ -260,7 +260,9 @@ Let reviewers return from a seek to the original comment time. Leave the editabl
 
 Keep the request limit outside the language switch. Update the displayed parameter and active language snippet from the same value.
 
-**UX.md**　`Limit to 10` → `10 documents`　·　Undo / 返回　`Restore 25`
+**Base example · 基础示例**　`Python` → `client.list`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mintlify-design.png)
+
+**UX.md**　`Limit to 10` → `10 documents`　·　Undo / 返回　`Restore 25`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mintlify-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -269,9 +271,7 @@ Keep the request limit outside the language switch. Update the displayed paramet
 <details>
 <summary>Try both pages · 试一试　Python</summary>
 
-`Python` → `client.list`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Request fields**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request fields**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L123)
 
@@ -287,7 +287,9 @@ Keep the request limit outside the language switch. Update the displayed paramet
 
 Rehearse a failed status save only on Preview. Restore that cell and keep the other owner and status untouched, then allow retry.
 
-**UX.md**　`Simulate save failure` → `Preview unchanged`　·　Undo / 返回　`Retry editing`
+**Base example · 基础示例**　`Mark ready` → `Preview · Ready`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/monday-design.png)
+
+**UX.md**　`Simulate save failure` → `Preview unchanged`　·　Undo / 返回　`Retry editing`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/monday-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -296,9 +298,7 @@ Rehearse a failed status save only on Preview. Restore that cell and keep the ot
 <details>
 <summary>Try both pages · 试一试　Mark ready</summary>
 
-`Mark ready` → `Preview · Ready`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L134)
 
@@ -314,7 +314,9 @@ Rehearse a failed status save only on Preview. Restore that cell and keep the ot
 
 Preview the entire subtree before changing indentation. Show the resulting path and keep both child blocks in their original order on undo.
 
-**UX.md**　`Preview hierarchy` → `Planning / Launch`　·　Undo / 返回　`Close hierarchy`
+**Base example · 基础示例**　`Indent launch` → `Nested under planning`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/notion-design.png)
+
+**UX.md**　`Preview hierarchy` → `Planning / Launch`　·　Undo / 返回　`Close hierarchy`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/notion-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -323,9 +325,7 @@ Preview the entire subtree before changing indentation. Show the resulting path 
 <details>
 <summary>Try both pages · 试一试　Indent launch</summary>
 
-`Indent launch` → `Nested under planning`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Document outline**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Document outline**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L160)
 
@@ -341,7 +341,9 @@ Preview the entire subtree before changing indentation. Show the resulting path 
 
 Preview the retry envelope using the message ID. Remove delivered addresses and distinguish a queued attempt from a confirmed delivery.
 
-**UX.md**　`Preview retry list` → `1 eligible · b@example.org`　·　Undo / 返回　`Close list`
+**Base example · 基础示例**　`Retry failed recipient` → `Attempt 2 queued`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/resend-design.png)
+
+**UX.md**　`Preview retry list` → `1 eligible · b@example.org`　·　Undo / 返回　`Close list`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/resend-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -350,9 +352,7 @@ Preview the retry envelope using the message ID. Remove delivered addresses and 
 <details>
 <summary>Try both pages · 试一试　Retry failed recipient</summary>
 
-`Retry failed recipient` → `Attempt 2 queued`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L175)
 
@@ -368,7 +368,9 @@ Preview the retry envelope using the message ID. Remove delivered addresses and 
 
 Show the approval gap on the request before opening review. Route the exception to finance and keep requester and amount together.
 
-**UX.md**　`Check approval gap` → `$1,620 over limit`　·　Undo / 返回　`Close calculation`
+**Base example · 基础示例**　`Review request` → `Outside your limit`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sap-design.png)
+
+**UX.md**　`Check approval gap` → `$1,620 over limit`　·　Undo / 返回　`Close calculation`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sap-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -377,9 +379,7 @@ Show the approval gap on the request before opening review. Route the exception 
 <details>
 <summary>Try both pages · 试一试　Review request</summary>
 
-`Review request` → `Outside your limit`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L194)
 
@@ -395,7 +395,9 @@ Show the approval gap on the request before opening review. Route the exception 
 
 Preview channel sharing for one thread only. Keep each recipient and draft separate, and require a fresh decision after a thread switch.
 
-**UX.md**　`Preview channel share` → `Evan → #product`　·　Undo / 返回　`Cancel preview`
+**Base example · 基础示例**　`Sprint notes` → `Thread 2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/slack-design.png)
+
+**UX.md**　`Preview channel share` → `Evan → #product`　·　Undo / 返回　`Cancel preview`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/slack-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -404,9 +406,7 @@ Preview channel sharing for one thread only. Keep each recipient and draft separ
 <details>
 <summary>Try both pages · 试一试　Sprint notes</summary>
 
-`Sprint notes` → `Thread 2`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Channel details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Channel details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L209)
 
@@ -422,7 +422,9 @@ Preview channel sharing for one thread only. Keep each recipient and draft separ
 
 Review the exact typed title and inferred date as separate values. Removing the suggestion should leave the word Friday in the original text.
 
-**UX.md**　`Preview task` → `Due · Friday`　·　Undo / 返回　`Edit task`
+**Base example · 基础示例**　`Remove date` → `No due date`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/todoist-design.png)
+
+**UX.md**　`Preview task` → `Due · Friday`　·　Undo / 返回　`Edit task`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/todoist-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -431,9 +433,7 @@ Review the exact typed title and inferred date as separate values. Removing the 
 <details>
 <summary>Try both pages · 试一试　Remove date</summary>
 
-`Remove date` → `No due date`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Task details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Task details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L234)
 
@@ -449,7 +449,9 @@ Review the exact typed title and inferred date as separate values. Removing the 
 
 Follow the source field through the mapping before notifying. Mark stale downstream steps and suspend notification until the new mapping passes.
 
-**UX.md**　`Trace dependencies` → `Email → Map`　·　Undo / 返回　`Hide dependency path`
+**Base example · 基础示例**　`Change source field` → `Retest required`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/zapier-design.png)
+
+**UX.md**　`Trace dependencies` → `Email → Map`　·　Undo / 返回　`Hide dependency path`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/zapier-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -458,9 +460,7 @@ Follow the source field through the mapping before notifying. Mark stale downstr
 <details>
 <summary>Try both pages · 试一试　Change source field</summary>
 
-`Change source field` → `Retest required`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L252)
 

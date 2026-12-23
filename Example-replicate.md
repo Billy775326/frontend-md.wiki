@@ -6,23 +6,60 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/replicate/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L149) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L215)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Warm paper, monospaced code wells and square example images make parameters and outputs easy to pair.
+> **Reproduce a run**
+>
+> Recreate the selected render before experimenting with its inputs.
 
-The main task comes first. **Run details** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Change seed to 92` → `Unsaved seed 92`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Run 17
+Generated with seed 41
+Unsaved seed 92
+Revert to 41
+Reproduce the saved output
+model: ridge:v3
+seed: 41
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replicate-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/replicate/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L215)
 
 [![Replicate · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design.png)
 
+**Visual reference · 视觉参考**　Warm paper, monospaced code wells and square example images make parameters and outputs easy to pair.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/replicate/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L324)
+Keep the saved run immutable. Compare pending parameters against the snapshot and flag exactly what a new run would change. 把已生成图片的参数锁定为快照，调整种子后可逐项比较，恢复后差异归零。
 
 **UX.md**　`Diff parameters` → `No changes`　·　Undo / 返回　`Close diff`
 
-Keep the saved run immutable. Compare pending parameters against the snapshot and flag exactly what a new run would change. 把已生成图片的参数锁定为快照，调整种子后可逐项比较，恢复后差异归零。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Run 17
+Generated with seed 41
+Seed 41
+Change seed to 92
+Reproduce the saved output
+model: ridge:v3
+seed: 41
+Close diff
+Run 17 · Read only
+No changes · seed 41
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replicate-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/replicate/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L324)
 
 [![Replicate · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)
 
@@ -30,11 +67,9 @@ Keep the saved run immutable. Compare pending parameters against the snapshot an
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#replicate`
 
-`Change seed to 92` → `Unsaved seed 92`
+Choose a version and reset before each action. Open **Run details** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Diff parameters` → `No changes`　·　Undo / 返回　`Close diff`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +83,7 @@ Bind each preview to a frozen input snapshot. Offer a copyable invocation for th
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/replicate.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/replicate.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L149) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 ---
 

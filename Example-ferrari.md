@@ -6,23 +6,56 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ferrari/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1037) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/automotive.js#L36)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Cinematic dark sequences alternate with bright editorial passages.
+> **Racing archive**
+>
+> Explore two consecutive seasons in the racing archive.
 
-The main task comes first. **Archive notes** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`1984 season` → `Monza · 1984`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Heritage
+1983 season
+1984 season
+Video paused
+Monza · 1984
+Archive 84 · Chassis notes and pit log
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ferrari/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/automotive.js#L36)
 
 [![Ferrari · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design.png)
 
+**Visual reference · 视觉参考**　Cinematic dark sequences alternate with bright editorial passages.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/ferrari/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L50)
+Let readers replace film with a chronological text index. Follow the selected season without starting playback. 可直接切到赛季文字索引，换年份时标出当季记录，全程不自动播放。
 
 **UX.md**　`Text archive` → `Season index`　·　Undo / 返回　`Show film still`
 
-Let readers replace film with a chronological text index. Follow the selected season without starting playback. 可直接切到赛季文字索引，换年份时标出当季记录，全程不自动播放。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Show film still
+Season index
+1983 season
+1984 season
+Circuit | Record
+Monza · 1983 | Starting grid and team notes
+Monza · 1984 | Chassis notes and pit log
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/ferrari/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L50)
 
 [![Ferrari · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design-ux.png)
 
@@ -30,11 +63,9 @@ Let readers replace film with a chronological text index. Follow the selected se
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ferrari`
 
-`1984 season` → `Monza · 1984`
+Choose a version and reset before each action. Open **Archive notes** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Text archive` → `Season index`　·　Undo / 返回　`Show film still`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Archive notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Archive notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +79,7 @@ Use a season index to enter a story. Keep race dates and linked vehicle notes be
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/ferrari.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/ferrari.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1037) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 
 ---
 

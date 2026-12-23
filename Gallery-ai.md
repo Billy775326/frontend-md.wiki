@@ -59,7 +59,9 @@ Both pages use the same visual reference and fictional records. The second image
 
 Anchor the study limits to Finding 03. Keep the passage on screen so readers can judge whether the evidence applies to them.
 
-**UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`
+**Base example · 基础示例**　`Evidence [3]` → `Appendix C`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/anthropic-design.png)
+
+**UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/anthropic-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -68,9 +70,7 @@ Anchor the study limits to Finding 03. Keep the passage on screen so readers can
 <details>
 <summary>Try both pages · 试一试　Evidence [3]</summary>
 
-`Evidence [3]` → `Appendix C`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Study notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Study notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
 
@@ -86,7 +86,9 @@ Anchor the study limits to Finding 03. Keep the passage on screen so readers can
 
 Let visitors steer a sample conversation before committing. Put the optional follow-up under the reply and keep it attached to its own topic through sign-in.
 
-**UX.md**　`Ask Mika for a tip` → `Mika suggests`　·　Undo / 返回　`Hide follow-up`
+**Base example · 基础示例**　`Keep conversation` → `Sign in to keep this chat`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design.png)
+
+**UX.md**　`Ask Mika for a tip` → `Mika suggests`　·　Undo / 返回　`Hide follow-up`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -95,9 +97,7 @@ Let visitors steer a sample conversation before committing. Put the optional fol
 <details>
 <summary>Try both pages · 试一试　Keep conversation</summary>
 
-`Keep conversation` → `Sign in to keep this chat`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **About Mika**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **About Mika**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L17)
 
@@ -113,7 +113,9 @@ Let visitors steer a sample conversation before committing. Put the optional fol
 
 Give the editor a clean reading pass between reviewing the diff and accepting it. Protect both surrounding sentences and keep undo within the passage.
 
-**UX.md**　`Read revised paragraph` → `Reading preview`　·　Undo / 返回　`Show revision marks`
+**Base example · 基础示例**　`Accept revision` → `Revision accepted`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/claude-design.png)
+
+**UX.md**　`Read revised paragraph` → `Reading preview`　·　Undo / 返回　`Show revision marks`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/claude-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -122,9 +124,7 @@ Give the editor a clean reading pass between reviewing the diff and accepting it
 <details>
 <summary>Try both pages · 试一试　Accept revision</summary>
 
-`Accept revision` → `Revision accepted`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Editorial brief**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Editorial brief**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L36)
 
@@ -140,7 +140,9 @@ Give the editor a clean reading pass between reviewing the diff and accepting it
 
 Compute a difference only across matched evaluation sets. On a dataset switch, retire the previous delta as soon as one run is missing.
 
-**UX.md**　`Compare recall` → `3 percentage points`　·　Undo / 返回　`Hide difference`
+**Base example · 基础示例**　`Support tickets` → `Run B unavailable`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cohere-design.png)
+
+**UX.md**　`Compare recall` → `3 percentage points`　·　Undo / 返回　`Hide difference`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cohere-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -149,9 +151,7 @@ Compute a difference only across matched evaluation sets. On a dataset switch, r
 <details>
 <summary>Try both pages · 试一试　Support tickets</summary>
 
-`Support tickets` → `Run B unavailable`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Evaluation setup**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Evaluation setup**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L59)
 
@@ -167,7 +167,9 @@ Compute a difference only across matched evaluation sets. On a dataset switch, r
 
 Offer a locally saved draft before sending. Keep the cobalt action for submitting and leave the editable question in place during an offline retry.
 
-**UX.md**　`Save a draft here` → `Saved in this preview`　·　Undo / 返回　`Remove saved copy`
+**Base example · 基础示例**　`Send question` → `Offline`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deepseek-design.png)
+
+**UX.md**　`Save a draft here` → `Saved in this preview`　·　Undo / 返回　`Remove saved copy`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deepseek-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -176,9 +178,7 @@ Offer a locally saved draft before sending. Keep the cobalt action for submittin
 <details>
 <summary>Try both pages · 试一试　Send question</summary>
 
-`Send question` → `Offline`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Research notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Research notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L80)
 
@@ -194,7 +194,9 @@ Offer a locally saved draft before sending. Keep the cobalt action for submittin
 
 Use the waveform as the playback ruler. A phrase jump should move one playhead and keep that time across auditions.
 
-**UX.md**　`Jump to final phrase` → `00:16`　·　Undo / 返回　`Return to 00:08`
+**Base example · 基础示例**　`June` → `June · 00:08`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/elevenlabs-design.png)
+
+**UX.md**　`Jump to final phrase` → `00:16`　·　Undo / 返回　`Return to 00:08`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/elevenlabs-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -203,9 +205,7 @@ Use the waveform as the playback ruler. A phrase jump should move one playhead a
 <details>
 <summary>Try both pages · 试一试　June</summary>
 
-`June` → `June · 00:08`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Voice direction**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Voice direction**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L95)
 
@@ -221,7 +221,9 @@ Use the waveform as the playback ruler. A phrase jump should move one playhead a
 
 Resolve the failed chip inside the composer. Retry only the chart or remove it while leaving the report and the prompt intact.
 
-**UX.md**　`Retry chart.png` → `chart.png · Ready`　·　Undo / 返回　`Undo retry`
+**Base example · 基础示例**　`Remove chart.png` → `Ready to send`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gemini-design.png)
+
+**UX.md**　`Retry chart.png` → `chart.png · Ready`　·　Undo / 返回　`Undo retry`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gemini-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -230,9 +232,7 @@ Resolve the failed chip inside the composer. Retry only the chart or remove it w
 <details>
 <summary>Try both pages · 试一试　Remove chart.png</summary>
 
-`Remove chart.png` → `Ready to send`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Source library**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Source library**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L121)
 
@@ -248,7 +248,9 @@ Resolve the failed chip inside the composer. Retry only the chart or remove it w
 
 Disambiguate identical model slugs with a revision-pinned import preview. Refresh owner, revision and license as a unit.
 
-**UX.md**　`Preview pinned import` → `revision="a19"`　·　Undo / 返回　`Close import`
+**Base example · 基础示例**　`field/atlas` → `field/atlas@b22`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/huggingface-design.png)
+
+**UX.md**　`Preview pinned import` → `revision="a19"`　·　Undo / 返回　`Close import`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/huggingface-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -257,9 +259,7 @@ Disambiguate identical model slugs with a revision-pinned import preview. Refres
 <details>
 <summary>Try both pages · 试一试　field/atlas</summary>
 
-`field/atlas` → `field/atlas@b22`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Evaluation brief**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Evaluation brief**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L141)
 
@@ -275,7 +275,9 @@ Disambiguate identical model slugs with a revision-pinned import preview. Refres
 
 Show which portfolio evidence supports each recommendation. Hiding a role must remove its explanation and undo must restore the original rank.
 
-**UX.md**　`Check portfolio fit` → `Accessible forms`　·　Undo / 返回　`Hide criteria`
+**Base example · 基础示例**　`Dismiss` → `1 job hidden`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jobright-design.png)
+
+**UX.md**　`Check portfolio fit` → `Accessible forms`　·　Undo / 返回　`Hide criteria`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jobright-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -284,9 +286,7 @@ Show which portfolio evidence supports each recommendation. Hiding a role must r
 <details>
 <summary>Try both pages · 试一试　Dismiss</summary>
 
-`Dismiss` → `1 job hidden`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Search preferences**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Search preferences**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L156)
 
@@ -302,7 +302,9 @@ Show which portfolio evidence supports each recommendation. Hiding a role must r
 
 Bind each trace node to its measured duration. Show the three calls on one scale with the selected span and parent still identifiable.
 
-**UX.md**　`Plot call times` → `415 ms`　·　Undo / 返回　`Collapse timings`
+**Base example · 基础示例**　`Search 02` → `span_b2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/langchain-design.png)
+
+**UX.md**　`Plot call times` → `415 ms`　·　Undo / 返回　`Collapse timings`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/langchain-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -311,9 +313,7 @@ Bind each trace node to its measured duration. Show the three calls on one scale
 <details>
 <summary>Try both pages · 试一试　Search 02</summary>
 
-`Search 02` → `span_b2`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L176)
 
@@ -329,7 +329,9 @@ Bind each trace node to its measured duration. Show the three calls on one scale
 
 Lock both crops to the same magnification so the horizon remains comparable as candidates change. Keep each seed with its image.
 
-**UX.md**　`Zoom pair` → `Both crops · 170%`　·　Undo / 返回　`Fit pair`
+**Base example · 基础示例**　`Candidate B` → `Seed 78`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/midjourney-design.png)
+
+**UX.md**　`Zoom pair` → `Both crops · 170%`　·　Undo / 返回　`Fit pair`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/midjourney-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -338,9 +340,7 @@ Lock both crops to the same magnification so the horizon remains comparable as c
 <details>
 <summary>Try both pages · 试一试　Candidate B</summary>
 
-`Candidate B` → `Seed 78`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Art direction**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Art direction**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L199)
 
@@ -356,7 +356,9 @@ Lock both crops to the same magnification so the horizon remains comparable as c
 
 Translate the shot duration into remaining capacity for each model. Expose the exact shortfall so a creator can change the model or shorten the take.
 
-**UX.md**　`Check 12 s shot` → `4 s short`　·　Undo / 返回　`Hide shot check`
+**Base example · 基础示例**　`Require 12 seconds` → `Limit exceeded`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/minimax-design.png)
+
+**UX.md**　`Check 12 s shot` → `4 s short`　·　Undo / 返回　`Hide shot check`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/minimax-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -365,9 +367,7 @@ Translate the shot duration into remaining capacity for each model. Expose the e
 <details>
 <summary>Try both pages · 试一试　Require 12 seconds</summary>
 
-`Require 12 seconds` → `Limit exceeded`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Shot brief**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Shot brief**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L217)
 
@@ -383,7 +383,9 @@ Translate the shot duration into remaining capacity for each model. Expose the e
 
 Keep the choice of hosting upstream of the checklist. Replace region and access checks with hardware checks as soon as the path changes.
 
-**UX.md**　`Review requirements` → `Select region`　·　Undo / 返回　`Close checklist`
+**Base example · 基础示例**　`Self-managed` → `Local prerequisites`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mistral.ai-design.png)
+
+**UX.md**　`Review requirements` → `Select region`　·　Undo / 返回　`Close checklist`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mistral.ai-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -392,9 +394,7 @@ Keep the choice of hosting upstream of the checklist. Replace region and access 
 <details>
 <summary>Try both pages · 试一试　Self-managed</summary>
 
-`Self-managed` → `Local prerequisites`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Project needs**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Project needs**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L237)
 
@@ -410,7 +410,9 @@ Keep the choice of hosting upstream of the checklist. Replace region and access 
 
 Separate the package action from checking the installed version. Compare the returned string with the expected version before showing a match.
 
-**UX.md**　`Check sample output` → `Version matches`　·　Undo / 返回　`Clear check`
+**Base example · 基础示例**　`Linux` → `Linux package`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ollama-design.png)
+
+**UX.md**　`Check sample output` → `Version matches`　·　Undo / 返回　`Clear check`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ollama-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -419,9 +421,7 @@ Separate the package action from checking the installed version. Compare the ret
 <details>
 <summary>Try both pages · 试一试　Linux</summary>
 
-`Linux` → `Linux package`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L255)
 
@@ -437,7 +437,9 @@ Separate the package action from checking the installed version. Compare the ret
 
 Let the feature open in reading order without losing the archive query. Returning from the report should restore year and format.
 
-**UX.md**　`Read Water and cities` → `How small districts share a river`　·　Undo / 返回　`Back to archive`
+**Base example · 基础示例**　`Reports only` → `1 report`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/openai-design.png)
+
+**UX.md**　`Read Water and cities` → `How small districts share a river`　·　Undo / 返回　`Back to archive`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/openai-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -446,9 +448,7 @@ Let the feature open in reading order without losing the archive query. Returnin
 <details>
 <summary>Try both pages · 试一试　Reports only</summary>
 
-`Reports only` → `1 report`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **In this edition**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **In this edition**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L266)
 
@@ -464,7 +464,9 @@ Let the feature open in reading order without losing the archive query. Returnin
 
 Separate executable text from the prompt and output. Let a reader inspect the argument in place without changing the command selection.
 
-**UX.md**　`Explain --format` → `Single JSON object`　·　Undo / 返回　`Hide argument help`
+**Base example · 基础示例**　`Show command only` → `Ready to copy`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/opencode.ai-design.png)
+
+**UX.md**　`Explain --format` → `Single JSON object`　·　Undo / 返回　`Hide argument help`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/opencode.ai-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -473,9 +475,7 @@ Separate executable text from the prompt and output. Let a reader inspect the ar
 <details>
 <summary>Try both pages · 试一试　Show command only</summary>
 
-`Show command only` → `Ready to copy`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Options**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Options**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L284)
 
@@ -491,7 +491,9 @@ Separate executable text from the prompt and output. Let a reader inspect the ar
 
 Attach each source to the exact clause it supports. Highlight that clause when evidence opens, and return focus to the citation when dismissed.
 
-**UX.md**　`[1] Daylight` → `Source 01`　·　Undo / 返回　`Return to daylight`
+**Base example · 基础示例**　`[2] Leaf pigments` → `Source 02`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/perplexity-design.png)
+
+**UX.md**　`[1] Daylight` → `Source 01`　·　Undo / 返回　`Return to daylight`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/perplexity-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -500,9 +502,7 @@ Attach each source to the exact clause it supports. Highlight that clause when e
 <details>
 <summary>Try both pages · 试一试　[2] Leaf pigments</summary>
 
-`[2] Leaf pigments` → `Source 02`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Reading list**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Reading list**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L298)
 
@@ -518,7 +518,9 @@ Attach each source to the exact clause it supports. Highlight that clause when e
 
 Keep the saved run immutable. Compare pending parameters against the snapshot and flag exactly what a new run would change.
 
-**UX.md**　`Diff parameters` → `No changes`　·　Undo / 返回　`Close diff`
+**Base example · 基础示例**　`Change seed to 92` → `Unsaved seed 92`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replicate-design.png)
+
+**UX.md**　`Diff parameters` → `No changes`　·　Undo / 返回　`Close diff`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replicate-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -527,9 +529,7 @@ Keep the saved run immutable. Compare pending parameters against the snapshot an
 <details>
 <summary>Try both pages · 试一试　Change seed to 92</summary>
 
-`Change seed to 92` → `Unsaved seed 92`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L324)
 
@@ -545,7 +545,9 @@ Keep the saved run immutable. Compare pending parameters against the snapshot an
 
 Use the space below the frame for a proportional trim track. Preview the selected interval before committing and keep the source recoverable.
 
-**UX.md**　`Preview range` → `Loop · 04–10`　·　Undo / 返回　`Exit range preview`
+**Base example · 基础示例**　`Trim to selection` → `Clip duration · 6 s`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/runwayml-design.png)
+
+**UX.md**　`Preview range` → `Loop · 04–10`　·　Undo / 返回　`Exit range preview`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/runwayml-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -554,9 +556,7 @@ Use the space below the frame for a proportional trim track. Preview the selecte
 <details>
 <summary>Try both pages · 试一试　Trim to selection</summary>
 
-`Trim to selection` → `Clip duration · 6 s`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Edit list**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Edit list**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L339)
 
@@ -572,7 +572,9 @@ Use the space below the frame for a proportional trim track. Preview the selecte
 
 Show the assumptions behind capacity alongside comparable time units. Recompute both estimates on every concurrency change.
 
-**UX.md**　`Use hourly rates` → `4,800 requests / h`　·　Undo / 返回　`Use minute rates`
+**Base example · 基础示例**　`Double concurrency` → `16 workers`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/together.ai-design.png)
+
+**UX.md**　`Use hourly rates` → `4,800 requests / h`　·　Undo / 返回　`Use minute rates`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/together.ai-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -581,9 +583,7 @@ Show the assumptions behind capacity alongside comparable time units. Recompute 
 <details>
 <summary>Try both pages · 试一试　Double concurrency</summary>
 
-`Double concurrency` → `16 workers`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Workload**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Workload**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L355)
 
@@ -599,7 +599,9 @@ Show the assumptions behind capacity alongside comparable time units. Recompute 
 
 Preview the restore target beside the working build. A failed build stays in history and previewing v1 never overwrites v2.
 
-**UX.md**　`Compare with v1` → `Restore target`　·　Undo / 返回　`Close comparison`
+**Base example · 基础示例**　`Restore v1` → `v1 restored`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design.png)
+
+**UX.md**　`Compare with v1` → `Restore target`　·　Undo / 返回　`Close comparison`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -608,9 +610,7 @@ Preview the restore target beside the working build. A failed build stays in his
 <details>
 <summary>Try both pages · 试一试　Restore v1</summary>
 
-`Restore v1` → `v1 restored`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Revision notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Revision notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L374)
 
@@ -626,7 +626,9 @@ Preview the restore target beside the working build. A failed build stays in his
 
 Isolate the failure line without consuming buffered events. Preserve the pause state and show the newer count while the filter is active.
 
-**UX.md**　`Failures only` → `1 timeout`　·　Undo / 返回　`All events`
+**Base example · 基础示例**　`Pause and inspect` → `3 newer events`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/voltagent-design.png)
+
+**UX.md**　`Failures only` → `1 timeout`　·　Undo / 返回　`All events`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/voltagent-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -635,9 +637,7 @@ Isolate the failure line without consuming buffered events. Preserve the pause s
 <details>
 <summary>Try both pages · 试一试　Pause and inspect</summary>
 
-`Pause and inspect` → `3 newer events`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Trace context**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Trace context**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L397)
 
@@ -653,7 +653,9 @@ Isolate the failure line without consuming buffered events. Preserve the pause s
 
 Put a parser check directly below the response sample. Re-evaluate the same string client on each release so a breaking shape is easy to spot.
 
-**UX.md**　`Test string client` → `String accepted`　·　Undo / 返回　`Close client check`
+**Base example · 基础示例**　`v2.1` → `March 18`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/x.ai-design.png)
+
+**UX.md**　`Test string client` → `String accepted`　·　Undo / 返回　`Close client check`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/x.ai-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -662,9 +664,7 @@ Put a parser check directly below the response sample. Re-evaluate the same stri
 <details>
 <summary>Try both pages · 试一试　v2.1</summary>
 
-`v2.1` → `March 18`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Migration notes**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Migration notes**，按 Esc 返回，核对操作结果是否保留。
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L411)
 

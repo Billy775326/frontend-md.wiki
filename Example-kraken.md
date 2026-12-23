@@ -6,23 +6,59 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/kraken/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L701) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L42)
-
 ## DESIGN.md
 
-**Visual reference · 视觉参考**　Purple emphasis on white gives the active rule a clear focal point.
+> **Price alert**
+>
+> Set a direction for an alert on a fictional currency pair.
 
-The main task comes first. **Alert details** follows below. 主任务在上，相关资料在页面下方。
+**Base example · 基础示例**　`Below` → `falls below`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Demo pair · AUR / USD
+100 USD
+Above
+Below
+Notify me when AUR falls below $100.
+Rule preview · No notification sent
+~~~
+
+</details>
+
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/kraken/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L42)
 
 [![Kraken · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png)
 
+**Visual reference · 视觉参考**　Purple emphasis on white gives the active rule a clear focal point.
+
 ## DESIGN.md + UX.md
 
-[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
+Test the direction with prices on either side of the threshold and at equality. Keep the test separate from enabling notifications. 用低于、等于和高于阈值的三个样本验证方向，测试不会启用通知。
 
 **UX.md**　`Test threshold` → `$100 · No alert`　·　Undo / 返回　`Close test`
 
-Test the direction with prices on either side of the threshold and at equality. Keep the test separate from enabling notifications. 用低于、等于和高于阈值的三个样本验证方向，测试不会启用通知。
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Demo pair · AUR / USD
+100 USD
+Above
+Below
+Notify me when AUR rises above $100.
+Rule preview · No notification sent
+Close test
+$99 · No alert
+$100 · No alert
+$101 · Alert
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
 
 [![Kraken · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)
 
@@ -30,11 +66,9 @@ Test the direction with prices on either side of the threshold and at equality. 
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#kraken`
 
-`Below` → `falls below`
+Choose a version and reset before each action. Open **Alert details** and press Esc to verify the result is retained.
 
-Reset the UX version before trying the second image. **UX.md**　`Test threshold` → `$100 · No alert`　·　Undo / 返回　`Close test`
-
-切换到第二版并重置，再按上面的操作复现右图。打开 **Alert details**，按 Esc 返回，核对操作结果是否保留。
+每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Alert details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
@@ -48,7 +82,7 @@ Group instrument, direction and threshold into a readable condition. Preview the
 
 The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/kraken.md) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/kraken.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L701) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts)
 
 ---
 
