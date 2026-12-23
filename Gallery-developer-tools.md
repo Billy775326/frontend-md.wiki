@@ -34,9 +34,9 @@ Make the active revision, environment or command unambiguous before changing any
 
 执行前明确版本、环境和命令范围，执行后能回到原代码位置。
 
-Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+Both versions use the same visual reference and fictional records. Select an image for its full size.
 
-左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
+两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
 
 ## Bitbucket · 合并前审核
 

@@ -47,15 +47,21 @@ Follow the user's decision. A conversation needs control over what is kept, a ge
 | Select and reproduce models · 选型与复现 | [Cohere](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/cohere/UX.md) · [Hugging Face](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/huggingface/UX.md) · [Mistral AI](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/mistral.ai/UX.md) · [Ollama](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/ollama/UX.md) · [Replicate](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/replicate/UX.md) · [Together AI](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/together.ai/UX.md) · [xAI](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/x.ai/UX.md) |
 | Inspect and debug · 诊断与调试 | [LangChain](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/langchain/UX.md) · [OpenCode AI](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/opencode.ai/UX.md) · [VoltAgent](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/voltagent/UX.md) |
 
-Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+Both versions use the same visual reference and fictional records. Select an image for its full size.
 
-左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
+两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
 
 ## Anthropic · 研究简报审阅
 
 **Review a research brief**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/anthropic/UX.md)
 
 象牙色长文靠粗体引句定位结论，引用跳转后回到原句，避免卡片切断论证。
+
+**Journey · 完整流程**　Read the third finding, check who was studied and return to the same sentence. Open the second citation to try a failed lookup. 从第三条结论核实样本范围，再回到原句。第二条引用可体验失败重试。
+
+**体验目标**　让读者分清研究观察与适用范围，查证后接着读。示例中的 12 次桌面阅读均为虚构数据，无法据此推断手机上的表现。
+
+Both images show the result of **Evidence [3]**. 两版在同一步截图，下方另列可尝试的专属操作。
 
 Anchor the study limits to Finding 03. Keep the passage on screen so readers can judge whether the evidence applies to them.
 
@@ -72,11 +78,11 @@ Anchor the study limits to Finding 03. Keep the passage on screen so readers can
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Study notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/anthropic.js#L1)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L1) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/anthropic.js#L1) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## Character.AI · 角色试聊
 
@@ -99,7 +105,7 @@ Let visitors steer a sample conversation before committing. Put the optional fol
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **About Mika**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L17)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
 
 </details>
 
@@ -110,6 +116,12 @@ Let visitors steer a sample conversation before committing. Put the optional fol
 **Revise a long draft**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/claude/UX.md)
 
 暖白正文保留阅读节奏，选中段落再比较修改，珊瑚色只强调采纳。
+
+**Journey · 完整流程**　Read the draft, accept the first edit and decline the second. Undo just the second decision, then check the proposed wording in the reading preview. 通读改稿，采纳第一处，拒绝第二处。只撤销第二次决定，核对预览里的文字。
+
+**体验目标**　作者掌握最后决定权。能看懂建议为什么出现、哪些文字已生效、哪些还可以单独撤销。
+
+Both images show the result of **Accept revision**. 两版在同一步截图，下方另列可尝试的专属操作。
 
 Give the editor a clean reading pass between reviewing the diff and accepting it. Protect both surrounding sentences and keep undo within the passage.
 
@@ -126,11 +138,11 @@ Give the editor a clean reading pass between reviewing the diff and accepting it
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Editorial brief**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L36)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/claude.js#L1)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-claude) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L19) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-claude) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/claude.js#L1) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Cohere · 检索实验对比
 
@@ -153,11 +165,11 @@ Compute a difference only across matched evaluation sets. On a dataset switch, r
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Evaluation setup**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L59)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L20)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-cohere) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L34) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-cohere) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L3) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## DeepSeek · 首次提问
 
@@ -180,11 +192,11 @@ Offer a locally saved draft before sending. Keep the cobalt action for submittin
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Research notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L80)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L41)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-deepseek) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L48) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-deepseek) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L17) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#user-content-examples)
 
 ## ElevenLabs · 声音试听选型
 
@@ -207,11 +219,11 @@ Use the waveform as the playback ruler. A phrase jump should move one playhead a
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Voice direction**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L95)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L56)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-elevenlabs) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L61) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-elevenlabs) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L30) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## Gemini · 带附件提问
 
@@ -234,11 +246,11 @@ Resolve the failed chip inside the composer. Retry only the chart or remove it w
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Source library**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L121)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L82)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-gemini) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L72) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-gemini) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L41) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Hugging Face · 模型仓库选型
 
@@ -261,11 +273,11 @@ Disambiguate identical model slugs with a revision-pinned import preview. Refres
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Evaluation brief**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L141)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L102)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-huggingface) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L84) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-huggingface) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L53) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
 
 ## Jobright · 职位匹配初筛
 
@@ -288,11 +300,11 @@ Show which portfolio evidence supports each recommendation. Hiding a role must r
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Search preferences**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L156)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L117)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-jobright) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L96) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-jobright) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L65) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## LangChain · 智能体执行追踪
 
@@ -315,11 +327,11 @@ Bind each trace node to its measured duration. Show the three calls on one scale
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L176)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L137)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-langchain) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L110) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-langchain) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L79) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Midjourney · 生成图变体评选
 
@@ -342,11 +354,11 @@ Lock both crops to the same magnification so the horizon remains comparable as c
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Art direction**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L199)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L160)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-midjourney) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L128) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-midjourney) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L97) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Minimax · 多模态模型选型
 
@@ -369,11 +381,11 @@ Translate the shot duration into remaining capacity for each model. Expose the e
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Shot brief**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L217)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L178)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-minimax) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L138) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-minimax) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L107) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Mistral AI · 模型部署路径选择
 
@@ -396,11 +408,11 @@ Keep the choice of hosting upstream of the checklist. Replace region and access 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Project needs**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L237)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L198)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mistral-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L152) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mistral-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L121) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Ollama · 本地安装验证
 
@@ -423,11 +435,11 @@ Separate the package action from checking the installed version. Compare the ret
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L255)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L216)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ollama) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L166) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ollama) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L135) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## OpenAI · 研究发布归档
 
@@ -450,11 +462,11 @@ Let the feature open in reading order without losing the archive query. Returnin
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **In this edition**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L266)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L227)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-openai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L177) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-openai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L146) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## OpenCode AI · 终端命令查阅
 
@@ -477,11 +489,11 @@ Separate executable text from the prompt and output. Let a reader inspect the ar
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Options**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L284)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L245)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-opencode-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L191) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-opencode-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L160) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Perplexity · 回答引用核验
 
@@ -504,11 +516,11 @@ Attach each source to the exact clause it supports. Highlight that clause when e
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Reading list**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L298)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L259)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-perplexity) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L202) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-perplexity) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L171) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## Replicate · 推理结果复现
 
@@ -531,11 +543,11 @@ Keep the saved run immutable. Compare pending parameters against the snapshot an
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L324)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L285)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-replicate) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L215) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-replicate) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L184) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Runway · 视频片段裁切
 
@@ -558,11 +570,11 @@ Use the space below the frame for a proportional trim track. Preview the selecte
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Edit list**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L339)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L300)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-runwayml) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L227) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-runwayml) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L196) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#user-content-examples)
 
 ## Together AI · 推理资源估算
 
@@ -585,11 +597,11 @@ Show the assumptions behind capacity alongside comparable time units. Recompute 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Workload**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L355)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L316)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-together-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L235) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-together-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L204) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## v0 · 生成页面迭代
 
@@ -612,11 +624,11 @@ Preview the restore target beside the working build. A failed build stays in his
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Revision notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L374)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L335)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-v0) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L251) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-v0) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L220) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#user-content-examples)
 
 ## VoltAgent · 智能体事件排查
 
@@ -639,11 +651,11 @@ Isolate the failure line without consuming buffered events. Preserve the pause s
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Trace context**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L397)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L358)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-voltagent) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L266) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-voltagent) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L235) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 ## xAI · 模型版本变更阅读
 
@@ -666,10 +678,10 @@ Put a parser check directly below the response sample. Re-evaluate the same stri
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Migration notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L411)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L372)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-x-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L278) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-x-ai) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L247) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

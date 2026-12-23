@@ -23,9 +23,9 @@ Help people compare compatible options without losing preferences. Recheck avail
 
 保留已选偏好，按兼容条件对比，下单前复核可用性。
 
-Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+Both versions use the same visual reference and fictional records. Select an image for its full size.
 
-左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
+两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
 
 ## Airbnb · 住宿候选比较
 

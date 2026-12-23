@@ -29,9 +29,9 @@ Make identity, units, timing and commitment visible together. Separate calculati
 
 把对象、金额单位、时间和生效条件放在一起，区分试算、复核与实际入账。
 
-Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+Both versions use the same visual reference and fictional records. Select an image for its full size.
 
-左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
+两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
 
 ## Binance · 行情自选观察
 

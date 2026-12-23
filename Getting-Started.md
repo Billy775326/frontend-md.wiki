@@ -22,6 +22,10 @@ Open `examples/queue/index.html`. Choose **Linear · Review**, search for **Mobi
 
 <a name="project"></a>
 
+### 3. Check what a reader understood
+
+In the gallery select **5 journeys**, then [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic). Ask whether the study supports a claim about phone readers. Try both versions with a reset between attempts. Find the restriction in the third citation. Try the second citation, retry the failed lookup and press Escape. Check which sentence has focus. The sample covers desktop reading only. A successful click alone cannot tell you if a reader caught that distinction.
+
 ## Use in a project
 
 Start with one workflow. Keep your existing project instructions and merge only the rules that apply.

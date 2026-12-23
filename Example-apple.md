@@ -6,6 +6,12 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
+**Journey · 完整流程**　Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together. 选择 512 GB，查看银色外观，进入配置复核后返回展台。确认容量、外观仍是原选择。
+
+**体验目标**　看外观、比容量、复核选择是同一段体验。切换角度和返回展台不会改变选择，复核也不会创建订单。
+
+Both images show the result of **512 GB**. 两版在同一步截图，下方另列可尝试的专属操作。
+
 ## DESIGN.md
 
 > **Choose storage**
@@ -18,17 +24,24 @@ Two local implementations, one visual reference and the same fictional data. 两
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
+Store
+Studio　 /　 Gallery
+Specifications
 Studio
-Storage
+Review configuration
+STUDIO　 /　 SILVER
+Choose storage
+One display. Two capacities.
+View silver finish
 256 GB
 512 GB
 512 GB selected · Silver
-Same screen and finish
+Silver aluminum and the same display in both configurations.
 ~~~
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/apple/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L26)
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/apple/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/apple.js#L1)
 
 [![Apple · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png)
 
@@ -38,27 +51,31 @@ Same screen and finish
 
 Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size. 仅对比存储容量，屏幕和银色外观合并为共同项，选择变化时更新高亮。
 
-**UX.md**　`Compare storage` → `Twice the space`　·　Undo / 返回　`Close storage comparison`
+**Same action · 同一步操作**　`512 GB` → `512 GB selected`
 
 <details>
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
+Store
+Studio　 /　 Gallery
+Specifications
 Studio
-Storage
+512 GB · Silver
+Review configuration
+STUDIO　 /　 SILVER
+Choose storage
+One display. Two capacities.
+View silver finish
 256 GB
 512 GB
-256 GB selected · Silver
-Same screen and finish
-Close storage comparison
-Storage | Relative capacity
-256 GB | Base
-512 GB | Twice the space
+512 GB selected · Silver
+Compare storage
 ~~~
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/apple/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L29)
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/apple/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/apple.js#L1)
 
 [![Apple · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png)
 
@@ -70,6 +87,35 @@ Choose a version and reset before each action. Open **Specifications** and press
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Specifications**，按 Esc 返回，核对操作结果是否保留。
 
+**UX.md**　`Compare storage` → `Twice the space`　·　Undo / 返回　`Close storage comparison`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Store
+Studio　 /　 Gallery
+Specifications
+Studio
+256 GB · Silver
+Review configuration
+STUDIO　 /　 SILVER
+Choose storage
+One display. Two capacities.
+View silver finish
+256 GB
+512 GB
+256 GB selected · Silver
+Close storage comparison
+256 GB · Base
+512 GB · Twice the space
+Same display and silver finish
+~~~
+
+</details>
+
+**试走路径**　选 512 GB，查看两档的差异，切到背面后复核配置。返回时验证机身角度、银色和容量都保留。
+
 ## Review · 设计评审
 
 Keep the current configuration in a concise bar. Align only changed specifications when comparing two variants.
@@ -80,7 +126,7 @@ Keep the current configuration in a concise bar. Align only changed specificatio
 
 **Check in your project · 项目验收**　Change storage and return to the gallery. The bar retains the selected capacity and matching summary.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/apple.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L853) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 

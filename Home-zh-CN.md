@@ -1,8 +1,14 @@
 [English](https://github.com/Billy775326/frontend-md/wiki) · [快速入门](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) · [按交互问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [全部 134 套示例](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
-## 用 frontend-md 设计一个页面
+## 面向 AI 辅助前端开发的设计决策指南
 
-从用户要完成的任务出发，决定控件放在哪里、操作后如何反馈、出错后怎样继续。每套方案都配有视觉参考和具体任务。可以直接看图，也可以[下载示例动手操作](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)。
+从用户要做的判断出发，保留帮助他们定位的视觉线索，决定每一步怎么操作，再检查能否确认结果、从失误中恢复。[设计决策指南](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)说明如何把示例用到自己的业务里。
+
+### 先试五套完整流程
+
+[查证研究范围](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) · [逐条审稿](https://github.com/Billy775326/frontend-md/wiki/Example-claude) · [连续审阅计划](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) · [跨行比较批次](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [复核产品配置](https://github.com/Billy775326/frontend-md/wiki/Example-apple)
+
+五套样板的两版都在同一步截图。其余 129 套聚焦单项交互。可以[下载示例动手操作](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)，再想想怎样请用户验证这些设计假设。
 
 ### 同一张监测列表，UX.md 改变了什么？
 
@@ -12,7 +18,7 @@
 | --- | --- |
 | [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png) | [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png) |
 
-第一版把计划放在表格下方。第二版点 **Show remaining questions** 直接核对各模型剩余题数。试着筛选 `Orion`，查看任务，切到计划再返回。检查筛选词和原任务是否保留。[查看 IBM 整页对照](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
+两图都是点击 **Search visibility** 后的任务 #2。右图在详情里列出剩余 8 题和样题。试试 **Show remaining questions**，在整列比较剩余题数。再筛选 Atlas，进入已完成任务，改名后取消。核对筛选条件和任务是否保留。[查看 IBM 整页对照](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
 
 ### 从你的任务开始
 

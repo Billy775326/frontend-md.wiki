@@ -35,9 +35,9 @@ Keep the reader, viewer or shopper oriented when content changes. Preserve the c
 
 更新内容时保留正在看的条目、阅读位置或播放时间，按媒介选择控制方式。
 
-Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+Both versions use the same visual reference and fictional records. Select an image for its full size.
 
-左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
+两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
 
 ## 1win · 实时赛程跟踪
 
@@ -99,6 +99,12 @@ Let a reader mark the current bulletin before loading updates. Keep the earlier 
 
 交替明暗展台保留悬浮配置摘要，对比时优先显示差异规格。
 
+**Journey · 完整流程**　Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together. 选择 512 GB，查看银色外观，进入配置复核后返回展台。确认容量、外观仍是原选择。
+
+**体验目标**　看外观、比容量、复核选择是同一段体验。切换角度和返回展台不会改变选择，复核也不会创建订单。
+
+Both images show the result of **512 GB**. 两版在同一步截图，下方另列可尝试的专属操作。
+
 Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size.
 
 **Base example · 基础示例**　`512 GB` → `512 GB selected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design.png)
@@ -114,11 +120,11 @@ Compare storage without repeating shared finishes and screen specifications. Kee
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Specifications**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L29)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/apple.js#L1)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L26) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/apple.js#L1) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## DJI · 摄影设备选型
 
@@ -141,11 +147,11 @@ Keep the frame and its capture settings together. Use a contact sheet to compare
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Shoot notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L52)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L29)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dji) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L38) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dji) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L26) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Ghost · 邮件简报审稿
 
@@ -168,11 +174,11 @@ Separate test delivery from the subscriber count. Keep the full audience visibly
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L72)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L49)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L46) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L34) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## HP · 设备支持查询
 
@@ -195,17 +201,23 @@ Tie the package check to model and OS together. Update the package identifier wh
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L92)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L69)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hp) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L57) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hp) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L45) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## IBM · 跨行比较监测批次
 
 **Compare monitoring runs**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md)
 
 平面表格对齐批次与时间，任务名进入详情，避免重复入口挤占数据列。
+
+**Journey · 完整流程**　Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task. 比较两组批次，筛选 Atlas，进入已完成任务并取消改名。清除筛选后核对运行中任务的限制。
+
+**体验目标**　不用逐个进入详情就能判断进度。维护动作只作用于已核对的任务，取消后仍然回到原来的筛选结果。
+
+Both images show the result of **Search visibility**. 两版在同一步截图，下方另列可尝试的专属操作。
 
 Keep task names as the row entry and compare planned versus remaining work by model. Leave editing out of running rows.
 
@@ -222,11 +234,11 @@ Keep task names as the row entry and compare planned versus remaining work by mo
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L107)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L71) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## NVIDIA · 性能基准对比
 
@@ -249,11 +261,11 @@ Calculate a frame-rate gap only at matched resolution. Suspend the result while 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Test setup**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L126)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L84)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L95) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L59) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Oura · 每日趋势回顾
 
@@ -276,11 +288,11 @@ Pair the visual week with a count of recorded days. Retain the missing day in th
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Coverage**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L137)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L95)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L106) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L70) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Pinterest · 灵感素材收藏
 
@@ -303,11 +315,11 @@ Inspect the Travel board without unmounting the gallery. Update membership immed
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Board notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L157)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L115)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L128) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L92) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
 
 ## PlayStation · 游戏版本内容核对
 
@@ -330,11 +342,11 @@ Let a buyer focus on edition differences. Preserve hardware selection and explai
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L168)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L126)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L140) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L104) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## SpaceX · 任务时间线跟踪
 
@@ -357,11 +369,11 @@ Attach a time conversion to the mission clock independently of video. Propagate 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L182)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L140)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L152) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L116) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Spotify · 播放队列排序
 
@@ -384,11 +396,11 @@ Use a compact now-playing view while rearranging the queue. Preserve the playhea
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L193)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L151)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L163) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L127) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Suno · 生成歌曲多版本试听
 
@@ -411,11 +423,11 @@ Offer a common zero point for auditioning takes of unequal length. Restore the o
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Recording notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L211)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L169)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-suno) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L175) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-suno) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L139) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## The Verge · 科技资讯速览
 
@@ -438,11 +450,11 @@ Pin a story by its publication time in the reading list. Keep it reachable even 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **More stories**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L232)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L190)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L186) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L150) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Threads · 社交回复链阅读
 
@@ -465,11 +477,11 @@ Attach the composer to Robin’s reply. Keep the author and the in-progress text
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Conversation details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L243)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L201)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-threads) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L200) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-threads) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L164) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
 
 ## Uber · 上车点确认
 
@@ -492,11 +504,11 @@ Offer a textual pickup card keyed to the active gate. Recompute the landmark and
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Location details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L253)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L211)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L211) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L175) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## Vodafone · 通信套餐余量核对
 
@@ -519,11 +531,11 @@ Compare cycles as signed changes in each allowance’s own unit. Reverse the sig
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Plan details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L271)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L229)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L223) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L187) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## WIRED · 长篇专题阅读
 
@@ -546,10 +558,10 @@ Bring the weekly increase into the paragraph. Keep the exhibit reachable for rea
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Reporting notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L290)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L248)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L235) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L199) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

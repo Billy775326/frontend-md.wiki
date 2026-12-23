@@ -6,6 +6,12 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
+**Journey · 完整流程**　Read the third finding, check who was studied and return to the same sentence. Open the second citation to try a failed lookup. 从第三条结论核实样本范围，再回到原句。第二条引用可体验失败重试。
+
+**体验目标**　让读者分清研究观察与适用范围，查证后接着读。示例中的 12 次桌面阅读均为虚构数据，无法据此推断手机上的表现。
+
+Both images show the result of **Evidence [3]**. 两版在同一步截图，下方另列可尝试的专属操作。
+
 ## DESIGN.md
 
 > **Can readers trace a claim?**
@@ -18,16 +24,33 @@ Two local implementations, one visual reference and the same fictional data. 两
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-FIELD NOTES / READING STUDY / 03
-Finding 03. Readers returned to the passage more often when the citation appeared beside the claim.
-Appendix C
-Eight of twelve readers returned unaided. Small sample, desktop only.
+ANTHROPIC
+Research
+Study notes
+FIELD NOTES　 /　 READING STUDY　 /　 03
+Can readers trace a claim?
+How readers move between a research brief and its sources.
+Research desk　 ·　 1 min read
+01
+Reading order
+Readers looked for the main finding before checking the method. Evidence [1]
+02
+Finding the source
+A numbered reference gave readers a way to check the passage. Evidence [2]
+03
+Returning to the text
+Eight readers returned to the passage without help. Evidence [3]
+A return to the text tells us where a reader went. It cannot tell us whether they understood the claim.
+Appendix C　 /　 Study 03
+Eight of twelve readers returned unaided. The study covered short reports on desktop only.
 Return to finding 03
+Field notes　 /　 03
+Illustrative study
 ~~~
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/anthropic-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/anthropic/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L1)
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/anthropic-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/anthropic/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/anthropic.js#L1)
 
 [![Anthropic · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design.png)
 
@@ -37,24 +60,40 @@ Return to finding 03
 
 Anchor the study limits to Finding 03. Keep the passage on screen so readers can judge whether the evidence applies to them. 在引句旁就能核对样本范围，展开附录时仍看得见论点。
 
-**UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`
+**Same action · 同一步操作**　`Evidence [3]` → `Appendix C`
 
 <details>
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Finding 03
-Hide scope
-12 desktop sessions · Short reports only
-Mobile reading was outside the study.
-FIELD NOTES / READING STUDY / 03
-Finding 03. Readers returned to the passage more often when the citation appeared beside the claim.
-Evidence [3]
+ANTHROPIC
+Research
+Study notes
+FIELD NOTES　 /　 READING STUDY　 /　 03
+Can readers trace a claim?
+How readers move between a research brief and its sources.
+Research desk　 ·　 1 min read
+Check study scope
+01
+Reading order
+Readers looked for the main finding before checking the method. Evidence [1]
+02
+Finding the source
+A numbered reference gave readers a way to check the passage. Evidence [2]
+03
+Returning to the text
+Eight readers returned to the passage without help. Evidence [3]
+Appendix C　 /　 Study 03
+Eight of twelve readers returned unaided. The study covered short reports on desktop only.
+Return to finding 03
+A return to the text tells us where a reader went. It cannot tell us whether they understood the claim.
+Field notes　 /　 03
+Illustrative study
 ~~~
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/anthropic-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/anthropic/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/anthropic-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/anthropic/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/anthropic.js#L1)
 
 [![Anthropic · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png)
 
@@ -66,6 +105,39 @@ Choose a version and reset before each action. Open **Study notes** and press Es
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Study notes**，按 Esc 返回，核对操作结果是否保留。
 
+**UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+ANTHROPIC
+Research
+Study notes
+FIELD NOTES　 /　 READING STUDY　 /　 03
+Can readers trace a claim?
+How readers move between a research brief and its sources.
+Research desk　 ·　 1 min read
+Hide scope
+12 desktop sessions · Short reports only · Fictional study
+01
+Reading order
+Readers looked for the main finding before checking the method. Evidence [1]
+02
+Finding the source
+A numbered reference gave readers a way to check the passage. Evidence [2]
+03
+Returning to the text
+Eight readers returned to the passage without help. Evidence [3]
+A return to the text tells us where a reader went. It cannot tell us whether they understood the claim.
+Field notes　 /　 03
+Illustrative study
+~~~
+
+</details>
+
+**试走路径**　先问“这项观察适用于手机吗”，再查看第三条引证、回答问题并返回原句。打开第二条引证，重试后核对来源仍是 B。
+
 ## Review · 设计评审
 
 Let reviewers jump from a finding to its evidence in the same reading column. Return to the cited sentence.
@@ -76,7 +148,7 @@ Let reviewers jump from a finding to its evidence in the same reading column. Re
 
 **Check in your project · 项目验收**　Follow the third citation and return by keyboard. The third claim remains in view.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/anthropic.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L13) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 

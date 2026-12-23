@@ -32,9 +32,9 @@ Follow the working object across views. Keep drafts with the right person, threa
 
 视图变化时保留工作对象，按收件人、讨论串或记录隔离草稿，撤销只影响目标操作。
 
-Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+Both versions use the same visual reference and fictional records. Select an image for its full size.
 
-左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
+两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
 
 ## Arc · 产品迁移公告
 
@@ -204,6 +204,12 @@ Isolate the customer view from the internal handoff. Render only the current uns
 
 深灰列表配常驻详情，连续审阅时切换选中项，过滤后同步更新计划。
 
+**Journey · 完整流程**　Review the two mobile plans with the arrow keys. Mark a plan reviewed, filter to running tasks and reverse the review. 用方向键连续审阅两个移动端计划。标记已审、只看运行中，再撤销审阅。
+
+**体验目标**　让审阅人始终知道正在读哪条计划、还剩哪条没审。批次“运行完成”和人工“已经审阅”是两件独立的事。
+
+Both images show the result of **Mobile support answers**. 两版在同一步截图，下方另列可尝试的专属操作。
+
 Move between the two selected plans without leaving the split view. Recalculate remaining questions from the active result and retain the mobile scope.
 
 **Base example · 基础示例**　`Mobile support answers` → `#3 · Complete`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/linear.app-design.png)
@@ -219,11 +225,11 @@ Move between the two selected plans without leaving the split view. Recalculate 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Plan settings**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L97)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/linear.app.js#L1)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L80) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/linear.app.js#L1) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Loom · 录屏时间点评论
 
@@ -246,11 +252,11 @@ Let reviewers return from a seek to the original comment time. Leave the editabl
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Chapters**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L112)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L97)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-loom) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L92) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-loom) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L80) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Mintlify · 接口文档试用
 
@@ -273,11 +279,11 @@ Keep the request limit outside the language switch. Update the displayed paramet
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request fields**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L123)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L108)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mintlify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L107) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mintlify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L95) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## monday.com · 工作状态快速更新
 
@@ -300,11 +306,11 @@ Rehearse a failed status save only on Preview. Restore that cell and keep the ot
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L134)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L119)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-monday) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L118) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-monday) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L106) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## Notion · 共享文档大纲整理
 
@@ -327,11 +333,11 @@ Preview the entire subtree before changing indentation. Show the resulting path 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Document outline**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L160)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L145)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-notion) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L132) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-notion) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L120) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Resend · 邮件投递追踪
 
@@ -354,11 +360,11 @@ Preview the retry envelope using the message ID. Remove delivered addresses and 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L175)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L160)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-resend) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L145) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-resend) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L133) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#user-content-examples)
 
 ## SAP · 采购审批
 
@@ -381,11 +387,11 @@ Show the approval gap on the request before opening review. Route the exception 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L194)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L179)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sap) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L162) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sap) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L150) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Slack · 频道内回复讨论串
 
@@ -408,11 +414,11 @@ Preview channel sharing for one thread only. Keep each recipient and draft separ
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Channel details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L209)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L194)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-slack) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L182) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-slack) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L170) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Todoist · 快速记录待办
 
@@ -435,11 +441,11 @@ Review the exact typed title and inferred date as separate values. Removing the 
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Task details**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L234)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L219)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-todoist) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L194) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-todoist) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L182) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Zapier · 自动化步骤验证
 
@@ -462,10 +468,10 @@ Follow the source field through the mapping before notifying. Mark stale downstr
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
 
-[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L252)
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L237)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-zapier) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L204) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-zapier) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L192) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

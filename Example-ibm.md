@@ -6,6 +6,12 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
+**Journey · 完整流程**　Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task. 比较两组批次，筛选 Atlas，进入已完成任务并取消改名。清除筛选后核对运行中任务的限制。
+
+**体验目标**　不用逐个进入详情就能判断进度。维护动作只作用于已核对的任务，取消后仍然回到原来的筛选结果。
+
+Both images show the result of **Search visibility**. 两版在同一步截图，下方另列可尝试的专属操作。
+
 ## DESIGN.md
 
 > **Monitoring tasks**
@@ -18,17 +24,27 @@ Two local implementations, one visual reference and the same fictional data. 两
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Task | Model | Latest batch | Last run
-Search visibility | Orion | 4 / 12 · Running | 09:36 UTC
-Support answers | Atlas | 8 / 8 · Complete | 09:21 UTC
-Task #2 · Search visibility
-12 questions · Editing available after completion.
+IBM
+Field Lab　 /　 Operations
+Monitoring plan
+Workspace　 /　 Monitoring　 /　 Mobile
+Monitoring tasks
+Mobile　 ·　 2 of 2 tasks
+Task | Provider / Model | Latest batch | Last run · UTC
+Search visibility | Cedar / Orion | 4 / 12 · Running | 09:36 UTC
+Support answers | North / Atlas | 8 / 8 · Complete | 09:21 UTC
+Task #2　 /　 Search visibility
 Close detail
+Cedar / Orion　 ·　 09:36 UTC
+4 / 12　 Running
+Sampling plan　 /　 Mobile
+Discoverability across product searches
+Editing locked while this batch is running.
 ~~~
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ibm/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L71)
+[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ibm/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1)
 
 [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)
 
@@ -38,25 +54,36 @@ Close detail
 
 Keep task names as the row entry and compare planned versus remaining work by model. Leave editing out of running rows. 用任务名进入详情，在表格原位切换剩余题数。运行中不放编辑和删除入口。
 
-**UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
+**Same action · 同一步操作**　`Search visibility` → `Task #2`
 
 <details>
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Show progress
-Mobile sampling · UTC
-Mobile
-2 tasks · 1 running · 1 complete
-Task | Model | Remaining | Last run
-Search visibility | Orion | 8 left · Running | 09:36 UTC
-Support answers | Atlas | 0 left · Complete | 09:21 UTC
-Select a task to check its plan and run status.
+IBM
+Field Lab　 /　 Operations
+Monitoring plan
+Workspace　 /　 Monitoring　 /　 Mobile
+Monitoring tasks
+Mobile　 ·　 2 of 2 tasks
+Show remaining questions
+Task | Provider / Model | Latest batch | Last run · UTC
+Search visibility | Cedar / Orion | 4 / 12 · Running | 09:36 UTC
+Support answers | North / Atlas | 8 / 8 · Complete | 09:21 UTC
+Task #2　 /　 Search visibility
+Close detail
+Cedar / Orion　 ·　 09:36 UTC
+4 / 12　 Running
+8 questions remaining
+Sampling plan　 /　 Mobile
+Discoverability across product searches
+Where can I find the mobile release notes?
+Editing locked while this batch is running.
 ~~~
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L107)
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1)
 
 [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)
 
@@ -68,6 +95,29 @@ Choose a version and reset before each action. Open **Monitoring plan** and pres
 
 每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
 
+**UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+IBM
+Field Lab　 /　 Operations
+Monitoring plan
+Workspace　 /　 Monitoring　 /　 Mobile
+Monitoring tasks
+Mobile　 ·　 2 of 2 tasks
+Show progress
+Task | Provider / Model | Remaining | Last run · UTC
+Search visibility | Cedar / Orion | 8 left · Running | 09:36 UTC
+Support answers | North / Atlas | 0 left · Complete | 09:21 UTC
+Select a task name to review its sampling plan.
+~~~
+
+</details>
+
+**试走路径**　先比较剩余题数，再筛选 Atlas。打开已完成的任务，清空名称触发校验，取消并返回。核对原名、查询条件和焦点，再验证运行中任务没有改名按钮。
+
 ## Review · 设计评审
 
 Use the task name as the single route to its result.
@@ -78,7 +128,7 @@ Use the task name as the single route to its result.
 
 **Check in your project · 项目验收**　Compare two counts without opening detail, then inspect one task, cancel a rename and return to the same name. In the active list, each row has exactly one interactive target for this single-model fixture.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/ibm.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L885) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 

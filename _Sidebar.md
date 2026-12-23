@@ -2,6 +2,8 @@
 
 [Getting started](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [快速入门](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
+[Five journeys](https://github.com/Billy775326/frontend-md/blob/main/FRONTEND.md) · [五套完整流程](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)
+
 **Examples · 查找示例**
 
 - [134 UX.md · 专属规范](https://github.com/Billy775326/frontend-md/tree/main/ux)
