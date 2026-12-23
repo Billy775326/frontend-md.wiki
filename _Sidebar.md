@@ -27,10 +27,11 @@
 
 ### Enterprise · 企业应用
 
-- [Workflows · 按角色选型](https://github.com/Billy775326/frontend-md/wiki/Enterprise)
+- [Source studies · 源码案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise)
 - [Operations · 业务后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise#user-content-operations)
 - [Field · 现场作业](https://github.com/Billy775326/frontend-md/wiki/Enterprise#user-content-field)
-- [Admin · 权限与审计](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin)
+- [Service · 服务与协作](https://github.com/Billy775326/frontend-md/wiki/Enterprise#user-content-service)
+- [Admin · 角色映射](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin)
 
 ### Walkthrough · 监测任务
 

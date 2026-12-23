@@ -1,55 +1,67 @@
-[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise) / Operations · 业务后台
+[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)　[Compare · 同类案例　芋道 Yudao · Leave workflow · 请假发起与修订](https://github.com/Billy775326/frontend-md/wiki/Enterprise-apply)
 
-# OA · Return for revision · 串行审批与退回
+# OA / 芋道 Yudao · Task decisions · 审批退回与拒绝
 
-> 活动申请只有报价，请让申请人补齐材料。看看现在由谁处理，财务是否已经收到待办。
+> How does a reviewer send work back to a specific step?　审批人如何把任务退回到指定节点？
+
+[yudaocode/yudao-ui-admin-vue3 · 96de5789](https://github.com/yudaocode/yudao-ui-admin-vue3/tree/96de5789c50a6d89b794f5cb4dde65a075467a67) · [File change · 文件变更 2026-12-22](https://github.com/yudaocode/yudao-ui-admin-vue3/commit/9f79968fe6d00e8c3b0f5be3e762a3f99150dc6e) · [Project reference · 项目参考](https://doc.iocoder.cn/bpm/task-todo-done/)
+
+**Reading order · 阅读顺序**　Read the work queue first. Distinguish the return target and reason from the rejection action on the detail page.　先在待办清单定位流程摘要与发起人，再在详情页区分退回的目标节点、理由和拒绝动作。
+
+These images show our source reader. UX proposals have not been tested with participants. 对照图展示本项目的源码解读与 UX 建议，未采集产品运行截图、用户研究结果或业务记录。
 
 <a name="pair"></a>
 
-**Same step · 截图节点**　Add an agenda request to the revision note
-
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design.png" width="49%" align="top" alt="OA · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design-ux.png" width="49%" align="top" alt="OA · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design.png" width="49%" align="top" alt="芋道 Yudao · Task decisions · 审批退回与拒绝 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design-ux.png" width="49%" align="top" alt="芋道 Yudao · Task decisions · 审批退回与拒绝 · DESIGN.md + UX.md"></picture></summary>
 
 **DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design.png" width="100%" align="top" alt="OA · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design.png" width="100%" align="top" alt="芋道 Yudao · Task decisions · 审批退回与拒绝 · DESIGN.md"></picture>
 
 **DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design-ux.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design-ux.png" width="100%" align="top" alt="OA · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/oa/design-ux.png" width="100%" align="top" alt="芋道 Yudao · Task decisions · 审批退回与拒绝 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair)
 
 </details>
 
-The helper appends one request and identifies the next recipient. 快捷补充意见并说明下一位处理人。
+## Implementation · 现有实现
+
+### Task queue　待办定位
+
+The approval list exposes process context, initiator and time before handling.　待办展示流程信息、发起人和时间，提供办理入口。
+
+[index.vue · L205–250](https://github.com/yudaocode/yudao-ui-admin-vue3/blob/96de5789c50a6d89b794f5cb4dde65a075467a67/src/views/bpm/task/todo/index.vue#L205-L250)　`processInstance` `startUser` `createTime`
+
+### Return task　退回节点
+
+Return carries a target task definition and a reason.　退回请求带有目标节点标识和退回理由。
+
+[operation-button.vue · L575–595](https://github.com/yudaocode/yudao-ui-admin-vue3/blob/96de5789c50a6d89b794f5cb4dde65a075467a67/src/views/bpm/process-instance/detail/modules/operation-button.vue#L575-L595)　`targetTaskDefinitionKey` `returnReason`
+
+### Reject task　拒绝审批
+
+Rejection calls a separate operation with revision information.　拒绝使用独立操作，传递修订信息。
+
+[operation-button.vue · L420–432](https://github.com/yudaocode/yudao-ui-admin-vue3/blob/96de5789c50a6d89b794f5cb4dde65a075467a67/src/views/bpm/process-instance/detail/modules/operation-button.vue#L420-L432)　`rejectTask` `revisionId`
+
+## UX proposals · 体验建议
+
+**Task queue　待办定位**　Retain the current filters and row when returning from task detail.　办理后恢复筛选与行位置，移出待办时明确下一条任务。
+
+**Return task　退回节点**　Show the destination in the final action. Keep the reason if the target changes.　确认动作显示目标节点，节点失效时保留理由并重新选择。
+
+**Reject task　拒绝审批**　Separate rejection from return and name its process consequence before submission.　将拒绝与退回分开，提交前说明拒绝对当前流程的影响。
+
+**Verify in source · 源码复核**　Identify the return target and show which handler performs rejection.　指出退回目标字段与拒绝处理函数，确认两条路径各自的参数。
+
+**Scope · 边界**　Actual routing and eligible nodes depend on the deployed process model.　可退回节点、拒绝后的具体路由取决于已部署流程模型。
 
 [DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/oa/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/oa/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/oa/WORKFLOW.md) · [example.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/oa/example.js)
 
-## Try the workflow · 试走路径
+[Download ZIP · 下载仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html`. Read offline in English or Chinese. Follow source links online. 解压后可离线切换中英文和阅读模式，同类案例可并排阅读，查看上游源码需要联网。
 
-[Download ZIP · 下载并解压](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)　Open <code>enterprise/index.html</code> → **OA**
-
-Type Check date. → Add agenda request (or write a note) → Preview return → Edit note → Preview return → Return to Lin
-
-OA-116 returns to Lin with the full note. Verify that Finance still reads Not started. Ask the lead to explain how this differs from final refusal.
-
-## Decision · 设计取舍
-
-Avoid a generic reject icon next to the request title. Let the reviewer add an agenda request to their existing note and check the actual recipient before returning it.
-
-缺少议程时允许附加具体要求，已有意见不能被覆盖。预览时显示申请人和财务节点的后果。空白退回定位到意见框。
-
-## Sources and scope · 来源与边界
-
-[Power Automate · Sequential approvals](https://learn.microsoft.com/en-us/power-automate/sequential-modern-approvals)
-
-Sequential approvals distinguish stages and decisions. Returning an incomplete request to its author is a local extension with a review screen.
-
-流程管理员配置审批顺序与必交附件。真实系统应对当前节点、审批代理和请求版本二次校验。撤回与退回分别保留历史。
-
-Local simulation with fictional data. 本地演示使用虚构数据，尚未经过真实用户验证。
-
-[← All workflows · 返回企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)
+[Compare · 同类案例　芋道 Yudao · Leave workflow · 请假发起与修订](https://github.com/Billy775326/frontend-md/wiki/Enterprise-apply)

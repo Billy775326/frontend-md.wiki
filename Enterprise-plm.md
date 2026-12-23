@@ -1,55 +1,67 @@
-[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise) / Operations · 业务后台
+[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)　[Compare · 同类案例　InvenTree · Compare bills of materials · 装配物料清单对比](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv)
 
-# PLM · Engineering change · 物料清单版本评审
+# PLM / DocDokuPLM · BOM check-in · 物料清单级联签入
 
-> 说明支架下的紧固件改动，提交给评审人。车间接下来按哪个版本装配？
+> Does dismissing the revision note stop a cascade check-in?　取消填写修订说明会终止级联签入吗？
+
+[docdoku/docdoku-plm-front · 95bdbe3d](https://github.com/docdoku/docdoku-plm-front/tree/95bdbe3d45f2f271ea7c5c057e38229b42ec5c03) · [File change · 文件变更 2016-06-27](https://github.com/docdoku/docdoku-plm-front/commit/1f04c4bb784f64d34b05deee5cfd2b96c30d1737) · [Project reference · 项目参考](https://github.com/docdoku/docdoku-plm-front)
+
+**Reading order · 阅读顺序**　Read component identity, revision and lock owner on the same row. Treat cascade as a distinct scope.　在同一行核对部件、版本与签出人，将级联动作的影响范围单独标识。
+
+These images show our source reader. UX proposals have not been tested with participants. 对照图展示本项目的源码解读与 UX 建议，未采集产品运行截图、用户研究结果或业务记录。
 
 <a name="pair"></a>
 
-**Same step · 截图节点**　Choose Changed parts
-
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png" width="49%" align="top" alt="PLM · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png" width="49%" align="top" alt="PLM · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png" width="49%" align="top" alt="DocDokuPLM · BOM check-in · 物料清单级联签入 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png" width="49%" align="top" alt="DocDokuPLM · BOM check-in · 物料清单级联签入 · DESIGN.md + UX.md"></picture></summary>
 
 **DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png" width="100%" align="top" alt="PLM · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png" width="100%" align="top" alt="DocDokuPLM · BOM check-in · 物料清单级联签入 · DESIGN.md"></picture>
 
 **DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png" width="100%" align="top" alt="PLM · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png" width="100%" align="top" alt="DocDokuPLM · BOM check-in · 物料清单级联签入 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair)
 
 </details>
 
-Both additions retain parent 20 and live revision B. 两个增量仍能追溯到父项 20。
+## Implementation · 现有实现
+
+### Component state　部件状态
+
+The template distinguishes own and other checkouts and shows the checkout user.　模板区分本人和他人签出，并显示签出人。
+
+[bom_item.html · L7–44](https://github.com/docdoku/docdoku-plm-front/blob/95bdbe3d45f2f271ea7c5c057e38229b42ec5c03/app/product-structure/js/templates/bom_item.html#L7-L44)　`isCheckoutByConnectedUser` `getNumber` `getVersion` `getCheckOutUserName`
+
+### Cascade check-in　级联签入
+
+The cancel handler calls cascade check-in with a null note in this revision.　此版本取消说明时仍调用级联签入函数，说明参数为空。
+
+[bom_header_view.js · L78–106](https://github.com/docdoku/docdoku-plm-front/blob/95bdbe3d45f2f271ea7c5c057e38229b42ec5c03/app/product-structure/js/views/bom_header_view.js#L78-L106)　`checkedPath` `cascadeCheckin` `prompt-cancel` `iterationNote`
+
+### Selection scope　选择范围
+
+The toolbar evaluates selection count and permissions.　工具栏根据选择数量和权限更新可用性。
+
+[bom_header_view.js · L150–176](https://github.com/docdoku/docdoku-plm-front/blob/95bdbe3d45f2f271ea7c5c057e38229b42ec5c03/app/product-structure/js/views/bom_header_view.js#L150-L176)　`onOnePathSelected` `onSeveralPathSelected` `canCheckout`
+
+## UX proposals · 体验建议
+
+**Component state　部件状态**　Pair the lock icon with the owner and lifecycle state.　锁图标旁常显签出人与生命周期状态。
+
+**Cascade check-in　级联签入**　Separate skipping the note from cancelling the operation. A true cancel must issue no request.　分开“跳过说明并签入”和“取消签入”，后者不应发出签入请求。
+
+**Selection scope　选择范围**　Name the selected scope and explain why a cascade action is unavailable.　写清选中范围和级联入口禁用原因。
+
+**Verify in source · 源码复核**　Trace both prompt handlers and check the argument passed on cancellation.　对照两个说明框回调，检查取消时传入的参数。
+
+**Scope · 边界**　Historical frontend behavior only. The handler does not prove a server write succeeded.　仅涉及历史前端行为，调用函数无法证明服务端已写入。
 
 [DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/plm/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/plm/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/plm/WORKFLOW.md) · [example.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/plm/example.js)
 
-## Try the workflow · 试走路径
+[Download ZIP · 下载仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html`. Read offline in English or Chinese. Follow source links online. 解压后可离线切换中英文和阅读模式，同类案例可并排阅读，查看上游源码需要联网。
 
-[Download ZIP · 下载并解压](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)　Open <code>enterprise/index.html</code> → **PLM**
-
-Changed parts → Review change → Compare again → Review change → Request approval
-
-ECO-32 waits for approval. The quantities are each 4 → 6, two additional bolts and two additional washers. B remains live.
-
-## Decision · 设计取舍
-
-A flat list of changed SKUs loses the affected parent. Keep path 20 visible when filtering and separate requesting review from applying C.
-
-只看变化时保留部件路径，旧值与新值并排，额外列出增量。返回后恢复筛选，送审回执明确生产仍使用 B。
-
-## Sources and scope · 来源与边界
-
-[Odoo · Engineering change orders](https://github.com/odoo/documentation/blob/19.0/content/applications/inventory_and_mrp/plm/manage_changes/engineering_change_orders.rst)
-
-Engineering change orders can compare a revised bill of materials with the current version. Verification and application can be separate stages.
-
-研发管理员配置评审与发布权限。正式应用需检查基线版本、生效日、替代料和在制工单。并发改版时重新比较。
-
-Local simulation with fictional data. 本地演示使用虚构数据，尚未经过真实用户验证。
-
-[← All workflows · 返回企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)
+[Compare · 同类案例　InvenTree · Compare bills of materials · 装配物料清单对比](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv)

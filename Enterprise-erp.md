@@ -1,55 +1,67 @@
-[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise) / Operations · 业务后台
+[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)　[Compare · 同类案例　Odoo · Request for quotation · 询价转采购订单](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy)
 
-# ERP · Invoice matching · 采购三单匹配
+# ERP / ERPNext · Purchase invoice sources · 采购发票取数
 
-> 核对这张发票，找出需要补证的项目并告知相应岗位。现在账上发生了什么？
+> Which source supplies the invoice lines?　应付会计如何确定取数来源和日期口径？
+
+[frappe/erpnext · fc7d31b2](https://github.com/frappe/erpnext/tree/fc7d31b2946d8ea1de6681c01f6b3935e05abdf3) · [File change · 文件变更 2026-12-05](https://github.com/frappe/erpnext/commit/32171d72e3f02ef71dff71ede4e84b249d35a902) · [Project reference · 项目参考](https://docs.frappe.io/erpnext/purchase-invoice)
+
+**Reading order · 阅读顺序**　Keep the supplier and company above the item table. Compare order and receipt filters before inspecting a line.　先确定供应商与公司，再在物料表上方选择取数来源。两条路径共用物料列，切换时只强调筛选条件的差异。
+
+These images show our source reader. UX proposals have not been tested with participants. 对照图展示本项目的源码解读与 UX 建议，未采集产品运行截图、用户研究结果或业务记录。
 
 <a name="pair"></a>
 
-**Same step · 截图节点**　Exceptions only · INV-408
-
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design.png" width="49%" align="top" alt="ERP · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design-ux.png" width="49%" align="top" alt="ERP · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design.png" width="49%" align="top" alt="ERPNext · Purchase invoice sources · 采购发票取数 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design-ux.png" width="49%" align="top" alt="ERPNext · Purchase invoice sources · 采购发票取数 · DESIGN.md + UX.md"></picture></summary>
 
 **DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design.png" width="100%" align="top" alt="ERP · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design.png" width="100%" align="top" alt="ERPNext · Purchase invoice sources · 采购发票取数 · DESIGN.md"></picture>
 
 **DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design-ux.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design-ux.png" width="100%" align="top" alt="ERP · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design-ux.png" width="100%" align="top" alt="ERPNext · Purchase invoice sources · 采购发票取数 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair)
 
 </details>
 
-Unmatched units and their value stay beside line 02. 同一差异行显示 4 件和 96 美元。
+## Implementation · 现有实现
+
+### Invoice header　发票抬头
+
+The posting date and supplier bill date are separate fields.　过账日与供应商发票日期是两个字段。
+
+[purchase_invoice.json · L230–650](https://github.com/frappe/erpnext/blob/fc7d31b2946d8ea1de6681c01f6b3935e05abdf3/erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json#L230-L650)　`supplier` `company` `posting_date` `bill_no` `bill_date` `items`
+
+### Purchase order　采购订单
+
+The picker filters submitted orders by company and billing progress and excludes closed or held orders.　订单入口按公司和开票进度过滤已提交订单，排除关闭和暂停状态。
+
+[purchase_invoice.js · L169–193](https://github.com/frappe/erpnext/blob/fc7d31b2946d8ea1de6681c01f6b3935e05abdf3/erpnext/accounts/doctype/purchase_invoice/purchase_invoice.js#L169-L193)　`schedule_date` `per_billed` `supplier` `company`
+
+### Purchase receipt　采购收货
+
+The receipt picker uses posting date and excludes returns and certain terminal states.　收货入口按过账日期查询，排除退货及部分终态单据。
+
+[purchase_invoice.js · L195–218](https://github.com/frappe/erpnext/blob/fc7d31b2946d8ea1de6681c01f6b3935e05abdf3/erpnext/accounts/doctype/purchase_invoice/purchase_invoice.js#L195-L218)　`posting_date` `is_return` `qty` `amount` `billed_amt`
+
+## UX proposals · 体验建议
+
+**Invoice header　发票抬头**　Keep both date labels visible when space is tight.　窄屏也保留两种日期的完整标签，防止录反。
+
+**Purchase order　采购订单**　Explain the billing filter beside an empty list before suggesting a new invoice.　列表为空时先列出开票进度和状态限制，允许返回调整交货日期。
+
+**Purchase receipt　采购收货**　Clear the schedule filter on switching and name the date in the new filter.　切换时清掉订单交货日期条件，明确显示收货过账日，保留公司上下文。
+
+**Verify in source · 源码复核**　Verify the date key for each picker and identify the return exclusion.　核对两个入口的日期键，并指出收货入口的退货排除条件。
+
+**Scope · 边界**　The picker alone cannot establish three-way matching or posting authority.　取数条件无法证明系统已完成三单匹配或允许过账。
 
 [DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/erp/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/erp/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/erp/WORKFLOW.md) · [example.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/erp/example.js)
 
-## Try the workflow · 试走路径
+[Download ZIP · 下载仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html`. Read offline in English or Chinese. Follow source links online. 解压后可离线切换中英文和阅读模式，同类案例可并排阅读，查看上游源码需要联网。
 
-[Download ZIP · 下载并解压](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)　Open <code>enterprise/index.html</code> → **ERP**
-
-Exceptions only → Check receipt GR-513 → Back to match → Check receipt GR-513 → Send query to Receiving
-
-RQ-18 references line 02. USD 96 remains on hold. Reject the design if someone reads USD 1,392 as the disputed amount.
-
-## Decision · 设计取舍
-
-Do not bury each source in its own detail drawer. At the exception, show 20 billed minus 16 received, then four units at USD 24. Keep the filter when checking GR-513.
-
-缩小到异常行后，直接解释数量与金额的关系。收货岗可以补凭证，应付岗只能发起核查。送查后保留挂起状态，不能出现“已入账”反馈。
-
-## Sources and scope · 来源与边界
-
-[Microsoft Dynamics 365 · Three-way matching](https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching)
-
-The matching model compares ordered price and invoice price, plus received and invoiced quantities. This fixture fixes prices and isolates one quantity mismatch.
-
-审批阈值与三单匹配容差由财务管理员配置。生产环境重新核对凭证版本、单位与币种。已有并发收货时重新匹配，不能沿用旧差额。
-
-Local simulation with fictional data. 本地演示使用虚构数据，尚未经过真实用户验证。
-
-[← All workflows · 返回企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)
+[Compare · 同类案例　Odoo · Request for quotation · 询价转采购订单](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy)

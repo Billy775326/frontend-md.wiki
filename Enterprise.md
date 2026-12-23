@@ -1,46 +1,57 @@
 [Home](https://github.com/Billy775326/frontend-md/wiki) · [中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [134 visual references · 视觉图库](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
-# Enterprise workflows · 企业应用
+# Enterprise source studies · 企业应用源码案例
 
-Start with the person making the decision. Ten business systems and a separate access administration example each cover one workflow. 按角色选择业务流程，点击案例可就地展开两版截图。
+16 repositories · 14 categories · 25 page studies　/　16 个公开仓库，14 个分类，25 个页面案例
 
-[Administration · 系统管理](#user-content-administration) · [Field · 现场作业](#user-content-field) · [Operations · 业务后台](#user-content-operations) · [Self-service · 员工自助](#user-content-self-service)
+Each case covers a specific page or form at a pinned revision. A repository may contribute several cases. 同一项目可覆盖多个业务页面，分类数量不限制项目数量。
 
-<a name="administration"></a>
-
-## Administration · 系统管理
-
-- [ADMIN · Scoped access · 管理员授权与审计](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin) — Kai 需要核对东仓数量。只给他完成这项工作所需的能力，再收回权限并证明结果。
-
-<a name="field"></a>
-
-## Field · 现场作业
-
-- [WMS · Short picking · 库位扫描与短拣](https://github.com/Billy775326/frontend-md/wiki/Enterprise-wms) — 订单需要八件，现场只有六件。先试相邻库位，再按货架标签登记。下一位同事还需处理什么？
-- [MES · Production reporting · 工序报工](https://github.com/Billy775326/frontend-md/wiki/Enterprise-mes) — 上班次报了 48 件，其中 1 件不合格。本次合格 20 件，毛刺 2 件。记录后向交班人说明还剩多少。
+[Operations · 业务后台](#user-content-operations) · [Field · 现场作业](#user-content-field) · [Administration · 系统管理](#user-content-administration) · [Service · 服务与协作](#user-content-service)
 
 <a name="operations"></a>
 
 ## Operations · 业务后台
 
-- [ERP · Invoice matching · 采购三单匹配](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) — 核对这张发票，找出需要补证的项目并告知相应岗位。现在账上发生了什么？
-- [OA · Return for revision · 串行审批与退回](https://github.com/Billy775326/frontend-md/wiki/Enterprise-oa) — 活动申请只有报价，请让申请人补齐材料。看看现在由谁处理，财务是否已经收到待办。
-- [CRM · Duplicate review · 重复线索甄别](https://github.com/Billy775326/frontend-md/wiki/Enterprise-crm) — 同一家公司来了三条线索。整理重复联系，指出保留了谁的跟进记录，谁仍是独立联系人。
-- [SCM · Delay scenarios · 缺料交期推演](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scm) — 试算加急运输能挽回哪张订单。向主管提交方案，并说明还有谁会晚收到货。
-- [PLM · Engineering change · 物料清单版本评审](https://github.com/Billy775326/frontend-md/wiki/Enterprise-plm) — 说明支架下的紧固件改动，提交给评审人。车间接下来按哪个版本装配？
-- [QMS · Incoming inspection · 来料抽检与隔离](https://github.com/Billy775326/frontend-md/wiki/Enterprise-qms) — 用第三件的读数判断这批轴该如何处理。说明 10.05 毫米和 10.08 毫米的区别。
-- [BI · Drillthrough · 指标下钻与返回](https://github.com/Billy775326/frontend-md/wiki/Enterprise-bi) — 六月哪个区域的累计延迟最大？展示明细如何得到这个结果，再回到六月。
+| Area · 领域 | Case · 源码案例 |
+| --- | --- |
+|ERP | [Odoo · Request for quotation · 询价转采购订单](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy)<br>[ERPNext · Purchase invoice sources · 采购发票取数](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) |
+|SCM | [frePPLe · Purchase order status · 采购计划与入库](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scm)<br>[Odoo · Replenishment rules · 补货规则](https://github.com/Billy775326/frontend-md/wiki/Enterprise-supply) |
+|CRM | [Odoo · Merge opportunities · 商机合并向导](https://github.com/Billy775326/frontend-md/wiki/Enterprise-crm)<br>[Frappe CRM · Lead sync failures · 线索同步失败](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales) |
+|OA | [芋道 Yudao · Leave workflow · 请假发起与修订](https://github.com/Billy775326/frontend-md/wiki/Enterprise-apply)<br>[芋道 Yudao · Task decisions · 审批退回与拒绝](https://github.com/Billy775326/frontend-md/wiki/Enterprise-oa) |
+|HRM | [Frappe HR · Leave application · 移动端请假](https://github.com/Billy775326/frontend-md/wiki/Enterprise-hrm)<br>[Odoo · Time off review · 休假审批卡片](https://github.com/Billy775326/frontend-md/wiki/Enterprise-leave) |
+|QMS | [ERPNext · Inspection criteria · 质检判定规则](https://github.com/Billy775326/frontend-md/wiki/Enterprise-qms)<br>[ERPNext · Quality action · 纠正与预防措施](https://github.com/Billy775326/frontend-md/wiki/Enterprise-quality) |
+|PLM | [InvenTree · Compare bills of materials · 装配物料清单对比](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv)<br>[DocDokuPLM · BOM check-in · 物料清单级联签入](https://github.com/Billy775326/frontend-md/wiki/Enterprise-plm) |
+|BI | [Apache Superset · Drill to detail · 图表明细下钻](https://github.com/Billy775326/frontend-md/wiki/Enterprise-bi)<br>[Metabase · Question alerts · 查询提醒](https://github.com/Billy775326/frontend-md/wiki/Enterprise-met) |
 
-<a name="self-service"></a>
+<a name="field"></a>
 
-## Self-service · 员工自助
+## Field · 现场作业
 
-- [HRM · Leave request · 员工请假](https://github.com/Billy775326/frontend-md/wiki/Enterprise-hrm) — 本周有两天年假余额。先考虑三天，再调整到可以提交的日期。主管还没处理时剩几天？
+| Area · 领域 | Case · 源码案例 |
+| --- | --- |
+|WMS | [Odoo · Transfer validation · 调拨预留与确认](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pick)<br>[OpenBoxes · Outbound picking · 出库拣货分配](https://github.com/Billy775326/frontend-md/wiki/Enterprise-wms) |
+|MES | [Odoo · Manufacturing order · 制造单排程与生产](https://github.com/Billy775326/frontend-md/wiki/Enterprise-make)<br>[KTG MES · Production feedback · 生产报工审核](https://github.com/Billy775326/frontend-md/wiki/Enterprise-mes) |
 
-## Offline demo · 动手试
+<a name="administration"></a>
 
-[Download ZIP · 下载项目](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)　Open <code>enterprise/index.html</code>. Switch modes at the same step. 解压后离线打开，切换版本保留当前步骤。Reset 重置当前流程，刷新清除全部演示数据。
+## Administration · 系统管理
 
-These are browser simulations. 仿真场景没有连接真实设备、用户账号或业务系统。权限检查与审计仅供演示。
+| Area · 领域 | Case · 源码案例 |
+| --- | --- |
+|ADMIN | [Keycloak · Role mappings · 直接与继承角色](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin)<br>[芋道 Yudao · Department access · 角色部门数据范围](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scope) |
 
-[Specifications and references · 设计文档与参考来源](https://github.com/Billy775326/frontend-md/tree/main/enterprise)
+<a name="service"></a>
+
+## Service · 服务与协作
+
+| Area · 领域 | Case · 源码案例 |
+| --- | --- |
+|ITSM | [GLPI · Ticket priority · 服务工单优先级](https://github.com/Billy775326/frontend-md/wiki/Enterprise-serv) |
+|Support | [Frappe Helpdesk · Bulk replies · 批量回复工单](https://github.com/Billy775326/frontend-md/wiki/Enterprise-ticket) |
+|PM | [Redmine · Issue assignment · 问题状态与分派](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pm) |
+
+These images show our source reader. UX proposals have not been tested with participants. 对照图展示本项目的源码解读与 UX 建议，未采集产品运行截图、用户研究结果或业务记录。
+
+[Download ZIP · 下载仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html`. Read offline in English or Chinese. Follow source links online. 解压后可离线切换中英文和阅读模式，同类案例可并排阅读，查看上游源码需要联网。
+
+[Documents · 设计文档](https://github.com/Billy775326/frontend-md/tree/main/enterprise)

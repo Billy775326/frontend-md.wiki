@@ -1,55 +1,67 @@
-[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise) / Operations · 业务后台
+[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)　[Compare · 同类案例　Frappe CRM · Lead sync failures · 线索同步失败](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales)
 
-# CRM · Duplicate review · 重复线索甄别
+# CRM / Odoo · Merge opportunities · 商机合并向导
 
-> 同一家公司来了三条线索。整理重复联系，指出保留了谁的跟进记录，谁仍是独立联系人。
+> Who owns the result when several salespeople are involved?　合并不同销售人员的商机时，归属如何决定？
+
+[odoo/odoo · 29b724d9](https://github.com/odoo/odoo/tree/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db) · [File change · 文件变更 2026-02-13](https://github.com/odoo/odoo/commit/22d286b70edb6ecfe4814a2a3a8231998552d6d8) · [Project reference · 项目参考](https://github.com/odoo/odoo/tree/HEAD/addons/crm)
+
+**Reading order · 阅读顺序**　Read the salesperson and team above the candidates, then compare contact and pipeline stage.　在候选清单上方查看负责人和团队，逐条对照联系人与阶段。
+
+These images show our source reader. UX proposals have not been tested with participants. 对照图展示本项目的源码解读与 UX 建议，未采集产品运行截图、用户研究结果或业务记录。
 
 <a name="pair"></a>
 
-**Same step · 截图节点**　Select L-42 as the candidate
-
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design.png" width="49%" align="top" alt="CRM · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design-ux.png" width="49%" align="top" alt="CRM · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design.png" width="49%" align="top" alt="Odoo · Merge opportunities · 商机合并向导 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design-ux.png" width="49%" align="top" alt="Odoo · Merge opportunities · 商机合并向导 · DESIGN.md + UX.md"></picture></summary>
 
 **DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design.png" width="100%" align="top" alt="CRM · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design.png" width="100%" align="top" alt="Odoo · Merge opportunities · 商机合并向导 · DESIGN.md"></picture>
 
 **DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design-ux.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design-ux.png" width="100%" align="top" alt="CRM · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design-ux.png" width="100%" align="top" alt="Odoo · Merge opportunities · 商机合并向导 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair)
 
 </details>
 
-Identity fields line up and name the surviving owner. 逐字段核对邮箱与保留的负责人。
+## Implementation · 现有实现
+
+### Merge dialog　候选对照
+
+The wizard presents ownership and contact columns in one dialog.　向导在同一窗口展示归属和联系人列。
+
+[crm_merge_opportunities_views.xml · L8–37](https://github.com/odoo/odoo/blob/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db/addons/crm/wizard/crm_merge_opportunities_views.xml#L8-L37)　`user_id` `team_id` `opportunity_ids` `contact_name` `email_from` `stage_id`
+
+### Eligibility　可选范围
+
+Default selection filters out won opportunities.　默认选择排除已赢单商机。
+
+[crm_merge_opportunities.py · L20–33](https://github.com/odoo/odoo/blob/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db/addons/crm/wizard/crm_merge_opportunities.py#L20-L33)　`active_ids` `won_status` `opportunity_ids`
+
+### Assignment　合并后归属
+
+A single shared salesperson can carry over. Changing the owner can recompute the team.　唯一的共同负责人可自动带入，修改负责人时可能重新选择团队。
+
+[crm_merge_opportunities.py · L46–62](https://github.com/odoo/odoo/blob/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db/addons/crm/wizard/crm_merge_opportunities.py#L46-L62)　`user_in_team` `team_id` `user_id`
+
+## UX proposals · 体验建议
+
+**Merge dialog　候选对照**　Keep ownership visible while scrolling long candidate lists.　滚动候选时保留归属栏，防止把某行负责人当成合并结果。
+
+**Eligibility　可选范围**　Explain exclusions before asking the reviewer to confirm.　确认前说明排除原因，允许返回核对原选集。
+
+**Assignment　合并后归属**　Flag a recomputed team and ask for review before merging.　突出联动改变的团队，提交前允许复核。
+
+**Verify in source · 源码复核**　Find the won filter and the rule for multiple owners.　找出赢单过滤与多负责人时的归属规则。
+
+**Scope · 边界**　No customer data or merge operation is included.　未读取客户记录或执行合并。
 
 [DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/crm/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/crm/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/crm/WORKFLOW.md) · [example.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/crm/example.js)
 
-## Try the workflow · 试走路径
+[Download ZIP · 下载仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html`. Read offline in English or Chinese. Follow source links online. 解压后可离线切换中英文和阅读模式，同类案例可并排阅读，查看上游源码需要联网。
 
-[Download ZIP · 下载并解压](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)　Open <code>enterprise/index.html</code> → **CRM**
-
-Review merge on L-43 → select L-42 → Review merge → Cancel merge → Review merge → Merge two leads
-
-L-17 keeps Jo and two activities. L-43 remains separate. If users cite the domain alone as evidence, revisit the comparison.
-
-## Decision · 设计取舍
-
-Do not select every same-domain lead by default. Compare the mailbox and owner separately, show which activity moves and require a distinct confirmation of the surviving ID.
-
-只匹配公司域名时保留两人。切换候选后同步更新匹配依据。合并前可取消，合并后提示哪些记录保留，不提供虚假撤销。
-
-## Sources and scope · 来源与边界
-
-[Odoo · Similar leads](https://github.com/odoo/documentation/blob/19.0/content/applications/sales/crm/pipeline/merge_similar.rst)
-
-The reference prioritizes the older of two comparable leads. Shared company domains can describe different people. This sample allows one predefined pair.
-
-销售管理员定义重复识别规则与合并权限。实际系统应按记录版本复核双方，检查关联商机和隐私范围，保留合并映射。共享邮箱需另行核验。
-
-Local simulation with fictional data. 本地演示使用虚构数据，尚未经过真实用户验证。
-
-[← All workflows · 返回企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)
+[Compare · 同类案例　Frappe CRM · Lead sync failures · 线索同步失败](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales)
