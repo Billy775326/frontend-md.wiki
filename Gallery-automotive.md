@@ -6,17 +6,15 @@
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
-| [BMW](#case-bmw) | Compare vehicle trims · 车型配置级别对比 |
-| [BMW M](#case-bmw-m) | Explore a circuit lap · 赛道圈速分析 |
-| [Bugatti](#case-bugatti) | Inspect craftsmanship details · 工艺细节鉴赏 |
-| [Ferrari](#case-ferrari) | Browse racing heritage · 赛事历史浏览 |
-| [Lamborghini](#case-lamborghini) | Preview exterior finishes · 车身涂装预览 |
-| [Renault](#case-renault) | Build a compatible option set · 选装组合配置 |
-| [Tesla](#case-tesla) | Resume a vehicle configuration · 车辆配置续选 |
+| [BMW](https://github.com/Billy775326/frontend-md/wiki/Example-bmw) | Compare vehicle trims · 车型配置级别对比 |
+| [BMW M](https://github.com/Billy775326/frontend-md/wiki/Example-bmw-m) | Explore a circuit lap · 赛道圈速分析 |
+| [Bugatti](https://github.com/Billy775326/frontend-md/wiki/Example-bugatti) | Inspect craftsmanship details · 工艺细节鉴赏 |
+| [Ferrari](https://github.com/Billy775326/frontend-md/wiki/Example-ferrari) | Browse racing heritage · 赛事历史浏览 |
+| [Lamborghini](https://github.com/Billy775326/frontend-md/wiki/Example-lamborghini) | Preview exterior finishes · 车身涂装预览 |
+| [Renault](https://github.com/Billy775326/frontend-md/wiki/Example-renault) | Build a compatible option set · 选装组合配置 |
+| [Tesla](https://github.com/Billy775326/frontend-md/wiki/Example-tesla) | Resume a vehicle configuration · 车辆配置续选 |
 
 The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
-
-<a name="case-bmw"></a>
 
 ## BMW · 车型配置级别对比
 
@@ -34,9 +32,7 @@ Pin two trims over aligned features and switch to differences only. Preserve the
 
 浅色目录固定两款配置，切换只看差异不重置动力选择。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-bmw-m"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-bmw) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## BMW M · 赛道圈速分析
 
@@ -54,9 +50,7 @@ Keep a track outline beside split times. Selecting a sector seeks the recording 
 
 深色赛道图与分段时间联动，选择区段同步定位视频。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw-m.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
-
-<a name="case-bugatti"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-bmw-m) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## Bugatti · 工艺细节鉴赏
 
@@ -74,9 +68,7 @@ Offer a small numbered detail index and full-resolution inspection with a return
 
 黑底大图配编号索引，放大工艺细节后回到原角度和标记。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bugatti.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
-
-<a name="case-ferrari"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-bugatti) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Ferrari · 赛事历史浏览
 
@@ -94,9 +86,7 @@ Use a season index to enter a story. Keep race dates and linked vehicle notes be
 
 深色影像与浅色史料交替，按赛季定位，无需播放也能读到赛事记录。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/ferrari.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
-
-<a name="case-lamborghini"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ferrari) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## Lamborghini · 车身涂装预览
 
@@ -114,9 +104,7 @@ Keep viewing angle and lighting fixed while swapping labeled finishes. Offer a t
 
 暗色展台切换涂装时固定光照与视角，色板旁保留名称。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/lamborghini.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-renault"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-lamborghini) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Renault · 选装组合配置
 
@@ -134,9 +122,7 @@ Show dependencies next to each package and preview any displaced options before 
 
 黄色标记已选套件，冲突先预览替换范围，取消后保留原组合。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/renault.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-tesla"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-renault) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Tesla · 车辆配置续选
 
@@ -154,6 +140,6 @@ Anchor a compact summary beside the next step. Provide direct links back to earl
 
 全屏展台固定简短摘要，回到首步修改后保留兼容的后续选择。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/tesla.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-tesla) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

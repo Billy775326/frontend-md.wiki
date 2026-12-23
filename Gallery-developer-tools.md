@@ -6,28 +6,26 @@
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
-| [Bitbucket](#case-bitbucket) | Approve a code change · 合并前审核 |
-| [Cursor](#case-cursor) | Review a suggested patch · 代码补丁审查 |
-| [Expo](#case-expo) | Distribute a test build · 测试构建分发 |
-| [GitHub](#case-github) | Follow an issue thread · 问题讨论追踪 |
-| [GitLab](#case-gitlab) | Locate a failed pipeline stage · 流水线失败定位 |
-| [Jenkins](#case-jenkins) | Diagnose a build log · 构建日志诊断 |
-| [Lovable](#case-lovable) | Turn a brief into a prototype · 需求转原型 |
-| [Nuxt](#case-nuxt) | Choose a framework module · 框架模块选择 |
-| [Raycast](#case-raycast) | Launch a keyboard command · 键盘命令启动 |
-| [Replit](#case-replit) | Start a runnable workspace · 在线工作区创建 |
-| [Retool](#case-retool) | Bind data to a dashboard · 仪表盘数据绑定 |
-| [Storybook](#case-storybook) | Inspect component states · 组件状态审阅 |
-| [Superhuman](#case-superhuman) | Process an inbox · 收件箱快速处理 |
-| [Svelte](#case-svelte) | Learn through a live example · 交互式编程教程 |
-| [Tailwind CSS](#case-tailwindcss) | Inspect a responsive utility · 响应式样式调试 |
-| [Vercel](#case-vercel) | Compare preview deployments · 预览环境比对 |
-| [Vite](#case-vite) | Identify a slow build step · 构建耗时分析 |
-| [Warp](#case-warp) | Reuse a terminal command · 历史命令复用 |
+| [Bitbucket](https://github.com/Billy775326/frontend-md/wiki/Example-bitbucket) | Approve a code change · 合并前审核 |
+| [Cursor](https://github.com/Billy775326/frontend-md/wiki/Example-cursor) | Review a suggested patch · 代码补丁审查 |
+| [Expo](https://github.com/Billy775326/frontend-md/wiki/Example-expo) | Distribute a test build · 测试构建分发 |
+| [GitHub](https://github.com/Billy775326/frontend-md/wiki/Example-github) | Follow an issue thread · 问题讨论追踪 |
+| [GitLab](https://github.com/Billy775326/frontend-md/wiki/Example-gitlab) | Locate a failed pipeline stage · 流水线失败定位 |
+| [Jenkins](https://github.com/Billy775326/frontend-md/wiki/Example-jenkins) | Diagnose a build log · 构建日志诊断 |
+| [Lovable](https://github.com/Billy775326/frontend-md/wiki/Example-lovable) | Turn a brief into a prototype · 需求转原型 |
+| [Nuxt](https://github.com/Billy775326/frontend-md/wiki/Example-nuxt) | Choose a framework module · 框架模块选择 |
+| [Raycast](https://github.com/Billy775326/frontend-md/wiki/Example-raycast) | Launch a keyboard command · 键盘命令启动 |
+| [Replit](https://github.com/Billy775326/frontend-md/wiki/Example-replit) | Start a runnable workspace · 在线工作区创建 |
+| [Retool](https://github.com/Billy775326/frontend-md/wiki/Example-retool) | Bind data to a dashboard · 仪表盘数据绑定 |
+| [Storybook](https://github.com/Billy775326/frontend-md/wiki/Example-storybook) | Inspect component states · 组件状态审阅 |
+| [Superhuman](https://github.com/Billy775326/frontend-md/wiki/Example-superhuman) | Process an inbox · 收件箱快速处理 |
+| [Svelte](https://github.com/Billy775326/frontend-md/wiki/Example-svelte) | Learn through a live example · 交互式编程教程 |
+| [Tailwind CSS](https://github.com/Billy775326/frontend-md/wiki/Example-tailwindcss) | Inspect a responsive utility · 响应式样式调试 |
+| [Vercel](https://github.com/Billy775326/frontend-md/wiki/Example-vercel) | Compare preview deployments · 预览环境比对 |
+| [Vite](https://github.com/Billy775326/frontend-md/wiki/Example-vite) | Identify a slow build step · 构建耗时分析 |
+| [Warp](https://github.com/Billy775326/frontend-md/wiki/Example-warp) | Reuse a terminal command · 历史命令复用 |
 
 The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
-
-<a name="case-bitbucket"></a>
 
 ## Bitbucket · 合并前审核
 
@@ -45,9 +43,7 @@ Keep the target branch and revision above the diff. Place approval after review 
 
 蓝色主操作绑定具体修订，差异区始终显示目标分支，新提交使旧确认失效。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/bitbucket.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-cursor"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-bitbucket) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Cursor · 代码补丁审查
 
@@ -65,9 +61,7 @@ Keep unchanged lines quiet. Let the reviewer accept a hunk in place and inspect 
 
 暖白背景弱化未改行，按差异块采纳或拒绝，避免整文件替换。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/cursor.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-expo"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-cursor) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Expo · 测试构建分发
 
@@ -85,9 +79,7 @@ Group builds by platform, with version and channel beside each install target. O
 
 白底按平台分组，扫码和链接共用当前版本与渠道，切换后同步更新。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/expo.md) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#examples)
-
-<a name="case-github"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-expo) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
 
 ## GitHub · 问题讨论追踪
 
@@ -105,9 +97,7 @@ Align comments along one timeline. Link directly to a comment and collapse resol
 
 细线组织讨论时间轴，直达已折叠回复时展开上下文，避免多层滚动。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/github.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
-
-<a name="case-gitlab"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-github) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## GitLab · 流水线失败定位
 
@@ -125,9 +115,7 @@ Connect stages in order. Open the first failed job beside its dependencies and i
 
 方形阶段块串联依赖，失败项旁预览重试范围，避免误跑整个流水线。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/gitlab.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-jenkins"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-gitlab) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Jenkins · 构建日志诊断
 
@@ -145,9 +133,7 @@ Use stage anchors in the contents list. Jump to the first error with neighboring
 
 目录按阶段跳转错误行，日志继续追加时保留原阅读位置。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/jenkins.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
-
-<a name="case-lovable"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-jenkins) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## Lovable · 需求转原型
 
@@ -165,9 +151,7 @@ Start with a short brief and optional examples. Let a person inspect a proposed 
 
 暖色画布先收集简短想法，生成前确认提纲，试用样例后可找回自己的输入。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/lovable.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
-
-<a name="case-nuxt"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-lovable) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Nuxt · 框架模块选择
 
@@ -185,9 +169,7 @@ Expose version compatibility and maintenance status on each result. Put setup co
 
 暗色模块目录先显示兼容性，改变框架版本后解释不可用项并更新安装命令。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/nuxt.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
-
-<a name="case-raycast"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nuxt) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## Raycast · 键盘命令启动
 
@@ -205,9 +187,7 @@ Focus search immediately. Show the highlighted action and shortcut together, wit
 
 深色命令面板聚焦搜索，键盘选择与执行对象一致，危险命令单独确认。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/raycast.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
-
-<a name="case-replit"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-raycast) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## Replit · 在线工作区创建
 
@@ -225,9 +205,7 @@ Let a template seed an editable project brief. Show setup progress separately fr
 
 橙色入口从模板创建工作区，区分环境就绪和首次运行，失败复用原环境。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/replit.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-retool"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-replit) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Retool · 仪表盘数据绑定
 
@@ -245,9 +223,7 @@ Pair a field list with a live table preview. Highlight the column affected by a 
 
 深浅面板并排展示字段与表格预览，映射时标出受影响列。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/retool.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-storybook"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-retool) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Storybook · 组件状态审阅
 
@@ -265,9 +241,7 @@ Keep the story tree beside an isolated canvas. Encode the selected variant and v
 
 浅色目录与独立画布并排，分享链接保留组件变体和视口。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/storybook.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-superhuman"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-storybook) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Superhuman · 收件箱快速处理
 
@@ -285,9 +259,7 @@ Keep the active message readable while offering keyboard archive and an immediat
 
 浅色阅读面保留当前邮件，快捷归档后即使列表为空也能撤销。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/superhuman.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-svelte"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-superhuman) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Svelte · 交互式编程教程
 
@@ -305,9 +277,7 @@ Place each runnable example after the relevant paragraph. Keep reset local to th
 
 衬线正文穿插可运行示例，每道练习单独重置，保留其他试验。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/svelte.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-tailwindcss"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-svelte) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Tailwind CSS · 响应式样式调试
 
@@ -325,9 +295,7 @@ Let users select a class and resize the specimen. Highlight the active breakpoin
 
 网格对照等宽类名，拖动宽度时同步标出断点和生效规则。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/tailwindcss.md) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#examples)
-
-<a name="case-vercel"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-tailwindcss) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#user-content-examples)
 
 ## Vercel · 预览环境比对
 
@@ -345,9 +313,7 @@ Keep branch, commit and destination beside each preview link. Isolate promotion 
 
 黑白层级突出环境与提交，预览和上线分离，切换版本后先核对目标。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/vercel.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-vite"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vercel) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Vite · 构建耗时分析
 
@@ -365,9 +331,7 @@ Align timings on a shared scale. Select a segment for the plugin and elapsed tim
 
 暗色分格按统一刻度展示耗时，键盘选中分段后核对插件与明细。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/vite.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-warp"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vite) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Warp · 历史命令复用
 
@@ -385,6 +349,6 @@ Keep command and output in a block. Copy a prior command into an editable prompt
 
 暖灰终端按命令分块，历史记录先填入编辑区，检查当前路径后再运行。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/warp.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-warp) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

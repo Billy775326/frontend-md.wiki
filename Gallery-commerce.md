@@ -6,17 +6,15 @@
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
-| [Airbnb](#case-airbnb) | Shortlist accommodation · 住宿候选比较 |
-| [Meta](#case-meta) | Compare device compatibility · 硬件兼容性比较 |
-| [mydealz](#case-mydealz) | Check whether an offer still applies · 优惠有效性核对 |
-| [Nike](#case-nike) | Find an available shoe size · 鞋款尺码筛选 |
-| [Saint Laurent](#case-ysl) | Inspect garment details · 服装细节查看 |
-| [Shopify](#case-shopify) | Preview a storefront theme · 店铺主题试装 |
-| [Starbucks](#case-starbucks) | Customize a pickup order · 自取饮品定制 |
+| [Airbnb](https://github.com/Billy775326/frontend-md/wiki/Example-airbnb) | Shortlist accommodation · 住宿候选比较 |
+| [Meta](https://github.com/Billy775326/frontend-md/wiki/Example-meta) | Compare device compatibility · 硬件兼容性比较 |
+| [mydealz](https://github.com/Billy775326/frontend-md/wiki/Example-mydealz) | Check whether an offer still applies · 优惠有效性核对 |
+| [Nike](https://github.com/Billy775326/frontend-md/wiki/Example-nike) | Find an available shoe size · 鞋款尺码筛选 |
+| [Saint Laurent](https://github.com/Billy775326/frontend-md/wiki/Example-ysl) | Inspect garment details · 服装细节查看 |
+| [Shopify](https://github.com/Billy775326/frontend-md/wiki/Example-shopify) | Preview a storefront theme · 店铺主题试装 |
+| [Starbucks](https://github.com/Billy775326/frontend-md/wiki/Example-starbucks) | Customize a pickup order · 自取饮品定制 |
 
 The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
-
-<a name="case-airbnb"></a>
 
 ## Airbnb · 住宿候选比较
 
@@ -34,9 +32,7 @@ Keep dates and guests visible above results. Link a saved card to its map marker
 
 圆角房源卡联动地图，返回时保留日期、人数和总价。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/airbnb.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-meta"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-airbnb) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Meta · 硬件兼容性比较
 
@@ -54,9 +50,7 @@ Start from a device family and expose compatibility fields in a shared grid. Kee
 
 产品大图下对齐兼容规格，切换代际后解释配件适用性。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/meta.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-mydealz"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-meta) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## mydealz · 优惠有效性核对
 
@@ -74,9 +68,7 @@ Keep merchant, conditions and expiry on the card. Separate community opinion fro
 
 白色信息卡分开展示热度和有效性，过期保留评价并移除兑换入口。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/mydealz.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-nike"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mydealz) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Nike · 鞋款尺码筛选
 
@@ -94,9 +86,7 @@ Show size availability beside each selected color. Keep the size guide within re
 
 中性商品区联动尺码和配色，组合缺货时阻止误加购。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/nike.md) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#examples)
-
-<a name="case-ysl"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nike) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#user-content-examples)
 
 ## Saint Laurent · 服装细节查看
 
@@ -114,9 +104,7 @@ Put zoom and material information outside the garment image. Retain the chosen s
 
 方正留白让服装图优先，放大控件避开细节，关闭后保留尺码配色。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/ysl.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-shopify"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ysl) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Shopify · 店铺主题试装
 
@@ -134,9 +122,7 @@ Separate theme browsing from previewing the merchant's own inventory. Label the 
 
 深色画廊选主题，浅色预览验证真实商品长度，试装不改变线上主题。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/shopify.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-starbucks"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-shopify) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Starbucks · 自取饮品定制
 
@@ -154,6 +140,6 @@ Keep size, substitutions and selected store in a running order summary. Explain 
 
 暖白分组定制饮品，绿色摘要保留门店与规格，切店只提示失效选项。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/starbucks.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-starbucks) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

@@ -1,4 +1,4 @@
-[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) · [Use in a project](#project)
+[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) · [Use in a project](#user-content-project)
 
 ## Try your first example
 
@@ -14,7 +14,7 @@ Choose **With UX.md**. The composer identifies its recipient. Replace the draft 
 | --- | --- |
 | ![The first draft belongs to Evan’s thread](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ui.png) | ![Mina’s conversation has its own draft](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ux.png) |
 
-**Check** — Sprint notes shows `Prototype reviewed`. Launch plan still has your edit. A message appearing in both conversations would reveal a draft shared across threads. **Reset** returns to the sample. [Read the design decision](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-slack).
+**Check** — Sprint notes shows `Prototype reviewed`. Launch plan still has your edit. A message appearing in both conversations would reveal a draft shared across threads. **Reset** returns to the sample. [Read the design decision](https://github.com/Billy775326/frontend-md/wiki/Example-slack).
 
 ### 2. Recover a failed save
 

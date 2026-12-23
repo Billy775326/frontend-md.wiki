@@ -6,29 +6,27 @@
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
-| [1win](#case-1win) | Follow a live fixture board · 实时赛程跟踪 |
-| [Al Jazeera](#case-aljazeera) | Follow a developing story · 突发事件跟进 |
-| [Apple](#case-apple) | Compare product configurations · 产品配置选择 |
-| [DJI](#case-dji) | Match a camera to a shot · 摄影设备选型 |
-| [Ghost](#case-ghost) | Review a newsletter draft · 邮件简报审稿 |
-| [HP](#case-hp) | Find support for a device · 设备支持查询 |
-| [IBM](#case-ibm) | Compare monitoring runs · 跨行比较监测批次 |
-| [NVIDIA](#case-nvidia) | Compare benchmark results · 性能基准对比 |
-| [Oura](#case-oura) | Review a daily trend · 每日趋势回顾 |
-| [Pinterest](#case-pinterest) | Collect visual references · 灵感素材收藏 |
-| [PlayStation](#case-playstation) | Check game edition contents · 游戏版本内容核对 |
-| [SpaceX](#case-spacex) | Track a mission timeline · 任务时间线跟踪 |
-| [Spotify](#case-spotify) | Reorder a playback queue · 播放队列排序 |
-| [Suno](#case-suno) | Compare generated takes · 生成歌曲多版本试听 |
-| [The Verge](#case-theverge) | Scan a technology news feed · 科技资讯速览 |
-| [Threads](#case-threads) | Read a reply chain · 社交回复链阅读 |
-| [Uber](#case-uber) | Confirm a pickup point · 上车点确认 |
-| [Vodafone](#case-vodafone) | Check mobile plan allowances · 通信套餐余量核对 |
-| [WIRED](#case-wired) | Read a long feature · 长篇专题阅读 |
+| [1win](https://github.com/Billy775326/frontend-md/wiki/Example-1win) | Follow a live fixture board · 实时赛程跟踪 |
+| [Al Jazeera](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) | Follow a developing story · 突发事件跟进 |
+| [Apple](https://github.com/Billy775326/frontend-md/wiki/Example-apple) | Compare product configurations · 产品配置选择 |
+| [DJI](https://github.com/Billy775326/frontend-md/wiki/Example-dji) | Match a camera to a shot · 摄影设备选型 |
+| [Ghost](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) | Review a newsletter draft · 邮件简报审稿 |
+| [HP](https://github.com/Billy775326/frontend-md/wiki/Example-hp) | Find support for a device · 设备支持查询 |
+| [IBM](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) | Compare monitoring runs · 跨行比较监测批次 |
+| [NVIDIA](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) | Compare benchmark results · 性能基准对比 |
+| [Oura](https://github.com/Billy775326/frontend-md/wiki/Example-oura) | Review a daily trend · 每日趋势回顾 |
+| [Pinterest](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) | Collect visual references · 灵感素材收藏 |
+| [PlayStation](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) | Check game edition contents · 游戏版本内容核对 |
+| [SpaceX](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) | Track a mission timeline · 任务时间线跟踪 |
+| [Spotify](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) | Reorder a playback queue · 播放队列排序 |
+| [Suno](https://github.com/Billy775326/frontend-md/wiki/Example-suno) | Compare generated takes · 生成歌曲多版本试听 |
+| [The Verge](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) | Scan a technology news feed · 科技资讯速览 |
+| [Threads](https://github.com/Billy775326/frontend-md/wiki/Example-threads) | Read a reply chain · 社交回复链阅读 |
+| [Uber](https://github.com/Billy775326/frontend-md/wiki/Example-uber) | Confirm a pickup point · 上车点确认 |
+| [Vodafone](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) | Check mobile plan allowances · 通信套餐余量核对 |
+| [WIRED](https://github.com/Billy775326/frontend-md/wiki/Example-wired) | Read a long feature · 长篇专题阅读 |
 
 The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
-
-<a name="case-1win"></a>
 
 ## 1win · 实时赛程跟踪
 
@@ -46,9 +44,7 @@ For a read-only score board, anchor the chosen match and pair live indicators wi
 
 深色密集赛程用文字配状态色，比分刷新后固定当前赛事与焦点。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/1win.md) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#examples)
-
-<a name="case-aljazeera"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-1win) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 ## Al Jazeera · 突发事件跟进
 
@@ -66,9 +62,7 @@ Separate verified updates by timestamp. Offer a new-updates control above the cu
 
 橙色栏目条标出直播更新，阅读旧消息时先提示条数，主动加载后再插入。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/aljazeera.md) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#examples)
-
-<a name="case-apple"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 ## Apple · 产品配置选择
 
@@ -86,9 +80,7 @@ Keep the current configuration in a concise bar. Align only changed specificatio
 
 交替明暗展台保留悬浮配置摘要，对比时优先显示差异规格。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/apple.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-dji"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## DJI · 摄影设备选型
 
@@ -106,9 +98,7 @@ Pair a sample shot with its capture settings and link to the matching hardware c
 
 方形样片紧邻拍摄参数，切换场景后设备与镜头同步变化。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/dji.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-ghost"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dji) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Ghost · 邮件简报审稿
 
@@ -126,9 +116,7 @@ Keep the reading column clean. Place audience and test delivery in a separate re
 
 正文与发送区分离，测试投递和全量发送显示不同受众与状态。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/ghost.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-hp"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## HP · 设备支持查询
 
@@ -146,9 +134,7 @@ Accept a model name or identifier, then show the matched product and operating s
 
 蓝色查询入口先确认设备和系统，切换型号时清除旧下载项。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/hp.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
-
-<a name="case-ibm"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hp) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## IBM · 跨行比较监测批次
 
@@ -166,9 +152,7 @@ Use the task name as the single route to its result.
 
 平面表格对齐批次与时间，任务名进入详情，避免重复入口挤占数据列。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/ibm.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-nvidia"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## NVIDIA · 性能基准对比
 
@@ -186,9 +170,7 @@ Use aligned bars for a selected workload. Keep resolution, precision and test se
 
 黑色标题下用白底对齐性能条，测试条件不同先标差异再比较。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/nvidia.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-oura"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Oura · 每日趋势回顾
 
@@ -206,9 +188,7 @@ Link a short daily summary to its dated trend points. Show missing readings as g
 
 大地色摘要联动日期，缺测保留断点并说明原因。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/oura.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-pinterest"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Pinterest · 灵感素材收藏
 
@@ -226,9 +206,7 @@ Keep a visible Save action with a board chooser. Restore the same item after pre
 
 瀑布流保留可聚焦收藏入口，预览返回按图片标识恢复位置。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/pinterest.md) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#examples)
-
-<a name="case-playstation"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
 
 ## PlayStation · 游戏版本内容核对
 
@@ -246,9 +224,7 @@ Use one comparison chapter for platform, included content and upgrade conditions
 
 明暗章节间集中对齐平台和版本内容，切换平台解释不可用附加项。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/playstation.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-spacex"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## SpaceX · 任务时间线跟踪
 
@@ -266,9 +242,7 @@ Give the current milestone a text timeline below the media. Pair countdowns with
 
 黑色影像下保留独立时间线，暂停视频后仍可查看延期状态和时区。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/spacex.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-spotify"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Spotify · 播放队列排序
 
@@ -286,9 +260,7 @@ Keep the current track and transport fixed while reordering upcoming tracks. Off
 
 深色队列固定当前播放栏，调整下一首不打断播放进度。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/spotify.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-suno"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Suno · 生成歌曲多版本试听
 
@@ -306,9 +278,7 @@ Group takes by prompt. Synchronize a single playback position across candidates 
 
 深色试听区按提示词归组，切换短版本时校正进度并停止旧音频。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/suno.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
-
-<a name="case-theverge"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-suno) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## The Verge · 科技资讯速览
 
@@ -326,9 +296,7 @@ Separate the lead story from a compact chronological stream with explicit times 
 
 粗重标题突出头条，时间流紧凑排列，头条更新不打断旧文返回。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/theverge.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
-
-<a name="case-threads"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Threads · 社交回复链阅读
 
@@ -346,9 +314,7 @@ Show the parent above a focused reply chain. Expand intervening replies on deman
 
 细线分隔回复，保留父帖，展开上方分支不改变当前阅读锚点。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/threads.md) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#examples)
-
-<a name="case-uber"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-threads) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
 
 ## Uber · 上车点确认
 
@@ -366,9 +332,7 @@ Keep the pickup label and address visible while the pin moves. Provide a searcha
 
 黑白地址栏联动地图与入口，文字选择也能更换上车点。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/uber.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
-
-<a name="case-vodafone"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## Vodafone · 通信套餐余量核对
 
@@ -386,9 +350,7 @@ Use distinct labeled meters for data, minutes and roaming. Keep the reset date a
 
 白底分列流量、分钟与漫游额度，各自显示单位和重置日期。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/vodafone.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-wired"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## WIRED · 长篇专题阅读
 
@@ -406,6 +368,6 @@ Use a readable body column with section anchors. Place extended captions beside 
 
 黑白杂志标题配章节锚点，放大插图后回到引用段落。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/wired.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

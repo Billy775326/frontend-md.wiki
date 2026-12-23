@@ -6,18 +6,16 @@
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
-| [Airtable](#case-airtable) | Switch record views · 记录视图切换 |
-| [Clay](#case-clay) | Preview data enrichment · 数据补全预览 |
-| [Dribbble](#case-dribbble) | Shortlist design work · 设计作品初选 |
-| [Figma](#case-figma) | Review spatial annotations · 设计稿批注审阅 |
-| [Framer](#case-framer) | Preview layout at different widths · 页面断点预览 |
-| [Miro](#case-miro) | Facilitate a board vote · 白板投票主持 |
-| [Sketch](#case-sketch) | Compare symbol overrides · 组件覆盖值比较 |
-| [Webflow](#case-webflow) | Check a site before publishing · 站点发布检查 |
+| [Airtable](https://github.com/Billy775326/frontend-md/wiki/Example-airtable) | Switch record views · 记录视图切换 |
+| [Clay](https://github.com/Billy775326/frontend-md/wiki/Example-clay) | Preview data enrichment · 数据补全预览 |
+| [Dribbble](https://github.com/Billy775326/frontend-md/wiki/Example-dribbble) | Shortlist design work · 设计作品初选 |
+| [Figma](https://github.com/Billy775326/frontend-md/wiki/Example-figma) | Review spatial annotations · 设计稿批注审阅 |
+| [Framer](https://github.com/Billy775326/frontend-md/wiki/Example-framer) | Preview layout at different widths · 页面断点预览 |
+| [Miro](https://github.com/Billy775326/frontend-md/wiki/Example-miro) | Facilitate a board vote · 白板投票主持 |
+| [Sketch](https://github.com/Billy775326/frontend-md/wiki/Example-sketch) | Compare symbol overrides · 组件覆盖值比较 |
+| [Webflow](https://github.com/Billy775326/frontend-md/wiki/Example-webflow) | Check a site before publishing · 站点发布检查 |
 
 The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
-
-<a name="case-airtable"></a>
 
 ## Airtable · 记录视图切换
 
@@ -35,9 +33,7 @@ Use colored view selectors above a quiet grid. Keep one selected record when swi
 
 色块区分视图，表格和画廊共享记录，切换后保留修改与选中项。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/airtable.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-clay"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-airtable) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Clay · 数据补全预览
 
@@ -55,9 +51,7 @@ Give each provider a distinct source card. Show proposed additions beside origin
 
 彩色卡标记来源，原值与候选并排，只拒绝冲突字段。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/clay.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-dribbble"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-clay) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Dribbble · 设计作品初选
 
@@ -75,9 +69,7 @@ Put a save toggle beside each work and reveal creator details on inspection. Pre
 
 白底画廊保留收藏入口，查看作者后回到原作品与选择。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/dribbble.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
-
-<a name="case-figma"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dribbble) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Figma · 设计稿批注审阅
 
@@ -95,9 +87,7 @@ Anchor numbered comments to the selected element. Synchronize a side thread with
 
 黑白框架突出彩色画布，批注绑定元素，缩放后仍能定位。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/figma.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-framer"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-figma) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Framer · 页面断点预览
 
@@ -115,9 +105,7 @@ Put width handles outside the artboard and pair them with an editable pixel valu
 
 黑色画板外放宽度控制，可直接输入非预设宽度并核对标尺。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/framer.md) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#examples)
-
-<a name="case-miro"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-framer) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#user-content-examples)
 
 ## Miro · 白板投票主持
 
@@ -135,9 +123,7 @@ Pin a session strip with time and remaining votes. Put vote controls on eligible
 
 亮黄会话栏显示余票，投票绑定白板对象，移动后票数不变。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/miro.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-sketch"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-miro) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Sketch · 组件覆盖值比较
 
@@ -155,9 +141,7 @@ Pair the master and instance at equal scale. Reset individual overrides beside t
 
 灰底等比例并排展示母版与实例，单独重置文案时保留间距与图标。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/sketch.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-webflow"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sketch) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Webflow · 站点发布检查
 
@@ -175,6 +159,6 @@ Keep the preview white and group outstanding issues in the surrounding frame. Li
 
 深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/webflow.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-webflow) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

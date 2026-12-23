@@ -12,7 +12,7 @@ An operator needs to spot a running task. Compare the two layouts below. Which o
 | --- | --- |
 | ![A duplicate Open link and three other actions fill each row](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-before.png) | ![The task name opens detail, leaving room for status and time](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-ui.png) |
 
-In the [IBM example](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#case-ibm), the task name opens the result. If the job changes, the control can move. [monday.com](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-monday) keeps a frequent status change in the cell. [SAP](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-sap) shows the amount and approval limit before a purchase decision.
+In the [IBM example](https://github.com/Billy775326/frontend-md/wiki/Example-ibm), the task name opens the result. If the job changes, the control can move. [monday.com](https://github.com/Billy775326/frontend-md/wiki/Example-monday) keeps a frequent status change in the cell. [SAP](https://github.com/Billy775326/frontend-md/wiki/Example-sap) shows the amount and approval limit before a purchase decision.
 
 ### Choose a starting point
 
@@ -23,6 +23,6 @@ In the [IBM example](https://github.com/Billy775326/frontend-md/wiki/Gallery-med
 | Explore a visual reference | [Browse 11 categories](https://github.com/Billy775326/frontend-md/wiki/Gallery) |
 | Compare two layouts on the same data | [Table, inspector and mobile view](https://github.com/Billy775326/frontend-md/wiki/UI) |
 | Check a complete workflow | [Recover a failed save and restore a removed task](https://github.com/Billy775326/frontend-md/wiki/UX) |
-| Apply this to my project | [Write the workflow and brief a coding agent](https://github.com/Billy775326/frontend-md/wiki/Getting-Started#project) |
+| Apply this to my project | [Write the workflow and brief a coding agent](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) |
 
 The screenshots use simulated data. The first layout illustrates a possible design mistake. The [source notes](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md) explain the visual references and credits.

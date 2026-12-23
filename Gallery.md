@@ -22,9 +22,9 @@ Choose a category, then a name. Each example shows a fictional problem, a propos
 
 ## One list, three decisions · 表格里该放什么操作？
 
-- [IBM · Compare runs](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#case-ibm) — 横向比较批次，给状态和时间留出空间
-- [monday.com · Update a status](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-monday) — 频繁切换状态，就地修改并允许撤销
-- [SAP · Review a purchase](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-sap) — 审批前先核对金额和权限
+- [IBM · Compare runs](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) — 横向比较批次，给状态和时间留出空间
+- [monday.com · Update a status](https://github.com/Billy775326/frontend-md/wiki/Example-monday) — 频繁切换状态，就地修改并允许撤销
+- [SAP · Review a purchase](https://github.com/Billy775326/frontend-md/wiki/Example-sap) — 审批前先核对金额和权限
 
 All examples use simulated data. The first frames illustrate design risks. They do not document earlier product versions or establish usability gains.
 

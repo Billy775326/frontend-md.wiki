@@ -1,4 +1,4 @@
-[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [接入项目](#project)
+[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [接入项目](#user-content-project)
 
 ## 试用第一个示例
 
@@ -14,7 +14,7 @@
 | --- | --- |
 | ![第一条讨论的回复框标明接收人为 Evan](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ui.png) | ![切换到 Mina 的讨论后显示另一份草稿](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ux.png) |
 
-**检查结果**　Sprint notes 应显示 `Prototype reviewed`，回到 Launch plan 仍能看到“核对日期”。如果两边出现相同的修改，就要检查草稿是否错误地共用了一个变量。点“重置”恢复示例。[查看 Slack 的交互取舍](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-slack)。
+**检查结果**　Sprint notes 应显示 `Prototype reviewed`，回到 Launch plan 仍能看到“核对日期”。如果两边出现相同的修改，就要检查草稿是否错误地共用了一个变量。点“重置”恢复示例。[查看 Slack 的交互取舍](https://github.com/Billy775326/frontend-md/wiki/Example-slack)。
 
 ### 2. 模拟一次保存失败
 

@@ -6,8 +6,8 @@
 
 - [16 UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
 - [134 examples · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
-- [Table actions · 表格操作](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#case-ibm)
-- [Thread drafts · 讨论串草稿](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-slack)
+- [Table actions · 表格操作](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
+- [Thread drafts · 讨论串草稿](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
 
 **Walkthrough · 完整流程**
 
@@ -16,6 +16,6 @@
 
 **Project · 项目接入**
 
-- [Guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started#project) · [接入指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#project)
+- [Guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [接入指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 - [UX.md](https://github.com/Billy775326/frontend-md/blob/main/UX.md) · [中文规范](https://github.com/Billy775326/frontend-md/blob/main/docs/UX.zh-CN.md)
 - [Download ZIP · 下载示例](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)

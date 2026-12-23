@@ -6,23 +6,21 @@
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
-| [Binance](#case-binance) | Monitor a market watchlist · 行情自选观察 |
-| [Chase](#case-chase) | Compare account options · 账户方案比较 |
-| [Coinbase](#case-coinbase) | Review asset activity · 资产变动核对 |
-| [Kraken](#case-kraken) | Set a threshold alert · 阈值提醒设置 |
-| [Mastercard](#case-mastercard) | Find a card benefit · 卡片权益查询 |
-| [Mercury](#case-mercury) | Review incoming invoices · 待处理发票审核 |
-| [NerdWallet](#case-nerdwallet) | Compare cost scenarios · 费用方案比较 |
-| [PayPal](#case-paypal) | Check a payment request · 收款请求核对 |
-| [Ramp](#case-ramp) | Resolve missing receipts · 缺失凭据补交 |
-| [Revolut](#case-revolut) | Switch account balances · 多账户余额切换 |
-| [Square](#case-squareup) | Issue an itemized receipt · 明细收据生成 |
-| [Stripe](#case-stripe) | Investigate webhook delivery · 事件投递排查 |
-| [Wise](#case-wise) | Review a transfer quote · 转账报价复核 |
+| [Binance](https://github.com/Billy775326/frontend-md/wiki/Example-binance) | Monitor a market watchlist · 行情自选观察 |
+| [Chase](https://github.com/Billy775326/frontend-md/wiki/Example-chase) | Compare account options · 账户方案比较 |
+| [Coinbase](https://github.com/Billy775326/frontend-md/wiki/Example-coinbase) | Review asset activity · 资产变动核对 |
+| [Kraken](https://github.com/Billy775326/frontend-md/wiki/Example-kraken) | Set a threshold alert · 阈值提醒设置 |
+| [Mastercard](https://github.com/Billy775326/frontend-md/wiki/Example-mastercard) | Find a card benefit · 卡片权益查询 |
+| [Mercury](https://github.com/Billy775326/frontend-md/wiki/Example-mercury) | Review incoming invoices · 待处理发票审核 |
+| [NerdWallet](https://github.com/Billy775326/frontend-md/wiki/Example-nerdwallet) | Compare cost scenarios · 费用方案比较 |
+| [PayPal](https://github.com/Billy775326/frontend-md/wiki/Example-paypal) | Check a payment request · 收款请求核对 |
+| [Ramp](https://github.com/Billy775326/frontend-md/wiki/Example-ramp) | Resolve missing receipts · 缺失凭据补交 |
+| [Revolut](https://github.com/Billy775326/frontend-md/wiki/Example-revolut) | Switch account balances · 多账户余额切换 |
+| [Square](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) | Issue an itemized receipt · 明细收据生成 |
+| [Stripe](https://github.com/Billy775326/frontend-md/wiki/Example-stripe) | Investigate webhook delivery · 事件投递排查 |
+| [Wise](https://github.com/Billy775326/frontend-md/wiki/Example-wise) | Review a transfer quote · 转账报价复核 |
 
 The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
-
-<a name="case-binance"></a>
 
 ## Binance · 行情自选观察
 
@@ -40,9 +38,7 @@ Use emphasis for the watched instrument and align timestamps with values. Mark d
 
 黑底用黄色定位关注项，数据延迟显示时间，更新不打乱当前行。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/binance.md) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#examples)
-
-<a name="case-chase"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-binance) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 ## Chase · 账户方案比较
 
@@ -60,9 +56,7 @@ Align conditions across options and place a single application step after select
 
 蓝色用于浏览，绿色申请入口跟随选择，提交前显示对应条件。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/chase.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-coinbase"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-chase) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Coinbase · 资产变动核对
 
@@ -80,9 +74,7 @@ Group activity by asset with unit and timestamp attached to every amount. Open a
 
 白底按资产分组，待处理与已完成分开，凭据随同一标识更新。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/coinbase.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-kraken"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-coinbase) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Kraken · 阈值提醒设置
 
@@ -100,9 +92,7 @@ Group instrument, direction and threshold into a readable condition. Preview the
 
 紫色突出当前条件，保存前用完整语句复核方向和阈值。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/kraken.md) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#examples)
-
-<a name="case-mastercard"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-kraken) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#user-content-examples)
 
 ## Mastercard · 卡片权益查询
 
@@ -120,9 +110,7 @@ Let readers narrow benefits by region and card type. Keep eligibility and expiry
 
 暖色分区突出权益，地区与卡种联动，适用条件和期限就近展示。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/mastercard.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
-
-<a name="case-mercury"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mastercard) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Mercury · 待处理发票审核
 
@@ -140,9 +128,7 @@ Put the invoice beside extracted values, with a link from each field to its sour
 
 浅色区并排发票和识别结果，字段定位原文，更正时保留原件。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/mercury.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-nerdwallet"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mercury) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## NerdWallet · 费用方案比较
 
@@ -160,9 +146,7 @@ Share one set of assumptions across options and expose the cost breakdown under 
 
 薄荷色分区共享假设，调整周期后统一重算并展示明细。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/nerdwallet.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-paypal"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nerdwallet) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## PayPal · 收款请求核对
 
@@ -180,9 +164,7 @@ Keep requester identity, currency and purpose adjacent to the amount. Separate d
 
 大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/paypal.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-ramp"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-paypal) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Ramp · 缺失凭据补交
 
@@ -200,9 +182,7 @@ Filter expenses missing evidence and attach a receipt to the selected charge. Sh
 
 亮色入口跟随当前费用，上传进度按记录显示，失败单独重试。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/ramp.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
-
-<a name="case-revolut"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ramp) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Revolut · 多账户余额切换
 
@@ -220,9 +200,7 @@ Pair each colored selector with a currency code and account label. Update histor
 
 彩色账户选择器配名称和币种，快速切换时余额与流水保持同一归属。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/revolut.md) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#examples)
-
-<a name="case-squareup"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-revolut) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
 
 ## Square · 明细收据生成
 
@@ -240,9 +218,7 @@ Keep quantity, adjustments and totals aligned. Offer print and digital delivery 
 
 衬线店名与明细分层，预览后选择打印或电子送达，数量修改同步更新。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/squareup.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
-
-<a name="case-stripe"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Stripe · 事件投递排查
 
@@ -260,9 +236,7 @@ Group attempts under one event identifier. Show response status and endpoint bes
 
 靛色重试入口绑定具体端点，成功目标不重复投递。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/stripe.md) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#examples)
-
-<a name="case-wise"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-stripe) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#user-content-examples)
 
 ## Wise · 转账报价复核
 
@@ -280,6 +254,6 @@ Show sending and receiving amounts together with labeled fees and expiry. Requir
 
 粗体并列两端金额，过期保留输入，更新费用后重新核对。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/wise.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wise) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

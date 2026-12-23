@@ -6,13 +6,11 @@
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
-| [Deloitte](#case-deloitte) | Find an industry specialist · 行业顾问匹配 |
-| [McKinsey](#case-mckinsey) | Inspect a research exhibit · 研究图表核验 |
-| [Palantir](#case-palantir) | Investigate an operations exception · 运营异常研判 |
+| [Deloitte](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) | Find an industry specialist · 行业顾问匹配 |
+| [McKinsey](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) | Inspect a research exhibit · 研究图表核验 |
+| [Palantir](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) | Investigate an operations exception · 运营异常研判 |
 
 The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
-
-<a name="case-deloitte"></a>
 
 ## Deloitte · 行业顾问匹配
 
@@ -30,9 +28,7 @@ Narrow by industry, service and region. Keep the chosen practice visible when op
 
 深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/enterprise/deloitte.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
-
-<a name="case-mckinsey"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## McKinsey · 研究图表核验
 
@@ -50,9 +46,7 @@ Pair each exhibit with a numbered reference, method and source. Offer an accessi
 
 轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/enterprise/mckinsey.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
-
-<a name="case-palantir"></a>
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Palantir · 运营异常研判
 
@@ -70,6 +64,6 @@ Lead with a concise exception statement and link its evidence to a timeline. Sho
 
 标题直述异常，证据链接到时间线，转交后保留原案例与依据。
 
-[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/enterprise/palantir.md) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#examples)
+[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
