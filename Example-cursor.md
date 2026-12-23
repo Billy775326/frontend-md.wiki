@@ -18,7 +18,11 @@ The main task comes first. **File outline** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/cursor/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L16)
+
+**UX.md**　`Reject unit change` → `Unit retained`　·　Undo / 返回　`Reopen unit suggestion`
+
+Make the unit edit independently rejectable. Recompute pending edits per hunk so accepting a size change cannot silently change the unit. 逐块处理建议，拒绝单位修改后仍能采纳尺寸修改，计数跟随两项决定。
 
 [![Cursor · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cursor-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cursor-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Accept first change` → `1 remaining`
 
-Open **File outline** and press Esc to return. In the UX version, inspect **Module** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Reject unit change` → `Unit retained`　·　Undo / 返回　`Reopen unit suggestion`
 
-打开 **File outline**，按 Esc 返回。切到第二版，可在工作区旁核对 **Module**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **File outline**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

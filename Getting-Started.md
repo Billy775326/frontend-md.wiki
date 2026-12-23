@@ -12,7 +12,7 @@ Open `examples/gallery/index.html` and search for **Slack**. Select **DESIGN.md*
 | --- | --- |
 | [![Slack · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png) | [![Slack · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png) |
 
-**Check** — The first page stacks the discussion and reply. The second places the conversation alongside the channel context on wide screens. **Sprint notes** should show `Prototype reviewed`. Return to **Launch plan** and verify that your edit survives. Use **Focus** to hide the panel and Esc to restore it. [See the walkthrough](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
+**Check** — The first page stacks the discussion and reply. The second places the conversation alongside the channel context on wide screens. **Sprint notes** should show `Prototype reviewed`. Return to **Launch plan** and verify that your edit survives. Select **Preview channel share**, then switch threads. Verify the preview closes before another message can be shared. [See the walkthrough](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
 
 ### 2. Recover a failed save
 

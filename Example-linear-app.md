@@ -18,7 +18,11 @@ The main task comes first. **Plan settings** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/linear.app/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L97)
+
+**UX.md**　`Inspect question plan` → `Orion · 8 pending`　·　Undo / 返回　`Hide plan`
+
+Move between the two selected plans without leaving the split view. Recalculate remaining questions from the active result and retain the mobile scope. 在常驻详情中核对剩余问题，切换任务时更新对应计划和题数，保留移动端范围。
 
 [![Linear · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/linear.app-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/linear.app-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Mobile support answers` → `#3 · Complete`
 
-Open **Plan settings** and press Esc to return. In the UX version, inspect **Scope** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Inspect question plan` → `Orion · 8 pending`　·　Undo / 返回　`Hide plan`
 
-打开 **Plan settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Scope**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Plan settings**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

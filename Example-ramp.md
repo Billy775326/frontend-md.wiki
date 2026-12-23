@@ -18,7 +18,11 @@ The main task comes first. **Trip report** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Filter rows while keeping Trip report nearby. Clear an unmatched query to restore the table. 在表格中筛选记录，同时核对 Trip report。无匹配时可清除条件，恢复原列表。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/ramp/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L148)
+
+**UX.md**　`Failed receipts only` → `1 file needs attention`　·　Undo / 返回　`Show all expenses`
+
+Filter the queue to failed files while retaining the affected expense. On successful retry replace the empty queue with an explicit completion state. 只处理失败的酒店凭证，重试成功时显示队列已清空，退出筛选核对火车票。
 
 [![Ramp · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-design-ux.png)
 
@@ -28,9 +32,9 @@ Filter rows while keeping Trip report nearby. Clear an unmatched query to restor
 
 `Retry hotel` → `Hotel receipt attached`
 
-Open **Trip report** and press Esc to return. In the UX version, inspect **Travel** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Failed receipts only` → `1 file needs attention`　·　Undo / 返回　`Show all expenses`
 
-打开 **Trip report**，按 Esc 返回。切到第二版，可在工作区旁核对 **Travel**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Trip report**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

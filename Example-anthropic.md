@@ -18,7 +18,11 @@ The main task comes first. **Study notes** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/anthropic/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
+
+**UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`
+
+Anchor the study limits to Finding 03. Keep the passage on screen so readers can judge whether the evidence applies to them. 在引句旁就能核对样本范围，展开附录时仍看得见论点。
 
 [![Anthropic · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Evidence [3]` → `Appendix C`
 
-Open **Study notes** and press Esc to return. In the UX version, inspect **Method** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`
 
-打开 **Study notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Method**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Study notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

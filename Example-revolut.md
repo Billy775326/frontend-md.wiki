@@ -18,7 +18,11 @@ The main task comes first. **Wallet notes** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/revolut/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L171)
+
+**UX.md**　`Hide amounts` → `••••`　·　Undo / 返回　`Reveal amounts`
+
+Offer a discreet balance view while retaining account and currency labels. Keep amounts masked during account changes and restore the active ledger only. 在公共场合隐藏余额和流水金额，切换账户时继续隐藏，恢复后显示当前币种。
 
 [![Revolut · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Travel · EUR` → `€820.00`
 
-Open **Wallet notes** and press Esc to return. In the UX version, inspect **Daily** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Hide amounts` → `••••`　·　Undo / 返回　`Reveal amounts`
 
-打开 **Wallet notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Daily**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Wallet notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

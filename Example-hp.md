@@ -18,7 +18,11 @@ The main task comes first. **Installation notes** follows below. 主任务在上
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/hp/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L92)
+
+**UX.md**　`Verify package` → `13 → 13A`　·　Undo / 返回　`Close package check`
+
+Tie the package check to model and OS together. Update the package identifier when the model changes so old downloads cannot carry over. 型号与系统共同决定驱动包，换机后复核包名，防止沿用旧下载。
 
 [![HP · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Studio 14` → `Driver 14B`
 
-Open **Installation notes** and press Esc to return. In the UX version, inspect **System** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Verify package` → `13 → 13A`　·　Undo / 返回　`Close package check`
 
-打开 **Installation notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **System**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

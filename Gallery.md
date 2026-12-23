@@ -2,7 +2,9 @@
 
 # Workflow gallery · 交互对照图库
 
-Compare the two layouts in a category. Expand the instructions for a task, or select a screenshot for the original PNG.
+[134 task specifications · 专属 UX.md](https://github.com/Billy775326/frontend-md/tree/main/ux)
+
+Compare the two implementations in a category. Expand the instructions for a task, or select a screenshot for the original PNG.
 
 按分类比较 DESIGN.md 和 DESIGN.md + UX.md 两版页面，点图片查看原图。展开「试一试」查看操作步骤，点「大图与验收」连续阅读完整案例。
 

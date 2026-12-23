@@ -18,7 +18,11 @@ The main task comes first. **Configuration** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/tesla/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L115)
+
+**UX.md**　`Review selections` → `Cabin · Five seats`　·　Undo / 返回　`Close receipt`
+
+Keep a compact build receipt within reach of the paint step. Refresh only the changed finish on confirmation and retain seating and range. 选漆时可以随时核对配置单，确认后只更新车漆，座位和续航保持原选项。
 
 [![Tesla · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/tesla-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/tesla-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Edit finish` → `Finish options`
 
-Open **Configuration** and press Esc to return. In the UX version, inspect **Range** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Review selections` → `Cabin · Five seats`　·　Undo / 返回　`Close receipt`
 
-打开 **Configuration**，按 Esc 返回。切到第二版，可在工作区旁核对 **Range**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Configuration**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

@@ -12,7 +12,7 @@ Both versions open the same records. Find the running task and check the samplin
 | --- | --- |
 | [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png) | [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png) |
 
-The first page collects plan details below the table. The second adds a row filter and places the plan alongside the results. Filter by `Orion`, inspect the task and return from the plan. Check the filter and task selection. [Compare the IBM pages](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
+The first page collects plan details below the table. In the second page choose **Show remaining questions** to see unfinished work by model. Filter by `Orion`, inspect the task and return from the plan. Check the filter and task selection. [Compare the IBM pages](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
 
 ### Choose a starting point
 

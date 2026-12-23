@@ -18,7 +18,11 @@ The main task comes first. **Access details** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/composio/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L47)
+
+**UX.md**　`Review permission scope` → `Read requested`　·　Undo / 返回　`Hide scope`
+
+Translate requested access into a read and write summary beside the target account. After cancellation show that neither permission was granted. 按读写分解本次授权，取消后显示未授予任何权限，防止把申请当成已连接。
 
 [![Composio · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Cancel authorization` → `Disconnected`
 
-Open **Access details** and press Esc to return. In the UX version, inspect **Identity** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Review permission scope` → `Read requested`　·　Undo / 返回　`Hide scope`
 
-打开 **Access details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Identity**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Access details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

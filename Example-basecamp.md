@@ -18,7 +18,11 @@ The main task comes first. **Team updates** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Keep context beside the conversation. Return from details without replacing the active draft. 会话旁保留相关资料，查看后回来仍能继续当前对话。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/basecamp/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L16)
+
+**UX.md**　`Draft May 8 reply` → `May 8 draft`　·　Undo / 返回　`Hide May 8 draft`
+
+Keep one reply draft per check-in date. Answering the previous question must leave this week’s question and unfinished response intact. 按日期隔离每周问答，补答上期后本周仍是未答，草稿可以接着写。
 
 [![Basecamp · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/basecamp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/basecamp-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep context beside the conversation. Return from details without replacing the 
 
 `Reply to May 1` → `May 1 · Answered`
 
-Open **Team updates** and press Esc to return. In the UX version, inspect **Delivery** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Draft May 8 reply` → `May 8 draft`　·　Undo / 返回　`Hide May 8 draft`
 
-打开 **Team updates**，按 Esc 返回。切到第二版，可在工作区旁核对 **Delivery**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Team updates**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

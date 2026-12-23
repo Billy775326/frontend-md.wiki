@@ -18,7 +18,11 @@ The main task comes first. **Trip details** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mastercard/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L74)
+
+**UX.md**　`Compare regions` → `B · Excluded`　·　Undo / 返回　`Hide regions`
+
+Compare regional restrictions against one fixed card. Show expiry with the eligible region and exclusion with the other region. 固定卡种对照两地权益，将有效期和排除条件分别绑定到地区。
 
 [![Mastercard · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Region B` → `Unavailable in Region B`
 
-Open **Trip details** and press Esc to return. In the UX version, inspect **Card** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare regions` → `B · Excluded`　·　Undo / 返回　`Hide regions`
 
-打开 **Trip details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Card**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

@@ -18,7 +18,11 @@ The main task comes first. **Session** follows below. 主任务在上，相关�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spotify/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L193)
+
+**UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`
+
+Use a compact now-playing view while rearranging the queue. Preserve the playhead and cover identity throughout an undo. 折叠封面后仍保留当前曲目与进度，重排或撤销只更新接下来播放的歌曲。
 
 [![Spotify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Move Echo to next` → `Next · Echo`
 
-Open **Session** and press Esc to return. In the UX version, inspect **Playlist** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`
 
-打开 **Session**，按 Esc 返回。切到第二版，可在工作区旁核对 **Playlist**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

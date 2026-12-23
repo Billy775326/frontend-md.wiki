@@ -18,7 +18,11 @@ The main task comes first. **Channel details** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-The wide layout places the channel, two threads and the active reply together. Check the recipient and draft when switching threads. 宽屏并列频道、讨论和回复。切换两条讨论，核对收件人和各自的草稿。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/slack/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L209)
+
+**UX.md**　`Preview channel share` → `Evan → #product`　·　Undo / 返回　`Cancel preview`
+
+Preview channel sharing for one thread only. Keep each recipient and draft separate, and require a fresh decision after a thread switch. 只预览当前讨论串转到频道的内容，切换时关闭预览，分别保留给 Evan 和 Mina 的草稿。
 
 [![Slack · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)
 
@@ -28,9 +32,9 @@ The wide layout places the channel, two threads and the active reply together. C
 
 `Sprint notes` → `Thread 2`
 
-Open **Channel details** and press Esc to return. In the UX version, inspect **Launch plan** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Preview channel share` → `Evan → #product`　·　Undo / 返回　`Cancel preview`
 
-打开 **Channel details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Launch plan**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Channel details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

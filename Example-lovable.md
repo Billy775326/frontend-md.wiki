@@ -18,7 +18,11 @@ The main task comes first. **Project notes** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/lovable/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L96)
+
+**UX.md**　`Review outline` → `1 · Reading list`　·　Undo / 返回　`Return to editing`
+
+Let the author inspect the plan in a quiet reading view before generating. Keep the sample separate from the editable personal brief. 生成前单独检查提纲，示例和自己的方案使用不同清单，关闭后继续编辑原草稿。
 
 [![Lovable · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/lovable-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/lovable-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Try a sample` → `Sample outline`
 
-Open **Project notes** and press Esc to return. In the UX version, inspect **Members** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Review outline` → `1 · Reading list`　·　Undo / 返回　`Return to editing`
 
-打开 **Project notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Members**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Project notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

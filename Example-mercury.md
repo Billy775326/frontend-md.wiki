@@ -18,7 +18,11 @@ The main task comes first. **Invoice notes** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mercury/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L97)
+
+**UX.md**　`Magnify first character` → `Scan · B`　·　Undo / 返回　`Fit reference`
+
+Isolate the ambiguous first glyph at document scale. Refresh only the extracted character after correction, preserving the original scan. 把原件与识别值容易混淆的首字符放大核对，更正只影响识别侧。
 
 [![Mercury · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Correct reference` → `Reference matched`
 
-Open **Invoice notes** and press Esc to return. In the UX version, inspect **Vendor** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Magnify first character` → `Scan · B`　·　Undo / 返回　`Fit reference`
 
-打开 **Invoice notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Vendor**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Invoice notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

@@ -18,7 +18,11 @@ The main task comes first. **Shot brief** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/minimax/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L217)
+
+**UX.md**　`Check 12 s shot` → `4 s short`　·　Undo / 返回　`Hide shot check`
+
+Translate the shot duration into remaining capacity for each model. Expose the exact shortfall so a creator can change the model or shorten the take. 把镜头时长换算成可用余量，明确哪一款需要缩短几秒，保留不兼容项供比较。
 
 [![Minimax · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/minimax-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/minimax-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Require 12 seconds` → `Limit exceeded`
 
-Open **Shot brief** and press Esc to return. In the UX version, inspect **Format** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check 12 s shot` → `4 s short`　·　Undo / 返回　`Hide shot check`
 
-打开 **Shot brief**，按 Esc 返回。切到第二版，可在工作区旁核对 **Format**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Shot brief**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

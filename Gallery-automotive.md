@@ -19,13 +19,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Keep the vehicle or event identifiable as the viewer changes angle, specification or time. Surface conflicts before replacing selections.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+切换视角、配置和时间时保留车辆或赛事身份，替换前先解释冲突。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## BMW · 车型配置级别对比
 
-**Compare vehicle trims**
+**Compare vehicle trims**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/bmw/UX.md)
+
+浅色目录固定两款配置，切换只看差异不重置动力选择。
+
+Give wheel sizes a shared unit switch above the comparison. Preserve the powertrain and both trims across filtering.
+
+**UX.md**　`Use millimetres` → `457.2 mm`　·　Undo / 返回　`Use inches`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -36,9 +46,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Differences only` → `1 difference`
 
-Open **Vehicle guide** and press Esc to return. In the UX version, inspect **Powertrain** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Vehicle guide**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Vehicle guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Powertrain**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L1)
 
 </details>
 
@@ -46,7 +56,13 @@ Open **Vehicle guide** and press Esc to return. In the UX version, inspect **Pow
 
 ## BMW M · 赛道圈速分析
 
-**Explore a circuit lap**
+**Explore a circuit lap**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/bmw-m/UX.md)
+
+深色赛道图与分段时间联动，选择区段同步定位视频。
+
+Scrub between sectors using the numbered controls. Put elapsed time beside the selected interval so a driver need not subtract timestamps.
+
+**UX.md**　`Show splits` → `34 seconds`　·　Undo / 返回　`Hide splits`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -57,9 +73,9 @@ Open **Vehicle guide** and press Esc to return. In the UX version, inspect **Pow
 
 `Sector 2` → `00:34 — 01:02`
 
-Open **Session** and press Esc to return. In the UX version, inspect **Circuit** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Session**，按 Esc 返回。切到第二版，可在工作区旁核对 **Circuit**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L15)
 
 </details>
 
@@ -67,7 +83,13 @@ Open **Session** and press Esc to return. In the UX version, inspect **Circuit**
 
 ## Bugatti · 工艺细节鉴赏
 
-**Inspect craftsmanship details**
+**Inspect craftsmanship details**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/bugatti/UX.md)
+
+黑底大图配编号索引，放大工艺细节后回到原角度和标记。
+
+Expose a numbered inspection key outside the photograph. Retain the camera number when moving between the silhouette and wheel.
+
+**UX.md**　`Show inspection key` → `01 · Front alloy`　·　Undo / 返回　`Hide key`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -78,9 +100,9 @@ Open **Session** and press Esc to return. In the UX version, inspect **Circuit**
 
 `Inspect wheel` → `Detail 01`
 
-Open **Design notes** and press Esc to return. In the UX version, inspect **Body** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Design notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Design notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Body**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L34)
 
 </details>
 
@@ -88,7 +110,13 @@ Open **Design notes** and press Esc to return. In the UX version, inspect **Body
 
 ## Ferrari · 赛事历史浏览
 
-**Browse racing heritage**
+**Browse racing heritage**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/ferrari/UX.md)
+
+深色影像与浅色史料交替，按赛季定位，无需播放也能读到赛事记录。
+
+Let readers replace film with a chronological text index. Follow the selected season without starting playback.
+
+**UX.md**　`Text archive` → `Season index`　·　Undo / 返回　`Show film still`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -99,9 +127,9 @@ Open **Design notes** and press Esc to return. In the UX version, inspect **Body
 
 `1984 season` → `Monza · 1984`
 
-Open **Archive notes** and press Esc to return. In the UX version, inspect **Venue** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Archive notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Archive notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Venue**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L50)
 
 </details>
 
@@ -109,7 +137,13 @@ Open **Archive notes** and press Esc to return. In the UX version, inspect **Ven
 
 ## Lamborghini · 车身涂装预览
 
-**Preview exterior finishes**
+**Preview exterior finishes**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/lamborghini/UX.md)
+
+暗色展台切换涂装时固定光照与视角，色板旁保留名称。
+
+Put both finishes under the same studio light for comparison. Leave the selection and camera independent of comparison mode.
+
+**UX.md**　`Compare paints` → `Fixed lighting`　·　Undo / 返回　`Single car`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -120,9 +154,9 @@ Open **Archive notes** and press Esc to return. In the UX version, inspect **Ven
 
 `Glacier blue` → `Blue selected`
 
-Open **Finish guide** and press Esc to return. In the UX version, inspect **Solar gold** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Finish guide**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Finish guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Solar gold**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L74)
 
 </details>
 
@@ -130,7 +164,13 @@ Open **Finish guide** and press Esc to return. In the UX version, inspect **Sola
 
 ## Renault · 选装组合配置
 
-**Build a compatible option set**
+**Build a compatible option set**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/renault/UX.md)
+
+黄色标记已选套件，冲突先预览替换范围，取消后保留原组合。
+
+Show the conflicting wheel sets before the replacement prompt. Mark the installed set explicitly and let cancellation preserve it.
+
+**UX.md**　`Compare wheel sets` → `Sport · Installed`　·　Undo / 返回　`Hide comparison`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -141,9 +181,9 @@ Open **Finish guide** and press Esc to return. In the UX version, inspect **Sola
 
 `Choose touring` → `Replace sport wheels?`
 
-Open **Package details** and press Esc to return. In the UX version, inspect **Sport** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Package details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Package details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Sport**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L92)
 
 </details>
 
@@ -151,7 +191,13 @@ Open **Package details** and press Esc to return. In the UX version, inspect **S
 
 ## Tesla · 车辆配置续选
 
-**Resume a vehicle configuration**
+**Resume a vehicle configuration**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/tesla/UX.md)
+
+全屏展台固定简短摘要，回到首步修改后保留兼容的后续选择。
+
+Keep a compact build receipt within reach of the paint step. Refresh only the changed finish on confirmation and retain seating and range.
+
+**UX.md**　`Review selections` → `Cabin · Five seats`　·　Undo / 返回　`Close receipt`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -162,9 +208,9 @@ Open **Package details** and press Esc to return. In the UX version, inspect **S
 
 `Edit finish` → `Finish options`
 
-Open **Configuration** and press Esc to return. In the UX version, inspect **Range** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Configuration**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Configuration**，按 Esc 返回。切到第二版，可在工作区旁核对 **Range**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L115)
 
 </details>
 

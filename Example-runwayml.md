@@ -18,7 +18,11 @@ The main task comes first. **Edit list** follows below. 主任务在上，相关
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/runwayml/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L339)
+
+**UX.md**　`Preview range` → `Loop · 04–10`　·　Undo / 返回　`Exit range preview`
+
+Use the space below the frame for a proportional trim track. Preview the selected interval before committing and keep the source recoverable. 画面下方用等比例轨道预览入出点，预览不会裁剪原片，应用后可以恢复。
 
 [![Runway · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/runwayml-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/runwayml-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Trim to selection` → `Clip duration · 6 s`
 
-Open **Edit list** and press Esc to return. In the UX version, inspect **Opening** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Preview range` → `Loop · 04–10`　·　Undo / 返回　`Exit range preview`
 
-打开 **Edit list**，按 Esc 返回。切到第二版，可在工作区旁核对 **Opening**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Edit list**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

@@ -18,7 +18,11 @@ The main task comes first. **Package details** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/renault/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L92)
+
+**UX.md**　`Compare wheel sets` → `Sport · Installed`　·　Undo / 返回　`Hide comparison`
+
+Show the conflicting wheel sets before the replacement prompt. Mark the installed set explicitly and let cancellation preserve it. 在确认前对齐两套餐件轮径，明确哪一项会被替换，取消后仍显示原厂运动轮。
 
 [![Renault · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/renault-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/renault-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Choose touring` → `Replace sport wheels?`
 
-Open **Package details** and press Esc to return. In the UX version, inspect **Sport** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare wheel sets` → `Sport · Installed`　·　Undo / 返回　`Hide comparison`
 
-打开 **Package details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Sport**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Package details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

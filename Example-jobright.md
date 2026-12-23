@@ -18,7 +18,11 @@ The main task comes first. **Search preferences** follows below. 主任务在上
 
 ## DESIGN.md + UX.md
 
-Keep the current configuration visible while comparing specifications. Return without reselecting options. 比较规格时保留当前配置，返回时无需重新选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/jobright/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L156)
+
+**UX.md**　`Check portfolio fit` → `Accessible forms`　·　Undo / 返回　`Hide criteria`
+
+Show which portfolio evidence supports each recommendation. Hiding a role must remove its explanation and undo must restore the original rank. 按职位展开匹配证据，忽略后同步移除该条依据，撤销时按原排序恢复。
 
 [![Jobright · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the current configuration visible while comparing specifications. Return wi
 
 `Dismiss` → `1 job hidden`
 
-Open **Search preferences** and press Esc to return. In the UX version, inspect **Location** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check portfolio fit` → `Accessible forms`　·　Undo / 返回　`Hide criteria`
 
-打开 **Search preferences**，按 Esc 返回。切到第二版，可在工作区旁核对 **Location**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Search preferences**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

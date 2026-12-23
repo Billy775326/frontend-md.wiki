@@ -18,7 +18,11 @@ The main task comes first. **Message details** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Filter rows while keeping Message details nearby. Clear an unmatched query to restore the table. 在表格中筛选记录，同时核对 Message details。无匹配时可清除条件，恢复原列表。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/resend/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L175)
+
+**UX.md**　`Preview retry list` → `1 eligible · b@example.org`　·　Undo / 返回　`Close list`
+
+Preview the retry envelope using the message ID. Remove delivered addresses and distinguish a queued attempt from a confirmed delivery. 按邮件编号预览实际重发名单，剔除已成功收件人，排队后仍待确认。
 
 [![Resend · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/resend-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/resend-design-ux.png)
 
@@ -28,9 +32,9 @@ Filter rows while keeping Message details nearby. Clear an unmatched query to re
 
 `Retry failed recipient` → `Attempt 2 queued`
 
-Open **Message details** and press Esc to return. In the UX version, inspect **Subject** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Preview retry list` → `1 eligible · b@example.org`　·　Undo / 返回　`Close list`
 
-打开 **Message details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Subject**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

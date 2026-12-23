@@ -18,7 +18,11 @@ The main task comes first. **Publication** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ghost/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L72)
+
+**UX.md**　`Audit recipients` → `0 of 1,208`　·　Undo / 返回　`Close audit`
+
+Separate test delivery from the subscriber count. Keep the full audience visibly pending after the editor receives the test. 核对测试与正式收件范围，试发后订阅者投递数仍为零。
 
 [![Ghost · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Send test` → `Preview sent to editor`
 
-Open **Publication** and press Esc to return. In the UX version, inspect **Issue** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Audit recipients` → `0 of 1,208`　·　Undo / 返回　`Close audit`
 
-打开 **Publication**，按 Esc 返回。切到第二版，可在工作区旁核对 **Issue**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

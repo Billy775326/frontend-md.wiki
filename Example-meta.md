@@ -18,7 +18,11 @@ The main task comes first. **Product guide** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/meta/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L19)
+
+**UX.md**　`Compare connectors` → `Studio II · Adapter`　·　Undo / 返回　`Close matrix`
+
+Place a connector matrix under the product image. Highlight the selected generation while leaving the alternative visible for comparison. 在产品图下按代际对齐充电底座接口，换代时高亮当前行并提示所需转接件。
 
 [![Meta · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Generation 2` → `Adapter required`
 
-Open **Product guide** and press Esc to return. In the UX version, inspect **Dock** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare connectors` → `Studio II · Adapter`　·　Undo / 返回　`Close matrix`
 
-打开 **Product guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Dock**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Product guide**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

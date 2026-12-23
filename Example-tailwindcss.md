@@ -18,7 +18,11 @@ The main task comes first. **Style rules** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/tailwindcss/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L230)
+
+**UX.md**　`Measure breakpoint` → `408 px below md`　·　Undo / 返回　`Hide measurements`
+
+Show a breakpoint ruler with the active utility. Moving the specimen across md must change both the rule and column count. 在网格上方标出断点和当前宽度，跨过 md 时核对生效类名和列数。
 
 [![Tailwind CSS · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/tailwindcss-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/tailwindcss-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Wide · 840 px` → `Three columns`
 
-Open **Style rules** and press Esc to return. In the UX version, inspect **Base** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Measure breakpoint` → `408 px below md`　·　Undo / 返回　`Hide measurements`
 
-打开 **Style rules**，按 Esc 返回。切到第二版，可在工作区旁核对 **Base**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Style rules**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

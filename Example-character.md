@@ -6,7 +6,7 @@
 
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/character/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L21) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/workspace.js#L52)
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/character/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L21) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/workspace.js#L45)
 
 ## DESIGN.md
 
@@ -18,7 +18,11 @@ The main task comes first. **About Mika** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Move the topics beside the chat. Choose Local flavors, open the save prompt and dismiss it. The tea conversation stays selected. 把话题移到对话旁。选 Local flavors，打开保存提示后关闭，核对茶馆话题是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/character/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L17)
+
+**UX.md**　`Ask Mika for a tip` → `Mika suggests`　·　Undo / 返回　`Hide follow-up`
+
+Let visitors steer a sample conversation before committing. Put the optional follow-up under the reply and keep it attached to its own topic through sign-in. 用话题胶囊切换试聊，把追问留在当前对话。取消保存后，继续刚才的话题。
 
 [![Character.AI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design-ux.png)
 
@@ -28,9 +32,9 @@ Move the topics beside the chat. Choose Local flavors, open the save prompt and 
 
 `Keep conversation` → `Sign in to keep this chat`
 
-Open **About Mika** and press Esc to return. In the UX version, inspect **Morning walks** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Ask Mika for a tip` → `Mika suggests`　·　Undo / 返回　`Hide follow-up`
 
-打开 **About Mika**，按 Esc 返回。切到第二版，可在工作区旁核对 **Morning walks**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **About Mika**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

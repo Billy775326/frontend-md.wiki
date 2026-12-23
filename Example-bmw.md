@@ -18,7 +18,11 @@ The main task comes first. **Vehicle guide** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep the current configuration visible while comparing specifications. Return without reselecting options. 比较规格时保留当前配置，返回时无需重新选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/bmw/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L1)
+
+**UX.md**　`Use millimetres` → `457.2 mm`　·　Undo / 返回　`Use inches`
+
+Give wheel sizes a shared unit switch above the comparison. Preserve the powertrain and both trims across filtering. 两列同步换算轮径，只看差异时保留单位和两款电动车型。
 
 [![BMW · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the current configuration visible while comparing specifications. Return wi
 
 `Differences only` → `1 difference`
 
-Open **Vehicle guide** and press Esc to return. In the UX version, inspect **Powertrain** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Use millimetres` → `457.2 mm`　·　Undo / 返回　`Use inches`
 
-打开 **Vehicle guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Powertrain**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Vehicle guide**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

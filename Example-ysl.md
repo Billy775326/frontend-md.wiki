@@ -18,7 +18,11 @@ The main task comes first. **Garment details** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Keep the current configuration visible while comparing specifications. Return without reselecting options. 比较规格时保留当前配置，返回时无需重新选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/ysl/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L109)
+
+**UX.md**　`Remember this look` → `Look 08 saved`　·　Undo / 返回　`Forget look`
+
+Keep a minimal fitting note below the image. Carry color and size into the fabric inspection without covering the weave. 把试穿记录放在照片外，切换织物细节时保留色号和尺码。
 
 [![Saint Laurent · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the current configuration visible while comparing specifications. Return wi
 
 `Inspect weave` → `Linen detail`
 
-Open **Garment details** and press Esc to return. In the UX version, inspect **Color** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Remember this look` → `Look 08 saved`　·　Undo / 返回　`Forget look`
 
-打开 **Garment details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Color**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Garment details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

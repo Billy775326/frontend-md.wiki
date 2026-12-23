@@ -18,7 +18,11 @@ The main task comes first. **Flight plan** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spacex/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L182)
+
+**UX.md**　`Add Beijing time` → `22:00`　·　Undo / 返回　`UTC only`
+
+Attach a time conversion to the mission clock independently of video. Propagate schedule changes to both zones together. 在暂停视频时也能查看北京时间，延期后两地时钟同步更新。
 
 [![SpaceX · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Delay 30 min` → `14:30 UTC`
 
-Open **Flight plan** and press Esc to return. In the UX version, inspect **Destination** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Add Beijing time` → `22:00`　·　Undo / 返回　`UTC only`
 
-打开 **Flight plan**，按 Esc 返回。切到第二版，可在工作区旁核对 **Destination**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

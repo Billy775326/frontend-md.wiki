@@ -12,7 +12,7 @@
 | --- | --- |
 | [![Slack · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png) | [![Slack · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png) |
 
-**检查结果**　第一版按顺序展示讨论和回复。第二版在宽屏上并排显示频道、讨论和回复。切换到 **Sprint notes** 时应显示 `Prototype reviewed`。返回 **Launch plan**，确认“核对日期”仍在。点 **Focus** 收起频道资料，按 Esc 恢复。[查看完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
+**检查结果**　第一版按顺序展示讨论和回复。第二版在宽屏上并排显示频道、讨论和回复。切换到 **Sprint notes** 时应显示 `Prototype reviewed`。返回 **Launch plan**，确认“核对日期”仍在。点 **Preview channel share** 预览转发到频道的内容，再切换讨论，确认预览自动关闭。[查看完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
 
 ### 2. 模拟一次保存失败
 

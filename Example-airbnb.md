@@ -18,7 +18,11 @@ The main task comes first. **Trip details** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/airbnb/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L1)
+
+**UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`
+
+Give both listings the same nightly price basis. Keep the stay total, dates and selected pin together when moving to the map. 两晚总价旁可切换均价，打开地图后保留日期、人数、选中房源和总价。
 
 [![Airbnb · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Map view` → `Pin 12 selected`
 
-Open **Trip details** and press Esc to return. In the UX version, inspect **Dates** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`
 
-打开 **Trip details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Dates**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

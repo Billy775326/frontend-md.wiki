@@ -18,7 +18,11 @@ The main task comes first. **Finish guide** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/lamborghini/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L74)
+
+**UX.md**　`Compare paints` → `Fixed lighting`　·　Undo / 返回　`Single car`
+
+Put both finishes under the same studio light for comparison. Leave the selection and camera independent of comparison mode. 在同一机位并排看两种车漆，切换选择不会改变光照或取景。
 
 [![Lamborghini · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/lamborghini-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/lamborghini-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Glacier blue` → `Blue selected`
 
-Open **Finish guide** and press Esc to return. In the UX version, inspect **Solar gold** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare paints` → `Fixed lighting`　·　Undo / 返回　`Single car`
 
-打开 **Finish guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Solar gold**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Finish guide**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

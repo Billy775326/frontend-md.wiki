@@ -18,7 +18,11 @@ The main task comes first. **Research notes** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep context beside the conversation. Return from details without replacing the active draft. 会话旁保留相关资料，查看后回来仍能继续当前对话。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/deepseek/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L80)
+
+**UX.md**　`Save a draft here` → `Saved in this preview`　·　Undo / 返回　`Remove saved copy`
+
+Offer a locally saved draft before sending. Keep the cobalt action for submitting and leave the editable question in place during an offline retry. 在输入框里先保存草稿，断网后可继续修改和重试。中文输入法选词时不能误发。
 
 [![DeepSeek · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deepseek-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deepseek-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep context beside the conversation. Return from details without replacing the 
 
 `Send question` → `Offline`
 
-Open **Research notes** and press Esc to return. In the UX version, inspect **Observation** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Save a draft here` → `Saved in this preview`　·　Undo / 返回　`Remove saved copy`
 
-打开 **Research notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Observation**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Research notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

@@ -18,7 +18,11 @@ The main task comes first. **Workspace** follows below. 主任务在上，相关
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/hashicorp/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L100)
+
+**UX.md**　`Review removal` → `1 add · 1 edit · 1 delete`　·　Undo / 返回　`Close removal review`
+
+Keep the destructive resource name in a dedicated review line. Summarize the whole plan separately from the active filter. 单独核对将删除的资源，筛选仅删除项时依然可见整体增改删数量。
 
 [![HashiCorp · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Removals only` → `1 of 3 changes`
 
-Open **Workspace** and press Esc to return. In the UX version, inspect **Region** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Review removal` → `1 add · 1 edit · 1 delete`　·　Undo / 返回　`Close removal review`
 
-打开 **Workspace**，按 Esc 返回。切到第二版，可在工作区旁核对 **Region**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Workspace**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

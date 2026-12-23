@@ -18,7 +18,11 @@ The main task comes first. **Release checklist** follows below. 主任务在上�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/webflow/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L105)
+
+**UX.md**　`Inspect image 01` → `Caption for image 01`　·　Undo / 返回　`Close image field`
+
+Let the caption blocker open its exact field in context. Retain the caption draft when fixing the independent title issue. 从缺失说明定位到图片文本框，修复页面标题时不丢还未提交的说明。
 
 [![Webflow · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Fix missing title` → `2 blockers left`
 
-Open **Release checklist** and press Esc to return. In the UX version, inspect **Media** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Inspect image 01` → `Caption for image 01`　·　Undo / 返回　`Close image field`
 
-打开 **Release checklist**，按 Esc 返回。切到第二版，可在工作区旁核对 **Media**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Release checklist**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

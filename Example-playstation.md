@@ -18,7 +18,11 @@ The main task comes first. **Edition guide** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep the current configuration visible while comparing specifications. Return without reselecting options. 比较规格时保留当前配置，返回时无需重新选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/playstation/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L168)
+
+**UX.md**　`Edition differences` → `Expansion only`　·　Undo / 返回　`Full contents`
+
+Let a buyer focus on edition differences. Preserve hardware selection and explain when the extra content cannot run. 比较版本时隐藏相同内容，切换旧主机后不能把不兼容扩展算成增值内容。
 
 [![PlayStation · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the current configuration visible while comparing specifications. Return wi
 
 `Previous console` → `Expansion unavailable`
 
-Open **Edition guide** and press Esc to return. In the UX version, inspect **Core** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Edition differences` → `Expansion only`　·　Undo / 返回　`Full contents`
 
-打开 **Edition guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Core**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

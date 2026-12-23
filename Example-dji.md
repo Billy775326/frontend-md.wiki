@@ -18,7 +18,11 @@ The main task comes first. **Shoot notes** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/dji/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L52)
+
+**UX.md**　`Compare shots` → `Coast · Air 2`　·　Undo / 返回　`Single frame`
+
+Keep the frame and its capture settings together. Use a contact sheet to compare focal lengths without losing which camera took each shot. 对照样片时把机身和镜头参数固定在各自照片下，当前场景单独标记。
 
 [![DJI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Coast` → `24 mm`
 
-Open **Shoot notes** and press Esc to return. In the UX version, inspect **Summit** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare shots` → `Coast · Air 2`　·　Undo / 返回　`Single frame`
 
-打开 **Shoot notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Summit**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Shoot notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

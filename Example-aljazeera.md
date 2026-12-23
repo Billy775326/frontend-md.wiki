@@ -18,7 +18,11 @@ The main task comes first. **Background** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/aljazeera/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L18)
+
+**UX.md**　`Mark 10:30` → `Marked · 10:30`　·　Undo / 返回　`Remove marker`
+
+Let a reader mark the current bulletin before loading updates. Keep the earlier headline directly reachable as newer entries arrive. 先记住 10:30 的报道，再加载积压消息，仍可在原文旁找到阅读标记。
 
 [![Al Jazeera · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Show 3 updates` → `10:45`
 
-Open **Background** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Mark 10:30` → `Marked · 10:30`　·　Undo / 返回　`Remove marker`
 
-打开 **Background**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Background**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

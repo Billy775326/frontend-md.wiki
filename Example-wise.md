@@ -18,7 +18,11 @@ The main task comes first. **Quote details** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/wise/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L226)
+
+**UX.md**　`Show conversion math` → `£97 × 1.20`　·　Undo / 返回　`Hide conversion`
+
+Break out the fee before exchange. After refresh, show the recipient delta against the expired quote and retain the send amount. 先扣费再换算，更新报价后对照旧值标出到账差额，汇出金额不变。
 
 [![Wise · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Refresh expired quote` → `€115.20`
 
-Open **Quote details** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Show conversion math` → `£97 × 1.20`　·　Undo / 返回　`Hide conversion`
 
-打开 **Quote details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Quote details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

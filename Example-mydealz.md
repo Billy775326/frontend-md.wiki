@@ -18,7 +18,11 @@ The main task comes first. **Offer terms** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/mydealz/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L42)
+
+**UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`
+
+Separate historic votes from current eligibility. Keep the conditions readable after expiry and remove any suggestion of redemption. 把历史票数和当前资格分开，过期后保留条件和评价，移除可兑换暗示。
 
 [![mydealz · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mydealz-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mydealz-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Expire offer` → `Offer ended`
 
-Open **Offer terms** and press Esc to return. In the UX version, inspect **Seller** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`
 
-打开 **Offer terms**，按 Esc 返回。切到第二版，可在工作区旁核对 **Seller**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

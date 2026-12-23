@@ -18,7 +18,11 @@ The main task comes first. **Case details** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Keep context beside the conversation. Return from details without replacing the active draft. 会话旁保留相关资料，查看后回来仍能继续当前对话。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/intercom/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L79)
+
+**UX.md**　`Preview customer message` → `Customer preview`　·　Undo / 返回　`Back to handoff`
+
+Isolate the customer view from the internal handoff. Render only the current unsent customer reply and restore both drafts on return. 切到客户可见预览时只显示对外回复，内部联系摘要留在原处，返回后分别恢复。
 
 [![Intercom · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/intercom-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/intercom-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep context beside the conversation. Return from details without replacing the 
 
 `Cancel transfer` → `Transfer canceled`
 
-Open **Case details** and press Esc to return. In the UX version, inspect **Order** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Preview customer message` → `Customer preview`　·　Undo / 返回　`Back to handoff`
 
-打开 **Case details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Order**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Case details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

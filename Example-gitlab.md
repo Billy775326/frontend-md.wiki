@@ -18,7 +18,11 @@ The main task comes first. **Pipeline details** follows below. 主任务在上�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/gitlab/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L75)
+
+**UX.md**　`Trace blockers` → `Tests → Docs`　·　Undo / 返回　`Hide dependencies`
+
+Trace the two blocked jobs back to Tests before retry. Explicitly exclude the successful build from the proposed run. 沿流水线查看阻塞依赖，重试预览列出下游任务并明确已成功的构建不重跑。
 
 [![GitLab · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gitlab-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gitlab-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Preview retry` → `3 jobs in scope`
 
-Open **Pipeline details** and press Esc to return. In the UX version, inspect **Branch** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Trace blockers` → `Tests → Docs`　·　Undo / 返回　`Hide dependencies`
 
-打开 **Pipeline details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Branch**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Pipeline details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

@@ -14,13 +14,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Keep the period styling but make every destination available through labels, keyboard navigation and a fallback for missing media.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+保留年代感，用文字、键盘和媒体失效时的替代入口保证可访问。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Dell (1996) · 复古产品目录导航
 
-**Navigate an archival catalogue**
+**Navigate an archival catalogue**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/dell-1996/UX.md)
+
+复古色带配文本目录，关闭图片仍可按型号查找和键盘访问。
+
+Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable.
+
+**UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -31,9 +41,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Text index` → `Model D-440`
 
-Open **Ordering guide** and press Esc to return. In the UX version, inspect **Desktop** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Ordering guide**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Ordering guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Desktop**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L1)
 
 </details>
 
@@ -41,7 +51,13 @@ Open **Ordering guide** and press Esc to return. In the UX version, inspect **De
 
 ## Nintendo.com (2001) · 复古媒体库浏览
 
-**Browse a retro media library**
+**Browse a retro media library**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/nintendo-2001/UX.md)
+
+金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
+
+Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden.
+
+**UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -52,9 +68,9 @@ Open **Ordering guide** and press Esc to return. In the UX version, inspect **De
 
 `Manuals` → `Guide 07`
 
-Open **Library guide** and press Esc to return. In the UX version, inspect **Clips** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Library guide**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Library guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Clips**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L15)
 
 </details>
 

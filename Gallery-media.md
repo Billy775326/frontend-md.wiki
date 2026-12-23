@@ -31,13 +31,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Keep the reader, viewer or shopper oriented when content changes. Preserve the current item, place or playback time.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+更新内容时保留正在看的条目、阅读位置或播放时间，按媒介选择控制方式。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## 1win · 实时赛程跟踪
 
-**Follow a live fixture board**
+**Follow a live fixture board**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/1win/UX.md)
+
+深色密集赛程用文字配状态色，比分刷新后固定当前赛事与焦点。
+
+Follow one fixture by pitch ID through a score update. Let the reader isolate City and Park without losing the surrounding schedule.
+
+**UX.md**　`Follow pitch 02` → `Pitch 02 · 63′`　·　Undo / 返回　`All fixtures`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -48,9 +58,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Refresh scores` → `Orchard 2`
 
-Open **Matchday** and press Esc to return. In the UX version, inspect **Competition** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Matchday**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Matchday**，按 Esc 返回。切到第二版，可在工作区旁核对 **Competition**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L1)
 
 </details>
 
@@ -58,7 +68,13 @@ Open **Matchday** and press Esc to return. In the UX version, inspect **Competit
 
 ## Al Jazeera · 突发事件跟进
 
-**Follow a developing story**
+**Follow a developing story**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/aljazeera/UX.md)
+
+橙色栏目条标出直播更新，阅读旧消息时先提示条数，主动加载后再插入。
+
+Let a reader mark the current bulletin before loading updates. Keep the earlier headline directly reachable as newer entries arrive.
+
+**UX.md**　`Mark 10:30` → `Marked · 10:30`　·　Undo / 返回　`Remove marker`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -69,9 +85,9 @@ Open **Matchday** and press Esc to return. In the UX version, inspect **Competit
 
 `Show 3 updates` → `10:45`
 
-Open **Background** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Background**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Background**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L18)
 
 </details>
 
@@ -79,7 +95,13 @@ Open **Background** and press Esc to return. In the UX version, inspect **Route*
 
 ## Apple · 产品配置选择
 
-**Compare product configurations**
+**Compare product configurations**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/apple/UX.md)
+
+交替明暗展台保留悬浮配置摘要，对比时优先显示差异规格。
+
+Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size.
+
+**UX.md**　`Compare storage` → `Twice the space`　·　Undo / 返回　`Close storage comparison`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -90,9 +112,9 @@ Open **Background** and press Esc to return. In the UX version, inspect **Route*
 
 `512 GB` → `512 GB selected`
 
-Open **Specifications** and press Esc to return. In the UX version, inspect **Display** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Specifications**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Specifications**，按 Esc 返回。切到第二版，可在工作区旁核对 **Display**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L29)
 
 </details>
 
@@ -100,7 +122,13 @@ Open **Specifications** and press Esc to return. In the UX version, inspect **Di
 
 ## DJI · 摄影设备选型
 
-**Match a camera to a shot**
+**Match a camera to a shot**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/dji/UX.md)
+
+方形样片紧邻拍摄参数，切换场景后设备与镜头同步变化。
+
+Keep the frame and its capture settings together. Use a contact sheet to compare focal lengths without losing which camera took each shot.
+
+**UX.md**　`Compare shots` → `Coast · Air 2`　·　Undo / 返回　`Single frame`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -111,9 +139,9 @@ Open **Specifications** and press Esc to return. In the UX version, inspect **Di
 
 `Coast` → `24 mm`
 
-Open **Shoot notes** and press Esc to return. In the UX version, inspect **Summit** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Shoot notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Shoot notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Summit**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L52)
 
 </details>
 
@@ -121,7 +149,13 @@ Open **Shoot notes** and press Esc to return. In the UX version, inspect **Summi
 
 ## Ghost · 邮件简报审稿
 
-**Review a newsletter draft**
+**Review a newsletter draft**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ghost/UX.md)
+
+正文与发送区分离，测试投递和全量发送显示不同受众与状态。
+
+Separate test delivery from the subscriber count. Keep the full audience visibly pending after the editor receives the test.
+
+**UX.md**　`Audit recipients` → `0 of 1,208`　·　Undo / 返回　`Close audit`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -132,9 +166,9 @@ Open **Shoot notes** and press Esc to return. In the UX version, inspect **Summi
 
 `Send test` → `Preview sent to editor`
 
-Open **Publication** and press Esc to return. In the UX version, inspect **Issue** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Publication**，按 Esc 返回。切到第二版，可在工作区旁核对 **Issue**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L72)
 
 </details>
 
@@ -142,7 +176,13 @@ Open **Publication** and press Esc to return. In the UX version, inspect **Issue
 
 ## HP · 设备支持查询
 
-**Find support for a device**
+**Find support for a device**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/hp/UX.md)
+
+蓝色查询入口先确认设备和系统，切换型号时清除旧下载项。
+
+Tie the package check to model and OS together. Update the package identifier when the model changes so old downloads cannot carry over.
+
+**UX.md**　`Verify package` → `13 → 13A`　·　Undo / 返回　`Close package check`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -153,9 +193,9 @@ Open **Publication** and press Esc to return. In the UX version, inspect **Issue
 
 `Studio 14` → `Driver 14B`
 
-Open **Installation notes** and press Esc to return. In the UX version, inspect **System** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Installation notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **System**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L92)
 
 </details>
 
@@ -163,7 +203,13 @@ Open **Installation notes** and press Esc to return. In the UX version, inspect 
 
 ## IBM · 跨行比较监测批次
 
-**Compare monitoring runs**
+**Compare monitoring runs**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md)
+
+平面表格对齐批次与时间，任务名进入详情，避免重复入口挤占数据列。
+
+Keep task names as the row entry and compare planned versus remaining work by model. Leave editing out of running rows.
+
+**UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -174,9 +220,9 @@ Open **Installation notes** and press Esc to return. In the UX version, inspect 
 
 `Search visibility` → `Task #2`
 
-Open **Monitoring plan** and press Esc to return. In the UX version, inspect **Scope** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Monitoring plan**，按 Esc 返回。切到第二版，可在工作区旁核对 **Scope**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L107)
 
 </details>
 
@@ -184,7 +230,13 @@ Open **Monitoring plan** and press Esc to return. In the UX version, inspect **S
 
 ## NVIDIA · 性能基准对比
 
-**Compare benchmark results**
+**Compare benchmark results**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/nvidia/UX.md)
+
+黑色标题下用白底对齐性能条，测试条件不同先标差异再比较。
+
+Calculate a frame-rate gap only at matched resolution. Suspend the result while showing why a mixed-resolution ranking would mislead.
+
+**UX.md**　`Calculate FPS gap` → `9 fps`　·　Undo / 返回　`Hide gap`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -195,9 +247,9 @@ Open **Monitoring plan** and press Esc to return. In the UX version, inspect **S
 
 `Compare 4K` → `Different resolutions`
 
-Open **Test setup** and press Esc to return. In the UX version, inspect **Workload** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Test setup**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Test setup**，按 Esc 返回。切到第二版，可在工作区旁核对 **Workload**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L126)
 
 </details>
 
@@ -205,7 +257,13 @@ Open **Test setup** and press Esc to return. In the UX version, inspect **Worklo
 
 ## Oura · 每日趋势回顾
 
-**Review a daily trend**
+**Review a daily trend**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/oura/UX.md)
+
+大地色摘要联动日期，缺测保留断点并说明原因。
+
+Pair the visual week with a count of recorded days. Retain the missing day in the sequence and exclude it from coverage.
+
+**UX.md**　`Check coverage` → `7 of 7 days`　·　Undo / 返回　`Close coverage`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -216,9 +274,9 @@ Open **Test setup** and press Esc to return. In the UX version, inspect **Worklo
 
 `Remove Wednesday` → `Wednesday missing`
 
-Open **Coverage** and press Esc to return. In the UX version, inspect **Week** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Coverage**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Coverage**，按 Esc 返回。切到第二版，可在工作区旁核对 **Week**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L137)
 
 </details>
 
@@ -226,7 +284,13 @@ Open **Coverage** and press Esc to return. In the UX version, inspect **Week** a
 
 ## Pinterest · 灵感素材收藏
 
-**Collect visual references**
+**Collect visual references**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/pinterest/UX.md)
+
+瀑布流保留可聚焦收藏入口，预览返回按图片标识恢复位置。
+
+Inspect the Travel board without unmounting the gallery. Update membership immediately as the Harbor image is saved or removed.
+
+**UX.md**　`Preview Travel board` → `No Harbor pin`　·　Undo / 返回　`Close board`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -237,9 +301,9 @@ Open **Coverage** and press Esc to return. In the UX version, inspect **Week** a
 
 `Save to Travel` → `Saved to Travel`
 
-Open **Board notes** and press Esc to return. In the UX version, inspect **Travel** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Board notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Board notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Travel**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L157)
 
 </details>
 
@@ -247,7 +311,13 @@ Open **Board notes** and press Esc to return. In the UX version, inspect **Trave
 
 ## PlayStation · 游戏版本内容核对
 
-**Check game edition contents**
+**Check game edition contents**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/playstation/UX.md)
+
+明暗章节间集中对齐平台和版本内容，切换平台解释不可用附加项。
+
+Let a buyer focus on edition differences. Preserve hardware selection and explain when the extra content cannot run.
+
+**UX.md**　`Edition differences` → `Expansion only`　·　Undo / 返回　`Full contents`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -258,9 +328,9 @@ Open **Board notes** and press Esc to return. In the UX version, inspect **Trave
 
 `Previous console` → `Expansion unavailable`
 
-Open **Edition guide** and press Esc to return. In the UX version, inspect **Core** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Edition guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Core**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L168)
 
 </details>
 
@@ -268,7 +338,13 @@ Open **Edition guide** and press Esc to return. In the UX version, inspect **Cor
 
 ## SpaceX · 任务时间线跟踪
 
-**Track a mission timeline**
+**Track a mission timeline**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spacex/UX.md)
+
+黑色影像下保留独立时间线，暂停视频后仍可查看延期状态和时区。
+
+Attach a time conversion to the mission clock independently of video. Propagate schedule changes to both zones together.
+
+**UX.md**　`Add Beijing time` → `22:00`　·　Undo / 返回　`UTC only`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -279,9 +355,9 @@ Open **Edition guide** and press Esc to return. In the UX version, inspect **Cor
 
 `Delay 30 min` → `14:30 UTC`
 
-Open **Flight plan** and press Esc to return. In the UX version, inspect **Destination** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Flight plan**，按 Esc 返回。切到第二版，可在工作区旁核对 **Destination**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L182)
 
 </details>
 
@@ -289,7 +365,13 @@ Open **Flight plan** and press Esc to return. In the UX version, inspect **Desti
 
 ## Spotify · 播放队列排序
 
-**Reorder a playback queue**
+**Reorder a playback queue**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spotify/UX.md)
+
+深色队列固定当前播放栏，调整下一首不打断播放进度。
+
+Use a compact now-playing view while rearranging the queue. Preserve the playhead and cover identity throughout an undo.
+
+**UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -300,9 +382,9 @@ Open **Flight plan** and press Esc to return. In the UX version, inspect **Desti
 
 `Move Echo to next` → `Next · Echo`
 
-Open **Session** and press Esc to return. In the UX version, inspect **Playlist** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Session**，按 Esc 返回。切到第二版，可在工作区旁核对 **Playlist**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L193)
 
 </details>
 
@@ -310,7 +392,13 @@ Open **Session** and press Esc to return. In the UX version, inspect **Playlist*
 
 ## Suno · 生成歌曲多版本试听
 
-**Compare generated takes**
+**Compare generated takes**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/suno/UX.md)
+
+深色试听区按提示词归组，切换短版本时校正进度并停止旧音频。
+
+Offer a common zero point for auditioning takes of unequal length. Restore the original listening position only within the current duration.
+
+**UX.md**　`Audition from start` → `00:00 / 01:00`　·　Undo / 返回　`Restore playhead`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -321,9 +409,9 @@ Open **Session** and press Esc to return. In the UX version, inspect **Playlist*
 
 `Take B` → `Clamped to 00:24`
 
-Open **Recording notes** and press Esc to return. In the UX version, inspect **Take A** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Recording notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Recording notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Take A**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L211)
 
 </details>
 
@@ -331,7 +419,13 @@ Open **Recording notes** and press Esc to return. In the UX version, inspect **T
 
 ## The Verge · 科技资讯速览
 
-**Scan a technology news feed**
+**Scan a technology news feed**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/theverge/UX.md)
+
+粗重标题突出头条，时间流紧凑排列，头条更新不打断旧文返回。
+
+Pin a story by its publication time in the reading list. Keep it reachable even as the large cover headline changes.
+
+**UX.md**　`Save 09:18 story` → `Saved · 09:18`　·　Undo / 返回　`Remove saved story`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -342,9 +436,9 @@ Open **Recording notes** and press Esc to return. In the UX version, inspect **T
 
 `Refresh lead` → `New lead`
 
-Open **More stories** and press Esc to return. In the UX version, inspect **Photography** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **More stories**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **More stories**，按 Esc 返回。切到第二版，可在工作区旁核对 **Photography**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L232)
 
 </details>
 
@@ -352,7 +446,13 @@ Open **More stories** and press Esc to return. In the UX version, inspect **Phot
 
 ## Threads · 社交回复链阅读
 
-**Read a reply chain**
+**Read a reply chain**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/threads/UX.md)
+
+细线分隔回复，保留父帖，展开上方分支不改变当前阅读锚点。
+
+Attach the composer to Robin’s reply. Keep the author and the in-progress text together when older replies expand above it.
+
+**UX.md**　`Reply to Robin` → `Draft for Robin`　·　Undo / 返回　`Hide reply`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -363,9 +463,9 @@ Open **More stories** and press Esc to return. In the UX version, inspect **Phot
 
 `Show earlier replies` → `Nora replied`
 
-Open **Conversation details** and press Esc to return. In the UX version, inspect **Original post** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Conversation details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Conversation details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Original post**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L243)
 
 </details>
 
@@ -373,7 +473,13 @@ Open **Conversation details** and press Esc to return. In the UX version, inspec
 
 ## Uber · 上车点确认
 
-**Confirm a pickup point**
+**Confirm a pickup point**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/uber/UX.md)
+
+黑白地址栏联动地图与入口，文字选择也能更换上车点。
+
+Offer a textual pickup card keyed to the active gate. Recompute the landmark and direction on entrance change before sharing.
+
+**UX.md**　`Preview pickup note` → `West · Bus stop`　·　Undo / 返回　`Return to map`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -384,9 +490,9 @@ Open **Conversation details** and press Esc to return. In the UX version, inspec
 
 `East entrance` → `Gate E`
 
-Open **Location details** and press Esc to return. In the UX version, inspect **Address** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Location details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Location details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Address**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L253)
 
 </details>
 
@@ -394,7 +500,13 @@ Open **Location details** and press Esc to return. In the UX version, inspect **
 
 ## Vodafone · 通信套餐余量核对
 
-**Check mobile plan allowances**
+**Check mobile plan allowances**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/vodafone/UX.md)
+
+白底分列流量、分钟与漫游额度，各自显示单位和重置日期。
+
+Compare cycles as signed changes in each allowance’s own unit. Reverse the signs when the selected period changes.
+
+**UX.md**　`Compare cycles` → `−14 GB`　·　Undo / 返回　`Single cycle`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -405,9 +517,9 @@ Open **Location details** and press Esc to return. In the UX version, inspect **
 
 `May cycle` → `Resets June 1`
 
-Open **Plan details** and press Esc to return. In the UX version, inspect **Data** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Plan details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Plan details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Data**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L271)
 
 </details>
 
@@ -415,7 +527,13 @@ Open **Plan details** and press Esc to return. In the UX version, inspect **Data
 
 ## WIRED · 长篇专题阅读
 
-**Read a long feature**
+**Read a long feature**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/wired/UX.md)
+
+黑白杂志标题配章节锚点，放大插图后回到引用段落。
+
+Bring the weekly increase into the paragraph. Keep the exhibit reachable for readers who want to verify the subtraction for each corridor.
+
+**UX.md**　`Compare growth` → `North +13`　·　Undo / 返回　`Hide growth`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -426,9 +544,9 @@ Open **Plan details** and press Esc to return. In the UX version, inspect **Data
 
 `Open exhibit 3` → `Exhibit 3 · Source values`
 
-Open **Reporting notes** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Reporting notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Reporting notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L290)
 
 </details>
 

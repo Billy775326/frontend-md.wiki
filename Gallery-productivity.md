@@ -28,13 +28,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Follow the working object across views. Keep drafts with the right person, thread or record and scope undo to the last change.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+视图变化时保留工作对象，按收件人、讨论串或记录隔离草稿，撤销只影响目标操作。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Arc · 产品迁移公告
 
-**Publish a product transition letter**
+**Publish a product transition letter**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/arc/UX.md)
+
+署名信配时间轴，迁移入口紧邻生效日期，窄屏可直接定位。
+
+Turn the migration paragraph into a small export checklist. Keep its progress visible while moving between notice and deadline.
+
+**UX.md**　`Show export steps` → `1 · Open Settings`　·　Undo / 返回　`Close steps`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -45,9 +55,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Jump to June` → `June 30`
 
-Open **Reader resources** and press Esc to return. In the UX version, inspect **Collection** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Reader resources**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Reader resources**，按 Esc 返回。切到第二版，可在工作区旁核对 **Collection**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L1)
 
 </details>
 
@@ -55,7 +65,13 @@ Open **Reader resources** and press Esc to return. In the UX version, inspect **
 
 ## Basecamp · 项目进度汇报
 
-**Collect project check-ins**
+**Collect project check-ins**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/basecamp/UX.md)
+
+彩纸式分组按日期归档，黄色标记待答问题，补答旧问题不影响本期。
+
+Keep one reply draft per check-in date. Answering the previous question must leave this week’s question and unfinished response intact.
+
+**UX.md**　`Draft May 8 reply` → `May 8 draft`　·　Undo / 返回　`Hide May 8 draft`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -66,9 +82,9 @@ Open **Reader resources** and press Esc to return. In the UX version, inspect **
 
 `Reply to May 1` → `May 1 · Answered`
 
-Open **Team updates** and press Esc to return. In the UX version, inspect **Delivery** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Team updates**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Team updates**，按 Esc 返回。切到第二版，可在工作区旁核对 **Delivery**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L16)
 
 </details>
 
@@ -76,7 +92,13 @@ Open **Team updates** and press Esc to return. In the UX version, inspect **Deli
 
 ## Cal.com · 会议时段预约
 
-**Reserve a meeting slot**
+**Reserve a meeting slot**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/cal/UX.md)
+
+白底时段旁显示时区，跨日切换后确认页保留同一时刻。
+
+Review the same appointment in both cities together. Mark the date rollover explicitly so changing display zones cannot reschedule the meeting.
+
+**UX.md**　`Check both dates` → `Next day · 07:30`　·　Undo / 返回　`Single timezone`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -87,9 +109,9 @@ Open **Team updates** and press Esc to return. In the UX version, inspect **Deli
 
 `Tokyo` → `May 06`
 
-Open **Invitation** and press Esc to return. In the UX version, inspect **Organizer** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Invitation**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Invitation**，按 Esc 返回。切到第二版，可在工作区旁核对 **Organizer**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L27)
 
 </details>
 
@@ -97,7 +119,13 @@ Open **Invitation** and press Esc to return. In the UX version, inspect **Organi
 
 ## Gamma · 演示内容编排
 
-**Reorder presentation sections**
+**Reorder presentation sections**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gamma/UX.md)
+
+渐变章节配大纲和预览，键盘整体移动章节时保留子页顺序。
+
+Show the selected page’s outline address outside the gradient preview. Recompute the parent section number after a move and keep the page order.
+
+**UX.md**　`Locate Timeline` → `02 / Launch / 02`　·　Undo / 返回　`Hide location`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -108,9 +136,9 @@ Open **Invitation** and press Esc to return. In the UX version, inspect **Organi
 
 `Move section up` → `02 · Market`
 
-Open **Speaker notes** and press Esc to return. In the UX version, inspect **Market** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Speaker notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Speaker notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Market**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L50)
 
 </details>
 
@@ -118,7 +146,13 @@ Open **Speaker notes** and press Esc to return. In the UX version, inspect **Mar
 
 ## GitBook · 版本化文档查阅
 
-**Navigate versioned documentation**
+**Navigate versioned documentation**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gitbook/UX.md)
+
+白色阅读区固定版本，旧版缺少章节时说明并返回最近父级。
+
+Open the nearest shared parent when a version lacks the topic. Keep the requested path so returning to v2 can recover the example.
+
+**UX.md**　`Open Imports overview` → `Imports overview · v2`　·　Undo / 返回　`Return to topic`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -129,9 +163,9 @@ Open **Speaker notes** and press Esc to return. In the UX version, inspect **Mar
 
 `Version 1` → `Unavailable in v1`
 
-Open **Related guides** and press Esc to return. In the UX version, inspect **File source** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Related guides**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Related guides**，按 Esc 返回。切到第二版，可在工作区旁核对 **File source**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L61)
 
 </details>
 
@@ -139,7 +173,13 @@ Open **Related guides** and press Esc to return. In the UX version, inspect **Fi
 
 ## Intercom · 客服会话转接
 
-**Hand a case to support**
+**Hand a case to support**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/intercom/UX.md)
+
+暖白对话区旁预览接收方与转交摘要，取消时分别保留内外草稿。
+
+Isolate the customer view from the internal handoff. Render only the current unsent customer reply and restore both drafts on return.
+
+**UX.md**　`Preview customer message` → `Customer preview`　·　Undo / 返回　`Back to handoff`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -150,9 +190,9 @@ Open **Related guides** and press Esc to return. In the UX version, inspect **Fi
 
 `Cancel transfer` → `Transfer canceled`
 
-Open **Case details** and press Esc to return. In the UX version, inspect **Order** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Case details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Case details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Order**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L79)
 
 </details>
 
@@ -160,7 +200,13 @@ Open **Case details** and press Esc to return. In the UX version, inspect **Orde
 
 ## Linear · 连续审阅监测计划
 
-**Review successive monitoring plans**
+**Review successive monitoring plans**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/linear.app/UX.md)
+
+深灰列表配常驻详情，连续审阅时切换选中项，过滤后同步更新计划。
+
+Move between the two selected plans without leaving the split view. Recalculate remaining questions from the active result and retain the mobile scope.
+
+**UX.md**　`Inspect question plan` → `Orion · 8 pending`　·　Undo / 返回　`Hide plan`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -171,9 +217,9 @@ Open **Case details** and press Esc to return. In the UX version, inspect **Orde
 
 `Mobile support answers` → `#3 · Complete`
 
-Open **Plan settings** and press Esc to return. In the UX version, inspect **Scope** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Plan settings**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Plan settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Scope**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L97)
 
 </details>
 
@@ -181,7 +227,13 @@ Open **Plan settings** and press Esc to return. In the UX version, inspect **Sco
 
 ## Loom · 录屏时间点评论
 
-**Comment on a recording**
+**Comment on a recording**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/loom/UX.md)
+
+蓝色操作贴近视频，评论绑定起草时刻，拖动进度后时间锚点不漂移。
+
+Let reviewers return from a seek to the original comment time. Leave the editable comment pinned to its creation instant.
+
+**UX.md**　`Pin comment time` → `Pinned · 00:16`　·　Undo / 返回　`Unpin time`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -192,9 +244,9 @@ Open **Plan settings** and press Esc to return. In the UX version, inspect **Sco
 
 `Seek to 01:10` → `Player · 01:10`
 
-Open **Chapters** and press Esc to return. In the UX version, inspect **Introduction** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Chapters**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Chapters**，按 Esc 返回。切到第二版，可在工作区旁核对 **Introduction**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L112)
 
 </details>
 
@@ -202,7 +254,13 @@ Open **Chapters** and press Esc to return. In the UX version, inspect **Introduc
 
 ## Mintlify · 接口文档试用
 
-**Try an API example**
+**Try an API example**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/mintlify/UX.md)
+
+密集文档并列参数与示例，切换语言时保留已填参数。
+
+Keep the request limit outside the language switch. Update the displayed parameter and active language snippet from the same value.
+
+**UX.md**　`Limit to 10` → `10 documents`　·　Undo / 返回　`Restore 25`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -213,9 +271,9 @@ Open **Chapters** and press Esc to return. In the UX version, inspect **Introduc
 
 `Python` → `client.list`
 
-Open **Request fields** and press Esc to return. In the UX version, inspect **Method** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Request fields**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Request fields**，按 Esc 返回。切到第二版，可在工作区旁核对 **Method**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L123)
 
 </details>
 
@@ -223,7 +281,13 @@ Open **Request fields** and press Esc to return. In the UX version, inspect **Me
 
 ## monday.com · 工作状态快速更新
 
-**Update work status inline**
+**Update work status inline**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/monday/UX.md)
+
+多色状态格直接切换并显示文字，保存失败只还原对应行。
+
+Rehearse a failed status save only on Preview. Restore that cell and keep the other owner and status untouched, then allow retry.
+
+**UX.md**　`Simulate save failure` → `Preview unchanged`　·　Undo / 返回　`Retry editing`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -234,9 +298,9 @@ Open **Request fields** and press Esc to return. In the UX version, inspect **Me
 
 `Mark ready` → `Preview · Ready`
 
-Open **Release notes** and press Esc to return. In the UX version, inspect **Preview** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Release notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Preview**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L134)
 
 </details>
 
@@ -244,7 +308,13 @@ Open **Release notes** and press Esc to return. In the UX version, inspect **Pre
 
 ## Notion · 共享文档大纲整理
 
-**Organize a shared outline**
+**Organize a shared outline**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/notion/UX.md)
+
+文档块聚焦后显示操作，移动时预览层级，撤销保留整棵子树。
+
+Preview the entire subtree before changing indentation. Show the resulting path and keep both child blocks in their original order on undo.
+
+**UX.md**　`Preview hierarchy` → `Planning / Launch`　·　Undo / 返回　`Close hierarchy`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -255,9 +325,9 @@ Open **Release notes** and press Esc to return. In the UX version, inspect **Pre
 
 `Indent launch` → `Nested under planning`
 
-Open **Document outline** and press Esc to return. In the UX version, inspect **Planning** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Document outline**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Document outline**，按 Esc 返回。切到第二版，可在工作区旁核对 **Planning**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L160)
 
 </details>
 
@@ -265,7 +335,13 @@ Open **Document outline** and press Esc to return. In the UX version, inspect **
 
 ## Resend · 邮件投递追踪
 
-**Trace an email delivery**
+**Trace an email delivery**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/resend/UX.md)
+
+深色事件流按邮件标识归组，重发前仅列失败收件人。
+
+Preview the retry envelope using the message ID. Remove delivered addresses and distinguish a queued attempt from a confirmed delivery.
+
+**UX.md**　`Preview retry list` → `1 eligible · b@example.org`　·　Undo / 返回　`Close list`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -276,9 +352,9 @@ Open **Document outline** and press Esc to return. In the UX version, inspect **
 
 `Retry failed recipient` → `Attempt 2 queued`
 
-Open **Message details** and press Esc to return. In the UX version, inspect **Subject** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Message details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Subject**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L175)
 
 </details>
 
@@ -286,7 +362,13 @@ Open **Message details** and press Esc to return. In the UX version, inspect **S
 
 ## SAP · 采购审批
 
-**Approve a purchase request**
+**Approve a purchase request**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/sap/UX.md)
+
+灰白审批区集中申请人、金额和例外，超出权限时解释限制。
+
+Show the approval gap on the request before opening review. Route the exception to finance and keep requester and amount together.
+
+**UX.md**　`Check approval gap` → `$1,620 over limit`　·　Undo / 返回　`Close calculation`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -297,9 +379,9 @@ Open **Message details** and press Esc to return. In the UX version, inspect **S
 
 `Review request` → `Outside your limit`
 
-Open **Request details** and press Esc to return. In the UX version, inspect **Department** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Request details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Department**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L194)
 
 </details>
 
@@ -307,7 +389,13 @@ Open **Request details** and press Esc to return. In the UX version, inspect **D
 
 ## Slack · 频道内回复讨论串
 
-**Reply inside a channel thread**
+**Reply inside a channel thread**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/slack/UX.md)
+
+深紫区标明频道，回复框紧贴原消息，切换讨论串分别保留草稿，转发到频道需明确选择。
+
+Preview channel sharing for one thread only. Keep each recipient and draft separate, and require a fresh decision after a thread switch.
+
+**UX.md**　`Preview channel share` → `Evan → #product`　·　Undo / 返回　`Cancel preview`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -318,9 +406,9 @@ Open **Request details** and press Esc to return. In the UX version, inspect **D
 
 `Sprint notes` → `Thread 2`
 
-Open **Channel details** and press Esc to return. In the UX version, inspect **Launch plan** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Channel details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Channel details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Launch plan**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L209)
 
 </details>
 
@@ -328,7 +416,13 @@ Open **Channel details** and press Esc to return. In the UX version, inspect **L
 
 ## Todoist · 快速记录待办
 
-**Capture a task quickly**
+**Capture a task quickly**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/todoist/UX.md)
+
+暖白底单一红色入口优先记录标题，移除识别出的日期不破坏原文。
+
+Review the exact typed title and inferred date as separate values. Removing the suggestion should leave the word Friday in the original text.
+
+**UX.md**　`Preview task` → `Due · Friday`　·　Undo / 返回　`Edit task`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -339,9 +433,9 @@ Open **Channel details** and press Esc to return. In the UX version, inspect **L
 
 `Remove date` → `No due date`
 
-Open **Task details** and press Esc to return. In the UX version, inspect **Project** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Task details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Task details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Project**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L234)
 
 </details>
 
@@ -349,7 +443,13 @@ Open **Task details** and press Esc to return. In the UX version, inspect **Proj
 
 ## Zapier · 自动化步骤验证
 
-**Test an automation step**
+**Test an automation step**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/zapier/UX.md)
+
+暖色步骤区展示输入、映射与结果，上游修改后标出待重测的下游步骤。
+
+Follow the source field through the mapping before notifying. Mark stale downstream steps and suspend notification until the new mapping passes.
+
+**UX.md**　`Trace dependencies` → `Email → Map`　·　Undo / 返回　`Hide dependency path`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -360,9 +460,9 @@ Open **Task details** and press Esc to return. In the UX version, inspect **Proj
 
 `Change source field` → `Retest required`
 
-Open **Workflow settings** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Workflow settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L252)
 
 </details>
 

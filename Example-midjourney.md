@@ -18,7 +18,11 @@ The main task comes first. **Art direction** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/midjourney/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L199)
+
+**UX.md**　`Zoom pair` → `Both crops · 170%`　·　Undo / 返回　`Fit pair`
+
+Lock both crops to the same magnification so the horizon remains comparable as candidates change. Keep each seed with its image. 同步放大参考图和候选图，再切换候选图，保持取景和倍率一致，种子跟图走。
 
 [![Midjourney · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/midjourney-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/midjourney-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Candidate B` → `Seed 78`
 
-Open **Art direction** and press Esc to return. In the UX version, inspect **Composition** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Zoom pair` → `Both crops · 170%`　·　Undo / 返回　`Fit pair`
 
-打开 **Art direction**，按 Esc 返回。切到第二版，可在工作区旁核对 **Composition**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Art direction**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

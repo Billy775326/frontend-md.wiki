@@ -18,7 +18,11 @@ The main task comes first. **Options** follows below. 主任务在上，相关�
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/opencode.ai/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L284)
+
+**UX.md**　`Explain --format` → `Single JSON object`　·　Undo / 返回　`Hide argument help`
+
+Separate executable text from the prompt and output. Let a reader inspect the argument in place without changing the command selection. 命令行下就地查看参数用途，切到纯命令时排除提示符和返回结果。
 
 [![OpenCode AI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/opencode.ai-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/opencode.ai-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Show command only` → `Ready to copy`
 
-Open **Options** and press Esc to return. In the UX version, inspect **Scope** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Explain --format` → `Single JSON object`　·　Undo / 返回　`Hide argument help`
 
-打开 **Options**，按 Esc 返回。切到第二版，可在工作区旁核对 **Scope**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Options**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

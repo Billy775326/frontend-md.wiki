@@ -18,7 +18,11 @@ The main task comes first. **Reporting notes** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/wired/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L290)
+
+**UX.md**　`Compare growth` → `North +13`　·　Undo / 返回　`Hide growth`
+
+Bring the weekly increase into the paragraph. Keep the exhibit reachable for readers who want to verify the subtraction for each corridor. 在原段落核对每周班次增量，展开图表后可对照两条线路的原始年份数据。
 
 [![WIRED · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Open exhibit 3` → `Exhibit 3 · Source values`
 
-Open **Reporting notes** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare growth` → `North +13`　·　Undo / 返回　`Hide growth`
 
-打开 **Reporting notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Reporting notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

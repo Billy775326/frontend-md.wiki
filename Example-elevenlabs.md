@@ -18,7 +18,11 @@ The main task comes first. **Voice direction** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/elevenlabs/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L95)
+
+**UX.md**　`Jump to final phrase` → `00:16`　·　Undo / 返回　`Return to 00:08`
+
+Use the waveform as the playback ruler. A phrase jump should move one playhead and keep that time across auditions. 波形和时间码共用一个播放位置，切到另一种声音时从同一句开始。
 
 [![ElevenLabs · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/elevenlabs-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/elevenlabs-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `June` → `June · 00:08`
 
-Open **Voice direction** and press Esc to return. In the UX version, inspect **Pace** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Jump to final phrase` → `00:16`　·　Undo / 返回　`Return to 00:08`
 
-打开 **Voice direction**，按 Esc 返回。切到第二版，可在工作区旁核对 **Pace**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Voice direction**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

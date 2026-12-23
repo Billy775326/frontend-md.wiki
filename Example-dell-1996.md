@@ -18,7 +18,11 @@ The main task comes first. **Ordering guide** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/dell-1996/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L1)
+
+**UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`
+
+Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable. 在彩色目录里可用键盘直接定位笔记本型号，关闭图片仍可核对分类。
 
 [![Dell (1996) · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Text index` → `Model D-440`
 
-Open **Ordering guide** and press Esc to return. In the UX version, inspect **Desktop** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`
 
-打开 **Ordering guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Desktop**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Ordering guide**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

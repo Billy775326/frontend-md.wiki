@@ -30,13 +30,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Preserve resource identity as telemetry changes. Distinguish a requested operation from a confirmed state.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+数据刷新时保持资源身份，分清已请求、执行中和已确认。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Algolia · 搜索相关性调优
 
-**Tune search relevance**
+**Tune search relevance**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/algolia/UX.md)
+
+深色区固定查询，浅色双列对照排名，调权时保留原基线。
+
+Keep the original ranks fixed and expose directional changes for all hits. A boost should reveal displaced products as well as the winner.
+
+**UX.md**　`Show movement` → `No rank changes`　·　Undo / 返回　`Hide movement`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -47,9 +57,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Boost title` → `Moved up 2`
 
-Open **Query settings** and press Esc to return. In the UX version, inspect **Search term** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Query settings**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Query settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Search term**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L1)
 
 </details>
 
@@ -57,7 +67,13 @@ Open **Query settings** and press Esc to return. In the UX version, inspect **Se
 
 ## CircleCI · 偶发测试失败分析
 
-**Review flaky test history**
+**Review flaky test history**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/circleci/UX.md)
+
+浅灰区排列历次结果，深蓝区看日志，重试通过保留失败记录。
+
+Pin the failed test output to the commit. Keep the timeout available after a passing rerun for comparison.
+
+**UX.md**　`Pin first log` → `20dc · Attempt 1`　·　Undo / 返回　`Unpin log`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -68,9 +84,9 @@ Open **Query settings** and press Esc to return. In the UX version, inspect **Se
 
 `Run again` → `Attempt 2 passed`
 
-Open **Test context** and press Esc to return. In the UX version, inspect **Suite** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Test context**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Test context**，按 Esc 返回。切到第二版，可在工作区旁核对 **Suite**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L17)
 
 </details>
 
@@ -78,7 +94,13 @@ Open **Test context** and press Esc to return. In the UX version, inspect **Suit
 
 ## ClickHouse · 查询性能排查
 
-**Inspect query performance**
+**Inspect query performance**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/clickhouse/UX.md)
+
+亮黄突出当前指标，按扫描量排序后仍用查询标识关联详情。
+
+Compare the largest scan with the longest duration by query ID. A pinned query must remain the reference when the sort changes.
+
+**UX.md**　`Compare with q93` → `67 M more rows`　·　Undo / 返回　`Close query comparison`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -89,9 +111,9 @@ Open **Test context** and press Esc to return. In the UX version, inspect **Suit
 
 `Sort by rows` → `Largest scan first`
 
-Open **Query window** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Query window**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Query window**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L32)
 
 </details>
 
@@ -99,7 +121,13 @@ Open **Query window** and press Esc to return. In the UX version, inspect **Sour
 
 ## Composio · 外部工具接入
 
-**Connect an integration**
+**Connect an integration**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/composio/UX.md)
+
+深色面板先列目标账号与权限，蓝色连接操作取消后保持未连接。
+
+Translate requested access into a read and write summary beside the target account. After cancellation show that neither permission was granted.
+
+**UX.md**　`Review permission scope` → `Read requested`　·　Undo / 返回　`Hide scope`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -110,9 +138,9 @@ Open **Query window** and press Esc to return. In the UX version, inspect **Sour
 
 `Cancel authorization` → `Disconnected`
 
-Open **Access details** and press Esc to return. In the UX version, inspect **Identity** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Access details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Access details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Identity**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L47)
 
 </details>
 
@@ -120,7 +148,13 @@ Open **Access details** and press Esc to return. In the UX version, inspect **Id
 
 ## Databricks · 数据血缘追溯
 
-**Trace a dataset upstream**
+**Trace a dataset upstream**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/databricks/UX.md)
+
+暖灰分区固定数据集，等宽路径逐层追溯，返回时保留版本。
+
+Turn the lineage path into a versioned job trace. Preserve the original dataset revision as earlier ancestors come into view.
+
+**UX.md**　`Show job path` → `28 → sales_daily`　·　Undo / 返回　`Hide job path`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -131,9 +165,9 @@ Open **Access details** and press Esc to return. In the UX version, inspect **Id
 
 `Trace upstream` → `orders_raw`
 
-Open **Data catalogue** and press Esc to return. In the UX version, inspect **Dataset** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Data catalogue**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Data catalogue**，按 Esc 返回。切到第二版，可在工作区旁核对 **Dataset**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L67)
 
 </details>
 
@@ -141,7 +175,13 @@ Open **Data catalogue** and press Esc to return. In the UX version, inspect **Da
 
 ## Docker · 容器镜像选择
 
-**Select a container image**
+**Select a container image**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/docker/UX.md)
+
+深色命令区联动平台和标签，切换架构后核对复制的摘要。
+
+Inspect the architecture and digest as one pull target. Flag abbreviated digests as previews so the sample cannot be mistaken for a runnable command.
+
+**UX.md**　`Inspect target` → `amd64 · 7c23`　·　Undo / 返回　`Close target`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -152,9 +192,9 @@ Open **Data catalogue** and press Esc to return. In the UX version, inspect **Da
 
 `ARM64` → `sha256:1f9d`
 
-Open **Image details** and press Esc to return. In the UX version, inspect **Tag** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Image details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Image details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Tag**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L85)
 
 </details>
 
@@ -162,7 +202,13 @@ Open **Image details** and press Esc to return. In the UX version, inspect **Tag
 
 ## HashiCorp · 基础设施变更审核
 
-**Review infrastructure changes**
+**Review infrastructure changes**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/hashicorp/UX.md)
+
+产品色标识工具，文字区分增减，筛选删除项仍能看到整体变更量。
+
+Keep the destructive resource name in a dedicated review line. Summarize the whole plan separately from the active filter.
+
+**UX.md**　`Review removal` → `1 add · 1 edit · 1 delete`　·　Undo / 返回　`Close removal review`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -173,9 +219,9 @@ Open **Image details** and press Esc to return. In the UX version, inspect **Tag
 
 `Removals only` → `1 of 3 changes`
 
-Open **Workspace** and press Esc to return. In the UX version, inspect **Region** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Workspace**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Workspace**，按 Esc 返回。切到第二版，可在工作区旁核对 **Region**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L100)
 
 </details>
 
@@ -183,7 +229,13 @@ Open **Workspace** and press Esc to return. In the UX version, inspect **Region*
 
 ## Mixpanel · 漏斗流失分析
 
-**Investigate funnel drop-off**
+**Investigate funnel drop-off**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/mixpanel/UX.md)
+
+浅色刻度对齐漏斗步骤，切换人群后同步核对分母与时间窗。
+
+Show loss at each transition alongside overall conversion. Recalculate drop-offs from the selected cohort within the same seven days.
+
+**UX.md**　`Show drop-offs` → `240 before start`　·　Undo / 返回　`Hide drop-offs`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -194,9 +246,9 @@ Open **Workspace** and press Esc to return. In the UX version, inspect **Region*
 
 `Returning` → `96 / 120`
 
-Open **Funnel definition** and press Esc to return. In the UX version, inspect **Visits** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Funnel definition**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Funnel definition**，按 Esc 返回。切到第二版，可在工作区旁核对 **Visits**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L115)
 
 </details>
 
@@ -204,7 +256,13 @@ Open **Funnel definition** and press Esc to return. In the UX version, inspect *
 
 ## MongoDB · 嵌套文档浏览
 
-**Explore nested documents**
+**Explore nested documents**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/mongodb/UX.md)
+
+浅色树形区显示字段类型，复制嵌套路径保留数组下标。
+
+Switch the field path between dot syntax and JSON Pointer. Preserve the selected array position when descending into city.
+
+**UX.md**　`Use JSON Pointer` → `/items/1`　·　Undo / 返回　`Use dot path`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -215,9 +273,9 @@ Open **Funnel definition** and press Esc to return. In the UX version, inspect *
 
 `Expand item 1` → `items[1].city`
 
-Open **Collection** and press Esc to return. In the UX version, inspect **Key** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Collection**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Collection**，按 Esc 返回。切到第二版，可在工作区旁核对 **Key**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L134)
 
 </details>
 
@@ -225,7 +283,13 @@ Open **Collection** and press Esc to return. In the UX version, inspect **Key** 
 
 ## Netlify · 站点预览验收
 
-**Review a site preview**
+**Review a site preview**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/netlify/UX.md)
+
+白色预览区固定构建版本，出现新构建也不替换正在验收的页面。
+
+Record review notes against build 41. A newer build may announce readiness but must never inherit a draft for the older preview.
+
+**UX.md**　`Annotate build 41` → `Review for #41`　·　Undo / 返回　`Hide review note`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -236,9 +300,9 @@ Open **Collection** and press Esc to return. In the UX version, inspect **Key** 
 
 `Finish newer build` → `Build 42 ready`
 
-Open **Build context** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Build context**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Build context**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L148)
 
 </details>
 
@@ -246,7 +310,13 @@ Open **Build context** and press Esc to return. In the UX version, inspect **Sou
 
 ## Oracle · 采购单据核对
 
-**Reconcile purchase records**
+**Reconcile purchase records**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/oracle/UX.md)
+
+暖灰分层并排核对订单、收货与发票，展开差异仍保留原值。
+
+Restrict reconciliation to rows with unequal quantities. Show the outstanding unit count beside each exception before inspecting its receipt.
+
+**UX.md**　`Only exceptions` → `4 cables outstanding`　·　Undo / 返回　`All items`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -257,9 +327,9 @@ Open **Build context** and press Esc to return. In the UX version, inspect **Sou
 
 `Inspect mismatch` → `Receipt R-12`
 
-Open **Source documents** and press Esc to return. In the UX version, inspect **Purchase order** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Source documents**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Source documents**，按 Esc 返回。切到第二版，可在工作区旁核对 **Purchase order**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L159)
 
 </details>
 
@@ -267,7 +337,13 @@ Open **Source documents** and press Esc to return. In the UX version, inspect **
 
 ## PlanetScale · 数据库分支差异检查
 
-**Compare schema branches**
+**Compare schema branches**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/planetscale/UX.md)
+
+等宽差异区固定源和目标，交换分支后对应列的增减方向翻转。
+
+Keep an explicit before and after schema beside the diff. Reversing branches must also reverse which side would lose values.
+
+**UX.md**　`Compare schemas` → `region absent`　·　Undo / 返回　`Hide schemas`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -278,9 +354,9 @@ Open **Source documents** and press Esc to return. In the UX version, inspect **
 
 `Swap branches` → `DROP COLUMN`
 
-Open **Schema notes** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Schema notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Schema notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L173)
 
 </details>
 
@@ -288,7 +364,13 @@ Open **Schema notes** and press Esc to return. In the UX version, inspect **Sour
 
 ## PostHog · 会话回放定位
 
-**Link a replay to an event**
+**Link a replay to an event**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/posthog/UX.md)
+
+暖色边栏承载事件说明，定位错误后从原时间继续回放。
+
+Bookmark playback before seeking to the error. Offer a return to the captured time without forcing replay from the beginning.
+
+**UX.md**　`Bookmark 00:06` → `Saved · 00:06`　·　Undo / 返回　`Clear bookmark`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -299,9 +381,9 @@ Open **Schema notes** and press Esc to return. In the UX version, inspect **Sour
 
 `Inspect error` → `00:42 paused`
 
-Open **Recording** and press Esc to return. In the UX version, inspect **Device** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Recording**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Recording**，按 Esc 返回。切到第二版，可在工作区旁核对 **Device**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L200)
 
 </details>
 
@@ -309,7 +391,13 @@ Open **Recording** and press Esc to return. In the UX version, inspect **Device*
 
 ## Prisma · 数据模型关系查看
 
-**Inspect model relations**
+**Inspect model relations**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/prisma/UX.md)
+
+白色卡片只展开相邻关系，自引用可逐级返回，避免无限展开。
+
+Label every hop by record ID and depth. A self-reference should extend the breadcrumb by one level, with a direct return to Kai.
+
+**UX.md**　`Trace record IDs` → `Depth 1 · Kai`　·　Undo / 返回　`Hide ID path`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -320,9 +408,9 @@ Open **Recording** and press Esc to return. In the UX version, inspect **Device*
 
 `Follow manager` → `manager.manager`
 
-Open **Model fields** and press Esc to return. In the UX version, inspect **Identifier** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Model fields**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Model fields**，按 Esc 返回。切到第二版，可在工作区旁核对 **Identifier**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L214)
 
 </details>
 
@@ -330,7 +418,13 @@ Open **Model fields** and press Esc to return. In the UX version, inspect **Iden
 
 ## Sanity · 内容发布前预览
 
-**Preview editorial changes**
+**Preview editorial changes**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sanity/UX.md)
+
+深色面板标注预览修订，迟到响应不得覆盖新内容。
+
+Expose request order alongside the preview revision. When a stale response arrives, record the discard and retain the newer article.
+
+**UX.md**　`Trace requests` → `v18 → displayed`　·　Undo / 返回　`Close trace`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -341,9 +435,9 @@ Open **Model fields** and press Esc to return. In the UX version, inspect **Iden
 
 `Receive late preview` → `Older response ignored`
 
-Open **Document** and press Esc to return. In the UX version, inspect **Language** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Document**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Document**，按 Esc 返回。切到第二版，可在工作区旁核对 **Language**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L232)
 
 </details>
 
@@ -351,7 +445,13 @@ Open **Document** and press Esc to return. In the UX version, inspect **Language
 
 ## Sentry · 重复异常分诊
 
-**Prioritize recurring errors**
+**Prioritize recurring errors**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sentry/UX.md)
+
+紫色背景突出当前异常组，事件数和影响人数分列，排序保留堆栈归属。
+
+Compare frequency against reach on separate scales. Keep the active stack tied to Login even if Upload moves to the first row.
+
+**UX.md**　`Compare impact` → `Widest reach`　·　Undo / 返回　`Close impact`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -362,9 +462,9 @@ Open **Document** and press Esc to return. In the UX version, inspect **Language
 
 `Sort by users` → `Most users first`
 
-Open **Tracking window** and press Esc to return. In the UX version, inspect **Period** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Tracking window**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Tracking window**，按 Esc 返回。切到第二版，可在工作区旁核对 **Period**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L243)
 
 </details>
 
@@ -372,7 +472,13 @@ Open **Tracking window** and press Esc to return. In the UX version, inspect **P
 
 ## Snowflake · 计算用量核对
 
-**Inspect compute usage**
+**Inspect compute usage**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/snowflake/UX.md)
+
+冷灰分区按时间对齐用量，跨日峰值展开时标明日期和时区。
+
+Translate the whole cross-midnight interval to a single explicit offset. Keep the job ID and usage fixed while labels roll to the next date.
+
+**UX.md**　`Use UTC+08` → `06:00`　·　Undo / 返回　`Return to UTC`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -383,9 +489,9 @@ Open **Tracking window** and press Esc to return. In the UX version, inspect **P
 
 `Inspect spike` → `May 03`
 
-Open **Metering** and press Esc to return. In the UX version, inspect **Warehouse** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Metering**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Metering**，按 Esc 返回。切到第二版，可在工作区旁核对 **Warehouse**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L262)
 
 </details>
 
@@ -393,7 +499,13 @@ Open **Metering** and press Esc to return. In the UX version, inspect **Warehous
 
 ## Supabase · 数据库单行编辑
 
-**Edit a database row**
+**Edit a database row**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/supabase/UX.md)
+
+绿色保存只作用于当前主键，表格重新排序不改变编辑对象。
+
+Review the draft against the row primary key before saving. Keep the pending value tied to #7 even when Tokyo becomes the first record.
+
+**UX.md**　`Review row #7` → `Pending · #7`　·　Undo / 返回　`Edit draft`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -404,9 +516,9 @@ Open **Metering** and press Esc to return. In the UX version, inspect **Warehous
 
 `Reverse sort` → `Descending`
 
-Open **Table schema** and press Esc to return. In the UX version, inspect **Primary key** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Table schema**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Table schema**，按 Esc 返回。切到第二版，可在工作区旁核对 **Primary key**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L283)
 
 </details>
 

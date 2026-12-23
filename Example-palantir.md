@@ -18,7 +18,11 @@ The main task comes first. **Shipment** follows below. 主任务在上，相关�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/palantir/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L26)
+
+**UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`
+
+Prepare an evidence summary tied to the case number. Update the handoff owner independently of the two original scan events. 转交时用案例号绑定两次扫描与差额，只变更责任人，保留原证据。
 
 [![Palantir · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Assign to operations` → `Owner · Operations`
 
-Open **Shipment** and press Esc to return. In the UX version, inspect **Origin** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`
 
-打开 **Shipment**，按 Esc 返回。切到第二版，可在工作区旁核对 **Origin**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Shipment**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

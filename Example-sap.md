@@ -18,7 +18,11 @@ The main task comes first. **Request details** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Put the approval limit above the request. Compare the amount with the limit before opening the review. 审批额度前移到申请上方，打开审批详情前即可比较申请金额和个人权限。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/sap/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L194)
+
+**UX.md**　`Check approval gap` → `$1,620 over limit`　·　Undo / 返回　`Close calculation`
+
+Show the approval gap on the request before opening review. Route the exception to finance and keep requester and amount together. 打开审批前先算出超额部分，列明申请方和财务转交路径，超限不允许直接批准。
 
 [![SAP · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sap-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sap-design-ux.png)
 
@@ -28,9 +32,9 @@ Put the approval limit above the request. Compare the amount with the limit befo
 
 `Review request` → `Outside your limit`
 
-Open **Request details** and press Esc to return. In the UX version, inspect **Department** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check approval gap` → `$1,620 over limit`　·　Undo / 返回　`Close calculation`
 
-打开 **Request details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Department**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

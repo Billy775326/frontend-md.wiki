@@ -18,7 +18,11 @@ The main task comes first. **Task details** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/todoist/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L234)
+
+**UX.md**　`Preview task` → `Due · Friday`　·　Undo / 返回　`Edit task`
+
+Review the exact typed title and inferred date as separate values. Removing the suggestion should leave the word Friday in the original text. 把识别到的日期与标题分开复核，移除提醒不会删掉标题里的星期五。
 
 [![Todoist · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/todoist-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/todoist-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Remove date` → `No due date`
 
-Open **Task details** and press Esc to return. In the UX version, inspect **Project** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Preview task` → `Due · Friday`　·　Undo / 返回　`Edit task`
 
-打开 **Task details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Project**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Task details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

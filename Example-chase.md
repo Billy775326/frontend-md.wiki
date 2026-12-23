@@ -18,7 +18,11 @@ The main task comes first. **Account terms** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/chase/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L12)
+
+**UX.md**　`Review account minimum` → `Everyday · No minimum`　·　Undo / 返回　`Close requirements`
+
+Compare the minimum requirement before opening an application. Retain the selected product and show its threshold again at review. 按当前账户类型核对最低余额门槛，切换产品时复核内容跟着更新。
 
 [![Chase · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Everyday Plus` → `Plus selected`
 
-Open **Account terms** and press Esc to return. In the UX version, inspect **Currency** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Review account minimum` → `Everyday · No minimum`　·　Undo / 返回　`Close requirements`
 
-打开 **Account terms**，按 Esc 返回。切到第二版，可在工作区旁核对 **Currency**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Account terms**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

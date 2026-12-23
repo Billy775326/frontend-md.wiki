@@ -18,7 +18,11 @@ The main task comes first. **Engagement** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L1)
+
+**UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`
+
+Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft. 咨询草稿中可回看行业、地区和服务的分派路径，不覆盖已填主题。
 
 [![Deloitte · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Start inquiry` → `Inquiry draft`
 
-Open **Engagement** and press Esc to return. In the UX version, inspect **Industry** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`
 
-打开 **Engagement**，按 Esc 返回。切到第二版，可在工作区旁核对 **Industry**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Engagement**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

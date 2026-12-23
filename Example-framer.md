@@ -18,7 +18,11 @@ The main task comes first. **Viewport notes** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/framer/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L56)
+
+**UX.md**　`Compare to desktop` → `100% of desktop`　·　Undo / 返回　`Hide ruler`
+
+Measure the actual specimen against its requested width. Keep the ruler outside the artboard so it does not change the measurement. 把标尺放在画板外，对照 800 像素设计宽度，切到非预设值时更新差额。
 
 [![Framer · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Set 624 px` → `624 px · Custom`
 
-Open **Viewport notes** and press Esc to return. In the UX version, inspect **Desktop** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare to desktop` → `100% of desktop`　·　Undo / 返回　`Hide ruler`
 
-打开 **Viewport notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Desktop**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Viewport notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

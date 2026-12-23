@@ -18,7 +18,11 @@ The main task comes first. **Library guide** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/nintendo-2001/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L15)
+
+**UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`
+
+Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden. 切到纯文字菜单，保留当前媒体编号、时长或页数，不依赖动效辨认选中态。
 
 [![Nintendo.com (2001) · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png)
 
@@ -28,9 +32,9 @@ Enlarge an image, then press Esc. Check that the current options and focus survi
 
 `Manuals` → `Guide 07`
 
-Open **Library guide** and press Esc to return. In the UX version, inspect **Clips** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`
 
-打开 **Library guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Clips**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Library guide**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

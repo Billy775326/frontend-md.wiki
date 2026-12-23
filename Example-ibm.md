@@ -18,7 +18,11 @@ The main task comes first. **Monitoring plan** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Filter by Orion and inspect its run with the sampling plan still available. Clear an unmatched filter to recover the list. 按 Orion 筛选，打开任务核对进度和采样计划。输入无匹配的条件，再清除筛选恢复列表。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L107)
+
+**UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
+
+Keep task names as the row entry and compare planned versus remaining work by model. Leave editing out of running rows. 用任务名进入详情，在表格原位切换剩余题数。运行中不放编辑和删除入口。
 
 [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)
 
@@ -28,9 +32,9 @@ Filter by Orion and inspect its run with the sampling plan still available. Clea
 
 `Search visibility` → `Task #2`
 
-Open **Monitoring plan** and press Esc to return. In the UX version, inspect **Scope** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
 
-打开 **Monitoring plan**，按 Esc 返回。切到第二版，可在工作区旁核对 **Scope**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

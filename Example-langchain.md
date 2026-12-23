@@ -18,7 +18,11 @@ The main task comes first. **Run details** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/langchain/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L176)
+
+**UX.md**　`Plot call times` → `415 ms`　·　Undo / 返回　`Collapse timings`
+
+Bind each trace node to its measured duration. Show the three calls on one scale with the selected span and parent still identifiable. 三次同名搜索用统一时间尺度比较，选中节点后沿父调用查看输入与结果。
 
 [![LangChain · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Search 02` → `span_b2`
 
-Open **Run details** and press Esc to return. In the UX version, inspect **Session** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Plot call times` → `415 ms`　·　Undo / 返回　`Collapse timings`
 
-打开 **Run details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Session**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

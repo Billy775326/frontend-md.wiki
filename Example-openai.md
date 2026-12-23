@@ -18,7 +18,11 @@ The main task comes first. **In this edition** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/openai/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L266)
+
+**UX.md**　`Read Water and cities` → `How small districts share a river`　·　Undo / 返回　`Back to archive`
+
+Let the feature open in reading order without losing the archive query. Returning from the report should restore year and format. 在归档页打开报告摘要，返回时保留年份和格式筛选。
 
 [![OpenAI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Reports only` → `1 report`
 
-Open **In this edition** and press Esc to return. In the UX version, inspect **Water systems** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Read Water and cities` → `How small districts share a river`　·　Undo / 返回　`Back to archive`
 
-打开 **In this edition**，按 Esc 返回。切到第二版，可在工作区旁核对 **Water systems**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **In this edition**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

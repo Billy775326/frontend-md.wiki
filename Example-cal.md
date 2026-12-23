@@ -18,7 +18,11 @@ The main task comes first. **Invitation** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/cal/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L27)
+
+**UX.md**　`Check both dates` → `Next day · 07:30`　·　Undo / 返回　`Single timezone`
+
+Review the same appointment in both cities together. Mark the date rollover explicitly so changing display zones cannot reschedule the meeting. 把两地日期并排复核，标明东京已是次日，切换时区不改预约时刻。
 
 [![Cal.com · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Tokyo` → `May 06`
 
-Open **Invitation** and press Esc to return. In the UX version, inspect **Organizer** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check both dates` → `Next day · 07:30`　·　Undo / 返回　`Single timezone`
 
-打开 **Invitation**，按 Esc 返回。切到第二版，可在工作区旁核对 **Organizer**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Invitation**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

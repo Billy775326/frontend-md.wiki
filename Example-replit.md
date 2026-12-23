@@ -18,7 +18,11 @@ The main task comes first. **Environment** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/replit/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L147)
+
+**UX.md**　`Show launch history` → `Attempt 1`　·　Undo / 返回　`Hide history`
+
+Keep the workspace identity next to a first-run log. On retry append the recovered port so a failed launch cannot look like a lost workspace. 按工作区查看首次运行记录，重试后追加新端口，区分环境就绪和应用启动。
 
 [![Replit · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replit-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replit-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Retry first run` → `Running on port 3000`
 
-Open **Environment** and press Esc to return. In the UX version, inspect **Template** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Show launch history` → `Attempt 1`　·　Undo / 返回　`Hide history`
 
-打开 **Environment**，按 Esc 返回。切到第二版，可在工作区旁核对 **Template**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Environment**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

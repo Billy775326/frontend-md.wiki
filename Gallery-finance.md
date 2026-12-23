@@ -25,13 +25,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Make identity, units, timing and commitment visible together. Separate calculation, review and settlement.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+把对象、金额单位、时间和生效条件放在一起，区分试算、复核与实际入账。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Binance · 行情自选观察
 
-**Monitor a market watchlist**
+**Monitor a market watchlist**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/binance/UX.md)
+
+黑底用黄色定位关注项，数据延迟显示时间，更新不打乱当前行。
+
+Keep the watched instrument fixed. Compare quote timestamps directly so readers can distinguish a stale row from a market move.
+
+**UX.md**　`Compare timestamps` → `Quotes aligned`　·　Undo / 返回　`Hide timing`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -42,9 +52,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Pause updates` → `Delayed`
 
-Open **Feed settings** and press Esc to return. In the UX version, inspect **Currency** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Feed settings**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Feed settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Currency**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L1)
 
 </details>
 
@@ -52,7 +62,13 @@ Open **Feed settings** and press Esc to return. In the UX version, inspect **Cur
 
 ## Chase · 账户方案比较
 
-**Compare account options**
+**Compare account options**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/chase/UX.md)
+
+蓝色用于浏览，绿色申请入口跟随选择，提交前显示对应条件。
+
+Compare the minimum requirement before opening an application. Retain the selected product and show its threshold again at review.
+
+**UX.md**　`Review account minimum` → `Everyday · No minimum`　·　Undo / 返回　`Close requirements`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -63,9 +79,9 @@ Open **Feed settings** and press Esc to return. In the UX version, inspect **Cur
 
 `Everyday Plus` → `Plus selected`
 
-Open **Account terms** and press Esc to return. In the UX version, inspect **Currency** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Account terms**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Account terms**，按 Esc 返回。切到第二版，可在工作区旁核对 **Currency**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L12)
 
 </details>
 
@@ -73,7 +89,13 @@ Open **Account terms** and press Esc to return. In the UX version, inspect **Cur
 
 ## Coinbase · 资产变动核对
 
-**Review asset activity**
+**Review asset activity**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/coinbase/UX.md)
+
+白底按资产分组，待处理与已完成分开，凭据随同一标识更新。
+
+Reconcile the balance by transaction ID. Move the transfer from pending to settled only once and show the arithmetic on the receipt.
+
+**UX.md**　`View TR-907 receipt` → `Pending · 3 AUR`　·　Undo / 返回　`Close receipt`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -84,9 +106,9 @@ Open **Account terms** and press Esc to return. In the UX version, inspect **Cur
 
 `Complete transfer` → `Settled balance · 8`
 
-Open **Wallet details** and press Esc to return. In the UX version, inspect **Wallet** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Wallet details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Wallet details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Wallet**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L35)
 
 </details>
 
@@ -94,7 +116,13 @@ Open **Wallet details** and press Esc to return. In the UX version, inspect **Wa
 
 ## Kraken · 阈值提醒设置
 
-**Set a threshold alert**
+**Set a threshold alert**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md)
+
+紫色突出当前条件，保存前用完整语句复核方向和阈值。
+
+Test the direction with prices on either side of the threshold and at equality. Keep the test separate from enabling notifications.
+
+**UX.md**　`Test threshold` → `$100 · No alert`　·　Undo / 返回　`Close test`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -105,9 +133,9 @@ Open **Wallet details** and press Esc to return. In the UX version, inspect **Wa
 
 `Below` → `falls below`
 
-Open **Alert details** and press Esc to return. In the UX version, inspect **Threshold** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Alert details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Alert details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Threshold**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
 
 </details>
 
@@ -115,7 +143,13 @@ Open **Alert details** and press Esc to return. In the UX version, inspect **Thr
 
 ## Mastercard · 卡片权益查询
 
-**Find a card benefit**
+**Find a card benefit**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mastercard/UX.md)
+
+暖色分区突出权益，地区与卡种联动，适用条件和期限就近展示。
+
+Compare regional restrictions against one fixed card. Show expiry with the eligible region and exclusion with the other region.
+
+**UX.md**　`Compare regions` → `B · Excluded`　·　Undo / 返回　`Hide regions`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -126,9 +160,9 @@ Open **Alert details** and press Esc to return. In the UX version, inspect **Thr
 
 `Region B` → `Unavailable in Region B`
 
-Open **Trip details** and press Esc to return. In the UX version, inspect **Card** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Trip details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Card**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L74)
 
 </details>
 
@@ -136,7 +170,13 @@ Open **Trip details** and press Esc to return. In the UX version, inspect **Card
 
 ## Mercury · 待处理发票审核
 
-**Review incoming invoices**
+**Review incoming invoices**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mercury/UX.md)
+
+浅色区并排发票和识别结果，字段定位原文，更正时保留原件。
+
+Isolate the ambiguous first glyph at document scale. Refresh only the extracted character after correction, preserving the original scan.
+
+**UX.md**　`Magnify first character` → `Scan · B`　·　Undo / 返回　`Fit reference`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -147,9 +187,9 @@ Open **Trip details** and press Esc to return. In the UX version, inspect **Card
 
 `Correct reference` → `Reference matched`
 
-Open **Invoice notes** and press Esc to return. In the UX version, inspect **Vendor** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Invoice notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Invoice notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Vendor**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L97)
 
 </details>
 
@@ -157,7 +197,13 @@ Open **Invoice notes** and press Esc to return. In the UX version, inspect **Ven
 
 ## NerdWallet · 费用方案比较
 
-**Compare cost scenarios**
+**Compare cost scenarios**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/nerdwallet/UX.md)
+
+薄荷色分区共享假设，调整周期后统一重算并展示明细。
+
+Compare the difference using the same term for both plans. Include the multiplier so switching periods cannot hide a change of units.
+
+**UX.md**　`Calculate difference` → `1 × $4 = $4`　·　Undo / 返回　`Hide calculation`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -168,9 +214,9 @@ Open **Invoice notes** and press Esc to return. In the UX version, inspect **Ven
 
 `12 months` → `12-month totals`
 
-Open **Assumptions** and press Esc to return. In the UX version, inspect **Price** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Assumptions**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Assumptions**，按 Esc 返回。切到第二版，可在工作区旁核对 **Price**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L112)
 
 </details>
 
@@ -178,7 +224,13 @@ Open **Assumptions** and press Esc to return. In the UX version, inspect **Price
 
 ## PayPal · 收款请求核对
 
-**Check a payment request**
+**Check a payment request**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/paypal/UX.md)
+
+大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
+
+Resolve equal amounts by requester and purpose. Show the selected request ID with the currency in the review step, including on phones.
+
+**UX.md**　`Verify requester` → `Evan Park · #91`　·　Undo / 返回　`Close verification`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -189,9 +241,9 @@ Open **Assumptions** and press Esc to return. In the UX version, inspect **Price
 
 `Request 92` → `Rina Patel`
 
-Open **Request details** and press Esc to return. In the UX version, inspect **Currency** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Request details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Currency**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L127)
 
 </details>
 
@@ -199,7 +251,13 @@ Open **Request details** and press Esc to return. In the UX version, inspect **C
 
 ## Ramp · 缺失凭据补交
 
-**Resolve missing receipts**
+**Resolve missing receipts**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/ramp/UX.md)
+
+亮色入口跟随当前费用，上传进度按记录显示，失败单独重试。
+
+Filter the queue to failed files while retaining the affected expense. On successful retry replace the empty queue with an explicit completion state.
+
+**UX.md**　`Failed receipts only` → `1 file needs attention`　·　Undo / 返回　`Show all expenses`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -210,9 +268,9 @@ Open **Request details** and press Esc to return. In the UX version, inspect **C
 
 `Retry hotel` → `Hotel receipt attached`
 
-Open **Trip report** and press Esc to return. In the UX version, inspect **Travel** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Trip report**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Trip report**，按 Esc 返回。切到第二版，可在工作区旁核对 **Travel**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L148)
 
 </details>
 
@@ -220,7 +278,13 @@ Open **Trip report** and press Esc to return. In the UX version, inspect **Trave
 
 ## Revolut · 多账户余额切换
 
-**Switch account balances**
+**Switch account balances**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/revolut/UX.md)
+
+彩色账户选择器配名称和币种，快速切换时余额与流水保持同一归属。
+
+Offer a discreet balance view while retaining account and currency labels. Keep amounts masked during account changes and restore the active ledger only.
+
+**UX.md**　`Hide amounts` → `••••`　·　Undo / 返回　`Reveal amounts`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -231,9 +295,9 @@ Open **Trip report** and press Esc to return. In the UX version, inspect **Trave
 
 `Travel · EUR` → `€820.00`
 
-Open **Wallet notes** and press Esc to return. In the UX version, inspect **Daily** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Wallet notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Wallet notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Daily**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L171)
 
 </details>
 
@@ -241,7 +305,13 @@ Open **Wallet notes** and press Esc to return. In the UX version, inspect **Dail
 
 ## Square · 明细收据生成
 
-**Issue an itemized receipt**
+**Issue an itemized receipt**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/squareup/UX.md)
+
+衬线店名与明细分层，预览后选择打印或电子送达，数量修改同步更新。
+
+Let the cashier check the print copy before handoff. Update line extensions, item count and total on each quantity change.
+
+**UX.md**　`Print preview` → `2 items`　·　Undo / 返回　`Back to register`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -252,9 +322,9 @@ Open **Wallet notes** and press Esc to return. In the UX version, inspect **Dail
 
 `Add one coffee` → `$11.00`
 
-Open **Order details** and press Esc to return. In the UX version, inspect **Customer** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Order details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Order details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Customer**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L181)
 
 </details>
 
@@ -262,7 +332,13 @@ Open **Order details** and press Esc to return. In the UX version, inspect **Cus
 
 ## Stripe · 事件投递排查
 
-**Investigate webhook delivery**
+**Investigate webhook delivery**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/stripe/UX.md)
+
+靛色重试入口绑定具体端点，成功目标不重复投递。
+
+Preview the failed endpoint separately from delivered targets. Mark queued delivery as pending until a response arrives and preserve the event ID.
+
+**UX.md**　`Review retry scope` → `Excluded · /orders`　·　Undo / 返回　`Close scope`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -273,9 +349,9 @@ Open **Order details** and press Esc to return. In the UX version, inspect **Cus
 
 `Retry /billing` → `Billing retry queued`
 
-Open **Event payload** and press Esc to return. In the UX version, inspect **Type** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Event payload**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Event payload**，按 Esc 返回。切到第二版，可在工作区旁核对 **Type**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L206)
 
 </details>
 
@@ -283,7 +359,13 @@ Open **Event payload** and press Esc to return. In the UX version, inspect **Typ
 
 ## Wise · 转账报价复核
 
-**Review a transfer quote**
+**Review a transfer quote**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/wise/UX.md)
+
+粗体并列两端金额，过期保留输入，更新费用后重新核对。
+
+Break out the fee before exchange. After refresh, show the recipient delta against the expired quote and retain the send amount.
+
+**UX.md**　`Show conversion math` → `£97 × 1.20`　·　Undo / 返回　`Hide conversion`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -294,9 +376,9 @@ Open **Event payload** and press Esc to return. In the UX version, inspect **Typ
 
 `Refresh expired quote` → `€115.20`
 
-Open **Quote details** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Quote details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Quote details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L226)
 
 </details>
 

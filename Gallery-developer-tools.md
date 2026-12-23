@@ -30,13 +30,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Make the active revision, environment or command unambiguous before changing anything. Keep a path back to the inspected code.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+执行前明确版本、环境和命令范围，执行后能回到原代码位置。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Bitbucket · 合并前审核
 
-**Approve a code change**
+**Approve a code change**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/bitbucket/UX.md)
+
+蓝色主操作绑定具体修订，差异区始终显示目标分支，新提交使旧确认失效。
+
+Compare the active timeout against the approved revision, with the target branch above the diff. Invalidate approval if the inspected value changes.
+
+**UX.md**　`Compare approved value` → `Approved baseline · 45`　·　Undo / 返回　`Close comparison`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -47,9 +57,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Load new revision` → `Approval required`
 
-Open **Change details** and press Esc to return. In the UX version, inspect **Author** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Change details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Change details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Author**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L1)
 
 </details>
 
@@ -57,7 +67,13 @@ Open **Change details** and press Esc to return. In the UX version, inspect **Au
 
 ## Cursor · 代码补丁审查
 
-**Review a suggested patch**
+**Review a suggested patch**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/cursor/UX.md)
+
+暖白背景弱化未改行，按差异块采纳或拒绝，避免整文件替换。
+
+Make the unit edit independently rejectable. Recompute pending edits per hunk so accepting a size change cannot silently change the unit.
+
+**UX.md**　`Reject unit change` → `Unit retained`　·　Undo / 返回　`Reopen unit suggestion`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -68,9 +84,9 @@ Open **Change details** and press Esc to return. In the UX version, inspect **Au
 
 `Accept first change` → `1 remaining`
 
-Open **File outline** and press Esc to return. In the UX version, inspect **Module** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **File outline**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **File outline**，按 Esc 返回。切到第二版，可在工作区旁核对 **Module**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L16)
 
 </details>
 
@@ -78,7 +94,13 @@ Open **File outline** and press Esc to return. In the UX version, inspect **Modu
 
 ## Expo · 测试构建分发
 
-**Distribute a test build**
+**Distribute a test build**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/expo/UX.md)
+
+白底按平台分组，扫码和链接共用当前版本与渠道，切换后同步更新。
+
+Derive a tester handoff from the active build. Always include platform and channel with the link to prevent cross-device mixups.
+
+**UX.md**　`Prepare tester note` → `Internal · iOS`　·　Undo / 返回　`Discard note`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -89,9 +111,9 @@ Open **File outline** and press Esc to return. In the UX version, inspect **Modu
 
 `Android` → `Build A-28`
 
-Open **Release notes** and press Esc to return. In the UX version, inspect **Channel** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Release notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Channel**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L35)
 
 </details>
 
@@ -99,7 +121,13 @@ Open **Release notes** and press Esc to return. In the UX version, inspect **Cha
 
 ## GitHub · 问题讨论追踪
 
-**Follow an issue thread**
+**Follow an issue thread**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/github/UX.md)
+
+细线组织讨论时间轴，直达已折叠回复时展开上下文，避免多层滚动。
+
+Keep the parent question in the timeline when jumping to the last reply. Unfold only this thread and mark the destination.
+
+**UX.md**　`Jump to Jo` → `Linked reply`　·　Undo / 返回　`Return to thread`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -110,9 +138,9 @@ Open **Release notes** and press Esc to return. In the UX version, inspect **Cha
 
 `Reveal 2 replies` → `Comment 18`
 
-Open **Issue details** and press Esc to return. In the UX version, inspect **Owner** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Issue details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Issue details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Owner**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L55)
 
 </details>
 
@@ -120,7 +148,13 @@ Open **Issue details** and press Esc to return. In the UX version, inspect **Own
 
 ## GitLab · 流水线失败定位
 
-**Locate a failed pipeline stage**
+**Locate a failed pipeline stage**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/gitlab/UX.md)
+
+方形阶段块串联依赖，失败项旁预览重试范围，避免误跑整个流水线。
+
+Trace the two blocked jobs back to Tests before retry. Explicitly exclude the successful build from the proposed run.
+
+**UX.md**　`Trace blockers` → `Tests → Docs`　·　Undo / 返回　`Hide dependencies`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -131,9 +165,9 @@ Open **Issue details** and press Esc to return. In the UX version, inspect **Own
 
 `Preview retry` → `3 jobs in scope`
 
-Open **Pipeline details** and press Esc to return. In the UX version, inspect **Branch** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Pipeline details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Pipeline details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Branch**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L75)
 
 </details>
 
@@ -141,7 +175,13 @@ Open **Pipeline details** and press Esc to return. In the UX version, inspect **
 
 ## Jenkins · 构建日志诊断
 
-**Diagnose a build log**
+**Diagnose a build log**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/jenkins/UX.md)
+
+目录按阶段跳转错误行，日志继续追加时保留原阅读位置。
+
+Bookmark the failed line independently of the latest output. Preserve line numbers when switching between the error and the tail.
+
+**UX.md**　`Pin failure` → `082 · missing sample.csv`　·　Undo / 返回　`Remove bookmark`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -152,9 +192,9 @@ Open **Pipeline details** and press Esc to return. In the UX version, inspect **
 
 `Jump to error` → `Line 082`
 
-Open **Build metadata** and press Esc to return. In the UX version, inspect **Agent** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Build metadata**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Build metadata**，按 Esc 返回。切到第二版，可在工作区旁核对 **Agent**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L86)
 
 </details>
 
@@ -162,7 +202,13 @@ Open **Build metadata** and press Esc to return. In the UX version, inspect **Ag
 
 ## Lovable · 需求转原型
 
-**Turn a brief into a prototype**
+**Turn a brief into a prototype**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/lovable/UX.md)
+
+暖色画布先收集简短想法，生成前确认提纲，试用样例后可找回自己的输入。
+
+Let the author inspect the plan in a quiet reading view before generating. Keep the sample separate from the editable personal brief.
+
+**UX.md**　`Review outline` → `1 · Reading list`　·　Undo / 返回　`Return to editing`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -173,9 +219,9 @@ Open **Build metadata** and press Esc to return. In the UX version, inspect **Ag
 
 `Try a sample` → `Sample outline`
 
-Open **Project notes** and press Esc to return. In the UX version, inspect **Members** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Project notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Project notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Members**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L96)
 
 </details>
 
@@ -183,7 +229,13 @@ Open **Project notes** and press Esc to return. In the UX version, inspect **Mem
 
 ## Nuxt · 框架模块选择
 
-**Choose a framework module**
+**Choose a framework module**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/nuxt/UX.md)
+
+暗色模块目录先显示兼容性，改变框架版本后解释不可用项并更新安装命令。
+
+Build a single install list from compatible modules. Switching to version 4 must remove the legacy chart from the command and explain why.
+
+**UX.md**　`Prepare compatible install` → `image-tools legacy-charts`　·　Undo / 返回　`Close install list`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -194,9 +246,9 @@ Open **Project notes** and press Esc to return. In the UX version, inspect **Mem
 
 `Nuxt 4` → `Needs version 3`
 
-Open **Project setup** and press Esc to return. In the UX version, inspect **Runtime** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Project setup**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Project setup**，按 Esc 返回。切到第二版，可在工作区旁核对 **Runtime**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L116)
 
 </details>
 
@@ -204,7 +256,13 @@ Open **Project setup** and press Esc to return. In the UX version, inspect **Run
 
 ## Raycast · 键盘命令启动
 
-**Launch a keyboard command**
+**Launch a keyboard command**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/raycast/UX.md)
+
+深色命令面板聚焦搜索，键盘选择与执行对象一致，危险命令单独确认。
+
+Resolve the ambiguous query before running a command. Let the calculator preview replace the calendar result without opening either application.
+
+**UX.md**　`Preview calculator` → `Calculator · Local`　·　Undo / 返回　`Back to matches`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -215,9 +273,9 @@ Open **Project setup** and press Esc to return. In the UX version, inspect **Run
 
 `Open calendar` → `Calendar opened`
 
-Open **Command details** and press Esc to return. In the UX version, inspect **Calendar** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Command details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Command details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Calendar**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L127)
 
 </details>
 
@@ -225,7 +283,13 @@ Open **Command details** and press Esc to return. In the UX version, inspect **C
 
 ## Replit · 在线工作区创建
 
-**Start a runnable workspace**
+**Start a runnable workspace**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/replit/UX.md)
+
+橙色入口从模板创建工作区，区分环境就绪和首次运行，失败复用原环境。
+
+Keep the workspace identity next to a first-run log. On retry append the recovered port so a failed launch cannot look like a lost workspace.
+
+**UX.md**　`Show launch history` → `Attempt 1`　·　Undo / 返回　`Hide history`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -236,9 +300,9 @@ Open **Command details** and press Esc to return. In the UX version, inspect **C
 
 `Retry first run` → `Running on port 3000`
 
-Open **Environment** and press Esc to return. In the UX version, inspect **Template** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Environment**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Environment**，按 Esc 返回。切到第二版，可在工作区旁核对 **Template**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L147)
 
 </details>
 
@@ -246,7 +310,13 @@ Open **Environment** and press Esc to return. In the UX version, inspect **Templ
 
 ## Retool · 仪表盘数据绑定
 
-**Bind data to a dashboard**
+**Bind data to a dashboard**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/retool/UX.md)
+
+深浅面板并排展示字段与表格预览，映射时标出受影响列。
+
+Inspect the proposed city mapping by record. Line up both address values and keep the name column stable for verification.
+
+**UX.md**　`Compare city fields` → `Paris → Lyon`　·　Undo / 返回　`Show mapped table`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -257,9 +327,9 @@ Open **Environment** and press Esc to return. In the UX version, inspect **Templ
 
 `Billing city` → `Lyon`
 
-Open **Schema** and press Esc to return. In the UX version, inspect **Customer** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Schema**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Schema**，按 Esc 返回。切到第二版，可在工作区旁核对 **Customer**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L163)
 
 </details>
 
@@ -267,7 +337,13 @@ Open **Schema** and press Esc to return. In the UX version, inspect **Customer**
 
 ## Storybook · 组件状态审阅
 
-**Inspect component states**
+**Inspect component states**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/storybook/UX.md)
+
+浅色目录与独立画布并排，分享链接保留组件变体和视口。
+
+Change the canvas width independently of upload state. Encode both in the share query, including when reproducing the error.
+
+**UX.md**　`Use 640 px canvas` → `w=640`　·　Undo / 返回　`Use 360 px canvas`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -278,9 +354,9 @@ Open **Schema** and press Esc to return. In the UX version, inspect **Customer**
 
 `Error variant` → `Retry upload`
 
-Open **Component notes** and press Esc to return. In the UX version, inspect **Input** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Component notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Component notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Input**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L186)
 
 </details>
 
@@ -288,7 +364,13 @@ Open **Component notes** and press Esc to return. In the UX version, inspect **I
 
 ## Superhuman · 收件箱快速处理
 
-**Process an inbox**
+**Process an inbox**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/superhuman/UX.md)
+
+浅色阅读面保留当前邮件，快捷归档后即使列表为空也能撤销。
+
+Expose the archived message in All mail even when the current invoice list is empty. Undo must restore its unread place.
+
+**UX.md**　`Check All mail` → `All mail · North Studio`　·　Undo / 返回　`Back to invoices`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -299,9 +381,9 @@ Open **Component notes** and press Esc to return. In the UX version, inspect **I
 
 `Archive` → `No invoices left`
 
-Open **Message details** and press Esc to return. In the UX version, inspect **From** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Message details**，按 Esc 返回。切到第二版，可在工作区旁核对 **From**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L204)
 
 </details>
 
@@ -309,7 +391,13 @@ Open **Message details** and press Esc to return. In the UX version, inspect **F
 
 ## Svelte · 交互式编程教程
 
-**Learn through a live example**
+**Learn through a live example**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/svelte/UX.md)
+
+衬线正文穿插可运行示例，每道练习单独重置，保留其他试验。
+
+Allow the greeting exercise to load its own starting value without touching the counter. Reverse that action to recover the learner’s text.
+
+**UX.md**　`Preview default greeting` → `Starter · Good morning`　·　Undo / 返回　`Recover my greeting`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -320,9 +408,9 @@ Open **Message details** and press Esc to return. In the UX version, inspect **F
 
 `Reset counter` → `Count · 0`
 
-Open **Lesson plan** and press Esc to return. In the UX version, inspect **Counter** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Lesson plan**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Lesson plan**，按 Esc 返回。切到第二版，可在工作区旁核对 **Counter**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L219)
 
 </details>
 
@@ -330,7 +418,13 @@ Open **Lesson plan** and press Esc to return. In the UX version, inspect **Count
 
 ## Tailwind CSS · 响应式样式调试
 
-**Inspect a responsive utility**
+**Inspect a responsive utility**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/tailwindcss/UX.md)
+
+网格对照等宽类名，拖动宽度时同步标出断点和生效规则。
+
+Show a breakpoint ruler with the active utility. Moving the specimen across md must change both the rule and column count.
+
+**UX.md**　`Measure breakpoint` → `408 px below md`　·　Undo / 返回　`Hide measurements`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -341,9 +435,9 @@ Open **Lesson plan** and press Esc to return. In the UX version, inspect **Count
 
 `Wide · 840 px` → `Three columns`
 
-Open **Style rules** and press Esc to return. In the UX version, inspect **Base** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Style rules**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Style rules**，按 Esc 返回。切到第二版，可在工作区旁核对 **Base**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L230)
 
 </details>
 
@@ -351,7 +445,13 @@ Open **Style rules** and press Esc to return. In the UX version, inspect **Base*
 
 ## Vercel · 预览环境比对
 
-**Compare preview deployments**
+**Compare preview deployments**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/vercel/UX.md)
+
+黑白层级突出环境与提交，预览和上线分离，切换版本后先核对目标。
+
+Compare preview and production identifiers before requesting promotion. Keep the live target explicit even while inspecting a previous build.
+
+**UX.md**　`Compare environments` → `Live · a15d`　·　Undo / 返回　`Close environment diff`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -362,9 +462,9 @@ Open **Style rules** and press Esc to return. In the UX version, inspect **Base*
 
 `Inspect previous` → `Commit 71cb`
 
-Open **Project details** and press Esc to return. In the UX version, inspect **Production** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Project details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Project details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Production**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L245)
 
 </details>
 
@@ -372,7 +472,13 @@ Open **Project details** and press Esc to return. In the UX version, inspect **P
 
 ## Vite · 构建耗时分析
 
-**Identify a slow build step**
+**Identify a slow build step**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/vite/UX.md)
+
+暗色分格按统一刻度展示耗时，键盘选中分段后核对插件与明细。
+
+Normalize each build stage against total build time. Let developers inspect the longest stage without losing the relative cost.
+
+**UX.md**　`Show time shares` → `76.4%`　·　Undo / 返回　`Use durations`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -383,9 +489,9 @@ Open **Project details** and press Esc to return. In the UX version, inspect **P
 
 `Inspect transform` → `plugin: styles`
 
-Open **Build inputs** and press Esc to return. In the UX version, inspect **Entry** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Build inputs**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Build inputs**，按 Esc 返回。切到第二版，可在工作区旁核对 **Entry**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L260)
 
 </details>
 
@@ -393,7 +499,13 @@ Open **Build inputs** and press Esc to return. In the UX version, inspect **Entr
 
 ## Warp · 历史命令复用
 
-**Reuse a terminal command**
+**Reuse a terminal command**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/warp/UX.md)
+
+暖灰终端按命令分块，历史记录先填入编辑区，检查当前路径后再运行。
+
+Show a working-directory diff beside the recalled command. Keep the current path visible while the user edits, with execution separate.
+
+**UX.md**　`Compare folders` → `Directory changed`　·　Undo / 返回　`Hide folder diff`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -404,9 +516,9 @@ Open **Build inputs** and press Esc to return. In the UX version, inspect **Entr
 
 `Recall command` → `Awaiting review`
 
-Open **Session details** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Session details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Session details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L283)
 
 </details>
 

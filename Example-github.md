@@ -18,7 +18,11 @@ The main task comes first. **Issue details** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep context beside the conversation. Return from details without replacing the active draft. 会话旁保留相关资料，查看后回来仍能继续当前对话。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/github/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L55)
+
+**UX.md**　`Jump to Jo` → `Linked reply`　·　Undo / 返回　`Return to thread`
+
+Keep the parent question in the timeline when jumping to the last reply. Unfold only this thread and mark the destination. 从讨论串直达最后一条回复，自动展开父级并标记落点，返回后恢复原展开状态。
 
 [![GitHub · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/github-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/github-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep context beside the conversation. Return from details without replacing the 
 
 `Reveal 2 replies` → `Comment 18`
 
-Open **Issue details** and press Esc to return. In the UX version, inspect **Owner** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Jump to Jo` → `Linked reply`　·　Undo / 返回　`Return to thread`
 
-打开 **Issue details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Owner**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Issue details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

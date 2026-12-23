@@ -18,7 +18,11 @@ The main task comes first. **Metering** follows below. 主任务在上，相关�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/snowflake/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L262)
+
+**UX.md**　`Use UTC+08` → `06:00`　·　Undo / 返回　`Return to UTC`
+
+Translate the whole cross-midnight interval to a single explicit offset. Keep the job ID and usage fixed while labels roll to the next date. 对整段跨日数据统一换算时区，日期随偏移更新，任务号和用量不变。
 
 [![Snowflake · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Inspect spike` → `May 03`
 
-Open **Metering** and press Esc to return. In the UX version, inspect **Warehouse** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Use UTC+08` → `06:00`　·　Undo / 返回　`Return to UTC`
 
-打开 **Metering**，按 Esc 返回。切到第二版，可在工作区旁核对 **Warehouse**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Metering**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

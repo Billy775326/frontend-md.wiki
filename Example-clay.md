@@ -18,7 +18,11 @@ The main task comes first. **Merge policy** follows below. 主任务在上，相
 
 ## DESIGN.md + UX.md
 
-Filter rows while keeping Merge policy nearby. Clear an unmatched query to restore the table. 在表格中筛选记录，同时核对 Merge policy。无匹配时可清除条件，恢复原列表。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/clay/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L12)
+
+**UX.md**　`Conflicts only` → `1 conflict`　·　Undo / 返回　`All fields`
+
+Separate missing values from conflicts before applying supplier data. Focus on the conflicting city without discarding the new headcount. 用冲突筛选只看两个不同的城市，保留原城市后仍可核对补齐的人数。
 
 [![Clay · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design-ux.png)
 
@@ -28,9 +32,9 @@ Filter rows while keeping Merge policy nearby. Clear an unmatched query to resto
 
 `Keep original city` → `City preserved`
 
-Open **Merge policy** and press Esc to return. In the UX version, inspect **Existing data** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Conflicts only` → `1 conflict`　·　Undo / 返回　`All fields`
 
-打开 **Merge policy**，按 Esc 返回。切到第二版，可在工作区旁核对 **Existing data**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Merge policy**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

@@ -20,13 +20,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Keep the artwork in view. Give each edit a clear target, a preview and a way to restore the prior state.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+把画布留给作品，明确每次修改对象，让用户能预览和恢复。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Airtable · 记录视图切换
 
-**Switch record views**
+**Switch record views**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/airtable/UX.md)
+
+色块区分视图，表格和画廊共享记录，切换后保留修改与选中项。
+
+Edit the stage on record 31 itself. Both the row and the illustrated card must show that edit, even after switching views.
+
+**UX.md**　`Approve Orbit` → `Approved`　·　Undo / 返回　`Undo approval`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -37,9 +47,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Gallery` → `Gallery view`
 
-Open **Publication notes** and press Esc to return. In the UX version, inspect **Edition** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Publication notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Publication notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Edition**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L1)
 
 </details>
 
@@ -47,7 +57,13 @@ Open **Publication notes** and press Esc to return. In the UX version, inspect *
 
 ## Clay · 数据补全预览
 
-**Preview data enrichment**
+**Preview data enrichment**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/clay/UX.md)
+
+彩色卡标记来源，原值与候选并排，只拒绝冲突字段。
+
+Separate missing values from conflicts before applying supplier data. Focus on the conflicting city without discarding the new headcount.
+
+**UX.md**　`Conflicts only` → `1 conflict`　·　Undo / 返回　`All fields`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -58,9 +74,9 @@ Open **Publication notes** and press Esc to return. In the UX version, inspect *
 
 `Keep original city` → `City preserved`
 
-Open **Merge policy** and press Esc to return. In the UX version, inspect **Existing data** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Merge policy**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Merge policy**，按 Esc 返回。切到第二版，可在工作区旁核对 **Existing data**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L12)
 
 </details>
 
@@ -68,7 +84,13 @@ Open **Merge policy** and press Esc to return. In the UX version, inspect **Exis
 
 ## Dribbble · 设计作品初选
 
-**Shortlist design work**
+**Shortlist design work**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/dribbble/UX.md)
+
+白底画廊保留收藏入口，查看作者后回到原作品与选择。
+
+Let the artist credit open from the work without losing the shortlist. Keep the saved count in view during the detour.
+
+**UX.md**　`View Arun` → `Arun · Identity portfolio`　·　Undo / 返回　`Back to results`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -79,9 +101,9 @@ Open **Merge policy** and press Esc to return. In the UX version, inspect **Exis
 
 `Save Orbit` → `2 saved`
 
-Open **Collection brief** and press Esc to return. In the UX version, inspect **Mood** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Collection brief**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Collection brief**，按 Esc 返回。切到第二版，可在工作区旁核对 **Mood**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L26)
 
 </details>
 
@@ -89,7 +111,13 @@ Open **Collection brief** and press Esc to return. In the UX version, inspect **
 
 ## Figma · 设计稿批注审阅
 
-**Review spatial annotations**
+**Review spatial annotations**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/figma/UX.md)
+
+黑白框架突出彩色画布，批注绑定元素，缩放后仍能定位。
+
+Bind resolution to pin 03 on the heading layer. Carry the state into close-up and allow reopening the discussion from the same pin.
+
+**UX.md**　`Resolve pin 03` → `03 ✓`　·　Undo / 返回　`Reopen pin 03`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -100,9 +128,9 @@ Open **Collection brief** and press Esc to return. In the UX version, inspect **
 
 `Zoom to pin 3` → `200% · Heading`
 
-Open **Layers** and press Esc to return. In the UX version, inspect **Hero** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Layers**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Layers**，按 Esc 返回。切到第二版，可在工作区旁核对 **Hero**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L42)
 
 </details>
 
@@ -110,7 +138,13 @@ Open **Layers** and press Esc to return. In the UX version, inspect **Hero** alo
 
 ## Framer · 页面断点预览
 
-**Preview layout at different widths**
+**Preview layout at different widths**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/framer/UX.md)
+
+黑色画板外放宽度控制，可直接输入非预设宽度并核对标尺。
+
+Measure the actual specimen against its requested width. Keep the ruler outside the artboard so it does not change the measurement.
+
+**UX.md**　`Compare to desktop` → `100% of desktop`　·　Undo / 返回　`Hide ruler`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -121,9 +155,9 @@ Open **Layers** and press Esc to return. In the UX version, inspect **Hero** alo
 
 `Set 624 px` → `624 px · Custom`
 
-Open **Viewport notes** and press Esc to return. In the UX version, inspect **Desktop** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Viewport notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Viewport notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Desktop**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L56)
 
 </details>
 
@@ -131,7 +165,13 @@ Open **Viewport notes** and press Esc to return. In the UX version, inspect **De
 
 ## Miro · 白板投票主持
 
-**Facilitate a board vote**
+**Facilitate a board vote**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/miro/UX.md)
+
+亮黄会话栏显示余票，投票绑定白板对象，移动后票数不变。
+
+Tie each ballot to the idea ID. Moving B changes only its slot, while undoing the vote returns exactly one credit.
+
+**UX.md**　`Vote for B` → `B · 5 votes`　·　Undo / 返回　`Withdraw vote`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -142,9 +182,9 @@ Open **Viewport notes** and press Esc to return. In the UX version, inspect **De
 
 `Move idea B` → `now in slot 1`
 
-Open **Facilitator notes** and press Esc to return. In the UX version, inspect **Round** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Facilitator notes**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Facilitator notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Round**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L72)
 
 </details>
 
@@ -152,7 +192,13 @@ Open **Facilitator notes** and press Esc to return. In the UX version, inspect *
 
 ## Sketch · 组件覆盖值比较
 
-**Compare symbol overrides**
+**Compare symbol overrides**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/sketch/UX.md)
+
+灰底等比例并排展示母版与实例，单独重置文案时保留间距与图标。
+
+Offer independent resets for text and spacing with a live override count. The instance icon must survive either order of reset.
+
+**UX.md**　`Reset padding` → `2 overrides`　·　Undo / 返回　`Restore padding`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -163,9 +209,9 @@ Open **Facilitator notes** and press Esc to return. In the UX version, inspect *
 
 `Reset label` → `Label restored`
 
-Open **Override settings** and press Esc to return. In the UX version, inspect **Icon** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Override settings**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Override settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Icon**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L86)
 
 </details>
 
@@ -173,7 +219,13 @@ Open **Override settings** and press Esc to return. In the UX version, inspect *
 
 ## Webflow · 站点发布检查
 
-**Check a site before publishing**
+**Check a site before publishing**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/webflow/UX.md)
+
+深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
+
+Let the caption blocker open its exact field in context. Retain the caption draft when fixing the independent title issue.
+
+**UX.md**　`Inspect image 01` → `Caption for image 01`　·　Undo / 返回　`Close image field`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -184,9 +236,9 @@ Open **Override settings** and press Esc to return. In the UX version, inspect *
 
 `Fix missing title` → `2 blockers left`
 
-Open **Release checklist** and press Esc to return. In the UX version, inspect **Media** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Release checklist**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Release checklist**，按 Esc 返回。切到第二版，可在工作区旁核对 **Media**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L105)
 
 </details>
 

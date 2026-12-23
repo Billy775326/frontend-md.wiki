@@ -18,7 +18,11 @@ The main task comes first. **Matchday** follows below. 主任务在上，相关�
 
 ## DESIGN.md + UX.md
 
-Filter rows while keeping Matchday nearby. Clear an unmatched query to restore the table. 在表格中筛选记录，同时核对 Matchday。无匹配时可清除条件，恢复原列表。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/1win/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L1)
+
+**UX.md**　`Follow pitch 02` → `Pitch 02 · 63′`　·　Undo / 返回　`All fixtures`
+
+Follow one fixture by pitch ID through a score update. Let the reader isolate City and Park without losing the surrounding schedule. 按场次锁定 02 号球场，比分刷新后保留关注对象，退出后恢复全场赛程。
 
 [![1win · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png)
 
@@ -28,9 +32,9 @@ Filter rows while keeping Matchday nearby. Clear an unmatched query to restore t
 
 `Refresh scores` → `Orchard 2`
 
-Open **Matchday** and press Esc to return. In the UX version, inspect **Competition** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Follow pitch 02` → `Pitch 02 · 63′`　·　Undo / 返回　`All fixtures`
 
-打开 **Matchday**，按 Esc 返回。切到第二版，可在工作区旁核对 **Competition**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Matchday**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

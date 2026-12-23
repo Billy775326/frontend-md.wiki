@@ -18,7 +18,11 @@ The main task comes first. **Message details** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Keep context beside the conversation. Return from details without replacing the active draft. 会话旁保留相关资料，查看后回来仍能继续当前对话。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/superhuman/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L204)
+
+**UX.md**　`Check All mail` → `All mail · North Studio`　·　Undo / 返回　`Back to invoices`
+
+Expose the archived message in All mail even when the current invoice list is empty. Undo must restore its unread place. 归档后可在全部邮件中找回原信，列表清空时也保留撤销入口。
 
 [![Superhuman · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/superhuman-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/superhuman-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep context beside the conversation. Return from details without replacing the 
 
 `Archive` → `No invoices left`
 
-Open **Message details** and press Esc to return. In the UX version, inspect **From** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check All mail` → `All mail · North Studio`　·　Undo / 返回　`Back to invoices`
 
-打开 **Message details**，按 Esc 返回。切到第二版，可在工作区旁核对 **From**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

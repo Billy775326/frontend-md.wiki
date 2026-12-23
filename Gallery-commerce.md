@@ -19,13 +19,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Help people compare compatible options without losing preferences. Recheck availability before commitment.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+保留已选偏好，按兼容条件对比，下单前复核可用性。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Airbnb · 住宿候选比较
 
-**Shortlist accommodation**
+**Shortlist accommodation**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/airbnb/UX.md)
+
+圆角房源卡联动地图，返回时保留日期、人数和总价。
+
+Give both listings the same nightly price basis. Keep the stay total, dates and selected pin together when moving to the map.
+
+**UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -36,9 +46,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Map view` → `Pin 12 selected`
 
-Open **Trip details** and press Esc to return. In the UX version, inspect **Dates** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Trip details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Dates**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L1)
 
 </details>
 
@@ -46,7 +56,13 @@ Open **Trip details** and press Esc to return. In the UX version, inspect **Date
 
 ## Meta · 硬件兼容性比较
 
-**Compare device compatibility**
+**Compare device compatibility**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/meta/UX.md)
+
+产品大图下对齐兼容规格，切换代际后解释配件适用性。
+
+Place a connector matrix under the product image. Highlight the selected generation while leaving the alternative visible for comparison.
+
+**UX.md**　`Compare connectors` → `Studio II · Adapter`　·　Undo / 返回　`Close matrix`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -57,9 +73,9 @@ Open **Trip details** and press Esc to return. In the UX version, inspect **Date
 
 `Generation 2` → `Adapter required`
 
-Open **Product guide** and press Esc to return. In the UX version, inspect **Dock** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Product guide**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Product guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Dock**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L19)
 
 </details>
 
@@ -67,7 +83,13 @@ Open **Product guide** and press Esc to return. In the UX version, inspect **Doc
 
 ## mydealz · 优惠有效性核对
 
-**Check whether an offer still applies**
+**Check whether an offer still applies**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/mydealz/UX.md)
+
+白色信息卡分开展示热度和有效性，过期保留评价并移除兑换入口。
+
+Separate historic votes from current eligibility. Keep the conditions readable after expiry and remove any suggestion of redemption.
+
+**UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -78,9 +100,9 @@ Open **Product guide** and press Esc to return. In the UX version, inspect **Doc
 
 `Expire offer` → `Offer ended`
 
-Open **Offer terms** and press Esc to return. In the UX version, inspect **Seller** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Offer terms**，按 Esc 返回。切到第二版，可在工作区旁核对 **Seller**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L42)
 
 </details>
 
@@ -88,7 +110,13 @@ Open **Offer terms** and press Esc to return. In the UX version, inspect **Selle
 
 ## Nike · 鞋款尺码筛选
 
-**Find an available shoe size**
+**Find an available shoe size**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/nike/UX.md)
+
+中性商品区联动尺码和配色，组合缺货时阻止误加购。
+
+Let shoppers pin their size before exploring colors. Show the exact in-stock combination and a direct way back from the unavailable finish.
+
+**UX.md**　`Find EU 42 colors` → `Slate · Available`　·　Undo / 返回　`Hide stock by color`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -99,9 +127,9 @@ Open **Offer terms** and press Esc to return. In the UX version, inspect **Selle
 
 `Sunset` → `Size 42 unavailable`
 
-Open **Product details** and press Esc to return. In the UX version, inspect **Fit** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Product details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Product details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Fit**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L57)
 
 </details>
 
@@ -109,7 +137,13 @@ Open **Product details** and press Esc to return. In the UX version, inspect **F
 
 ## Saint Laurent · 服装细节查看
 
-**Inspect garment details**
+**Inspect garment details**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/ysl/UX.md)
+
+方正留白让服装图优先，放大控件避开细节，关闭后保留尺码配色。
+
+Keep a minimal fitting note below the image. Carry color and size into the fabric inspection without covering the weave.
+
+**UX.md**　`Remember this look` → `Look 08 saved`　·　Undo / 返回　`Forget look`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -120,9 +154,9 @@ Open **Product details** and press Esc to return. In the UX version, inspect **F
 
 `Inspect weave` → `Linen detail`
 
-Open **Garment details** and press Esc to return. In the UX version, inspect **Color** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Garment details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Garment details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Color**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L109)
 
 </details>
 
@@ -130,7 +164,13 @@ Open **Garment details** and press Esc to return. In the UX version, inspect **C
 
 ## Shopify · 店铺主题试装
 
-**Preview a storefront theme**
+**Preview a storefront theme**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/shopify/UX.md)
+
+深色画廊选主题，浅色预览验证真实商品长度，试装不改变线上主题。
+
+Test long product names in a phone-width storefront before publishing. Preserve the live theme label outside the constrained preview.
+
+**UX.md**　`Preview phone` → `Phone · 320 px`　·　Undo / 返回　`Fit storefront`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -141,9 +181,9 @@ Open **Garment details** and press Esc to return. In the UX version, inspect **C
 
 `Try Studio` → `Unpublished draft`
 
-Open **Store settings** and press Esc to return. In the UX version, inspect **Live store** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Store settings**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Store settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Live store**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L72)
 
 </details>
 
@@ -151,7 +191,13 @@ Open **Store settings** and press Esc to return. In the UX version, inspect **Li
 
 ## Starbucks · 自取饮品定制
 
-**Customize a pickup order**
+**Customize a pickup order**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/starbucks/UX.md)
+
+暖白分组定制饮品，绿色摘要保留门店与规格，切店只提示失效选项。
+
+Summarize the drink separately from store availability. If the milk becomes unavailable, interrupt review while preserving the compatible choices.
+
+**UX.md**　`Review drink` → `West end · Grande`　·　Undo / 返回　`Edit drink`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -162,9 +208,9 @@ Open **Store settings** and press Esc to return. In the UX version, inspect **Li
 
 `Central station` → `Oat drink unavailable`
 
-Open **Drink details** and press Esc to return. In the UX version, inspect **Cup** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Drink details**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Drink details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Cup**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L90)
 
 </details>
 

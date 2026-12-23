@@ -12,7 +12,7 @@
 | --- | --- |
 | [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png) | [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png) |
 
-第一版把计划放在表格下方。第二版允许按模型筛选，旁边保留监测计划。试着筛选 `Orion`，查看任务，切到计划再返回。检查筛选词和原任务是否保留。[查看 IBM 整页对照](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
+第一版把计划放在表格下方。第二版点 **Show remaining questions** 直接核对各模型剩余题数。试着筛选 `Orion`，查看任务，切到计划再返回。检查筛选词和原任务是否保留。[查看 IBM 整页对照](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
 
 ### 从你的任务开始
 

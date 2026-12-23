@@ -18,7 +18,11 @@ The main task comes first. **Evaluation setup** follows below. 主任务在上�
 
 ## DESIGN.md + UX.md
 
-Filter rows while keeping Evaluation setup nearby. Clear an unmatched query to restore the table. 在表格中筛选记录，同时核对 Evaluation setup。无匹配时可清除条件，恢复原列表。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/cohere/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L59)
+
+**UX.md**　`Compare recall` → `3 percentage points`　·　Undo / 返回　`Hide difference`
+
+Compute a difference only across matched evaluation sets. On a dataset switch, retire the previous delta as soon as one run is missing. 仅在同一评测集上计算召回率差值。切到工单集时取消差值，缺测不能算零分。
 
 [![Cohere · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cohere-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cohere-design-ux.png)
 
@@ -28,9 +32,9 @@ Filter rows while keeping Evaluation setup nearby. Clear an unmatched query to r
 
 `Support tickets` → `Run B unavailable`
 
-Open **Evaluation setup** and press Esc to return. In the UX version, inspect **Metric** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Compare recall` → `3 percentage points`　·　Undo / 返回　`Hide difference`
 
-打开 **Evaluation setup**，按 Esc 返回。切到第二版，可在工作区旁核对 **Metric**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Evaluation setup**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

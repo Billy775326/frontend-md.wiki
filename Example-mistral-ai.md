@@ -18,7 +18,11 @@ The main task comes first. **Project needs** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/mistral.ai/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L237)
+
+**UX.md**　`Review requirements` → `Select region`　·　Undo / 返回　`Close checklist`
+
+Keep the choice of hosting upstream of the checklist. Replace region and access checks with hardware checks as soon as the path changes. 日落色条下先选托管方式，再按路径切换清单，避免沿用另一种部署的准备条件。
 
 [![Mistral AI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mistral.ai-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mistral.ai-design-ux.png)
 
@@ -28,9 +32,9 @@ Check conditions before acting. Show the result beside the same requirements. �
 
 `Self-managed` → `Local prerequisites`
 
-Open **Project needs** and press Esc to return. In the UX version, inspect **Traffic** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Review requirements` → `Select region`　·　Undo / 返回　`Close checklist`
 
-打开 **Project needs**，按 Esc 返回。切到第二版，可在工作区旁核对 **Traffic**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Project needs**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

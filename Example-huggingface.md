@@ -18,7 +18,11 @@ The main task comes first. **Evaluation brief** follows below. 主任务在上�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/huggingface/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L141)
+
+**UX.md**　`Preview pinned import` → `revision="a19"`　·　Undo / 返回　`Close import`
+
+Disambiguate identical model slugs with a revision-pinned import preview. Refresh owner, revision and license as a unit. 导入预览把所有者和版本绑定，切换同名模型时一起更新许可和引用。
 
 [![Hugging Face · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/huggingface-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/huggingface-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `field/atlas` → `field/atlas@b22`
 
-Open **Evaluation brief** and press Esc to return. In the UX version, inspect **Task** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Preview pinned import` → `revision="a19"`　·　Undo / 返回　`Close import`
 
-打开 **Evaluation brief**，按 Esc 返回。切到第二版，可在工作区旁核对 **Task**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Evaluation brief**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

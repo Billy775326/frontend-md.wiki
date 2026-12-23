@@ -15,13 +15,23 @@
 
 </details>
 
-Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+Tie decisions to the supporting record. Keep ownership, routing and evidence available through review.
 
-两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
+让决策可回查原始记录，交接前后都能核对负责人和依据。
+
+Both pages use the same visual reference and fictional records. The second image shows the result of the named action. Select an image for its full size.
+
+左图为基础页面，右图展示触发专属交互后的状态。点图查看原图，进入 UX.md 查阅设计依据、异常处理和验收条件。
 
 ## Deloitte · 行业顾问匹配
 
-**Find an industry specialist**
+**Find an industry specialist**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md)
+
+深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
+
+Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft.
+
+**UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -32,9 +42,9 @@ Both pages use the same visual reference and fictional data. Select a screenshot
 
 `Start inquiry` → `Inquiry draft`
 
-Open **Engagement** and press Esc to return. In the UX version, inspect **Industry** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Engagement**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Engagement**，按 Esc 返回。切到第二版，可在工作区旁核对 **Industry**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L1)
 
 </details>
 
@@ -42,7 +52,13 @@ Open **Engagement** and press Esc to return. In the UX version, inspect **Indust
 
 ## McKinsey · 研究图表核验
 
-**Inspect a research exhibit**
+**Inspect a research exhibit**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/mckinsey/UX.md)
+
+轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
+
+Pair the numbered exhibit with its sample base. Convert shares to counts without detaching the data from the quarter and report.
+
+**UX.md**　`Show team counts` → `48 hybrid teams`　·　Undo / 返回　`Hide counts`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -53,9 +69,9 @@ Open **Engagement** and press Esc to return. In the UX version, inspect **Indust
 
 `View exhibit data` → `Survey responses`
 
-Open **Methodology** and press Esc to return. In the UX version, inspect **Window** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Methodology**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Methodology**，按 Esc 返回。切到第二版，可在工作区旁核对 **Window**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L11)
 
 </details>
 
@@ -63,7 +79,13 @@ Open **Methodology** and press Esc to return. In the UX version, inspect **Windo
 
 ## Palantir · 运营异常研判
 
-**Investigate an operations exception**
+**Investigate an operations exception**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/palantir/UX.md)
+
+标题直述异常，证据链接到时间线，转交后保留原案例与依据。
+
+Prepare an evidence summary tied to the case number. Update the handoff owner independently of the two original scan events.
+
+**UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -74,9 +96,9 @@ Open **Methodology** and press Esc to return. In the UX version, inspect **Windo
 
 `Assign to operations` → `Owner · Operations`
 
-Open **Shipment** and press Esc to return. In the UX version, inspect **Origin** alongside your work. Try **Focus** to hide the panel.
+切换到第二版并重置，再按上面的操作复现右图。打开 **Shipment**，按 Esc 返回，核对操作结果是否保留。
 
-打开 **Shipment**，按 Esc 返回。切到第二版，可在工作区旁核对 **Origin**，再点 **Focus** 收起资料区。
+[UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L26)
 
 </details>
 

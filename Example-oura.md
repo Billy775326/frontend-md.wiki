@@ -18,7 +18,11 @@ The main task comes first. **Coverage** follows below. 主任务在上，相关�
 
 ## DESIGN.md + UX.md
 
-Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/oura/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L137)
+
+**UX.md**　`Check coverage` → `7 of 7 days`　·　Undo / 返回　`Close coverage`
+
+Pair the visual week with a count of recorded days. Retain the missing day in the sequence and exclude it from coverage. 用覆盖天数解释缺测，周三仍占原位置，缺失值不会按零计算。
 
 [![Oura · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png)
 
@@ -28,9 +32,9 @@ Compare records and inspect the relevant detail together. Keep the selected item
 
 `Remove Wednesday` → `Wednesday missing`
 
-Open **Coverage** and press Esc to return. In the UX version, inspect **Week** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Check coverage` → `7 of 7 days`　·　Undo / 返回　`Close coverage`
 
-打开 **Coverage**，按 Esc 返回。切到第二版，可在工作区旁核对 **Week**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Coverage**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

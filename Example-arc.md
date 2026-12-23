@@ -18,7 +18,11 @@ The main task comes first. **Reader resources** follows below. 主任务在上�
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/arc/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L1)
+
+**UX.md**　`Show export steps` → `1 · Open Settings`　·　Undo / 返回　`Close steps`
+
+Turn the migration paragraph into a small export checklist. Keep its progress visible while moving between notice and deadline. 把迁移步骤放在信件时间线里，切到截止日期时保留导出路径。
 
 [![Arc · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/arc-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/arc-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `Jump to June` → `June 30`
 
-Open **Reader resources** and press Esc to return. In the UX version, inspect **Collection** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Show export steps` → `1 · Open Settings`　·　Undo / 返回　`Close steps`
 
-打开 **Reader resources**，按 Esc 返回。切到第二版，可在工作区旁核对 **Collection**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Reader resources**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

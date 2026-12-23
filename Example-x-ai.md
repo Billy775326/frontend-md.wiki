@@ -18,7 +18,11 @@ The main task comes first. **Migration notes** follows below. 主任务在上，
 
 ## DESIGN.md + UX.md
 
-Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/x.ai/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L411)
+
+**UX.md**　`Test string client` → `String accepted`　·　Undo / 返回　`Close client check`
+
+Put a parser check directly below the response sample. Re-evaluate the same string client on each release so a breaking shape is easy to spot. 切换版本时拿同一旧客户端检查返回值，指出从字符串变成对象的具体影响。
 
 [![xAI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/x.ai-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/x.ai-design-ux.png)
 
@@ -28,9 +32,9 @@ Change the text size and keep the passage in view while checking references. 切
 
 `v2.1` → `March 18`
 
-Open **Migration notes** and press Esc to return. In the UX version, inspect **Versions** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Test string client` → `String accepted`　·　Undo / 返回　`Close client check`
 
-打开 **Migration notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Versions**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Migration notes**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

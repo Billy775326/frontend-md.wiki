@@ -18,7 +18,11 @@ The main task comes first. **Collection** follows below. 主任务在上，相�
 
 ## DESIGN.md + UX.md
 
-Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/mongodb/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L134)
+
+**UX.md**　`Use JSON Pointer` → `/items/1`　·　Undo / 返回　`Use dot path`
+
+Switch the field path between dot syntax and JSON Pointer. Preserve the selected array position when descending into city. 在点路径与 JSON Pointer 间切换，展开数组对象后保留下标与字段名。
 
 [![MongoDB · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the working surface visible while inspecting a setting. Zoom in or collapse
 
 `Expand item 1` → `items[1].city`
 
-Open **Collection** and press Esc to return. In the UX version, inspect **Key** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Use JSON Pointer` → `/items/1`　·　Undo / 返回　`Use dot path`
 
-打开 **Collection**，按 Esc 返回。切到第二版，可在工作区旁核对 **Key**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Collection**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 

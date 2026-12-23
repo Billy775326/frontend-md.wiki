@@ -18,7 +18,11 @@ The main task comes first. **Drink details** follows below. 主任务在上，�
 
 ## DESIGN.md + UX.md
 
-Keep the current configuration visible while comparing specifications. Return without reselecting options. 比较规格时保留当前配置，返回时无需重新选择。
+[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/starbucks/UX.md) · [UX interaction · 专属交互](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L90)
+
+**UX.md**　`Review drink` → `West end · Grande`　·　Undo / 返回　`Edit drink`
+
+Summarize the drink separately from store availability. If the milk becomes unavailable, interrupt review while preserving the compatible choices. 切店后复核饮品，保留杯型和冰量，缺货时明确需要重新选奶或门店。
 
 [![Starbucks · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/starbucks-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/starbucks-design-ux.png)
 
@@ -28,9 +32,9 @@ Keep the current configuration visible while comparing specifications. Return wi
 
 `Central station` → `Oat drink unavailable`
 
-Open **Drink details** and press Esc to return. In the UX version, inspect **Cup** alongside your work. Try **Focus** to hide the panel.
+Reset the UX version before trying the second image. **UX.md**　`Review drink` → `West end · Grande`　·　Undo / 返回　`Edit drink`
 
-打开 **Drink details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Cup**，再点 **Focus** 收起资料区。
+切换到第二版并重置，再按上面的操作复现右图。打开 **Drink details**，按 Esc 返回，核对操作结果是否保留。
 
 ## Review · 设计评审
 
