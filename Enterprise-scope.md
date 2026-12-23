@@ -1,67 +1,51 @@
-[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)　[Compare · 同类案例　Keycloak · Role mappings · 直接与继承角色](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin)
+[Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
 
-# ADMIN / 芋道 Yudao · Department access · 角色部门数据范围
+[ADMIN](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ADMIN) / Access administrator · 权限管理员
 
-> What happens to selected departments outside custom scope?　切出自定义范围后，部门选择如何提交？
+# ADMIN / Department access · 角色部门数据范围
 
-[yudaocode/yudao-ui-admin-vue3 · 96de5789](https://github.com/yudaocode/yudao-ui-admin-vue3/tree/96de5789c50a6d89b794f5cb4dde65a075467a67) · [File change · 文件变更 2026-12-22](https://github.com/yudaocode/yudao-ui-admin-vue3/commit/b4fe03de77de1383a86a965aeb2d7f37f81ae1e6) · [Project reference · 项目参考](https://github.com/yudaocode/yudao-ui-admin-vue3/tree/96de5789c50a6d89b794f5cb4dde65a075467a67)
+> What happens to selected departments outside custom scope? · 切出自定义范围后，部门选择如何提交？
 
-**Reading order · 阅读顺序**　Read role identity and scope above the conditional department tree.　部门树上方保留角色标识与数据范围。
+**Role · 岗位**　Access administrator · 权限管理员　　**Design language · 设计语言**　Scope tree · 范围树
 
-These images show our source reader. UX proposals have not been tested with participants. 对照图展示本项目的源码解读与 UX 建议，未采集产品运行截图、用户研究结果或业务记录。
+**Same action · 同一步操作**　Select custom departments · 选择自定义部门
 
 <a name="pair"></a>
 
+<a name="pair-scope"></a>
+
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png" width="49%" align="top" alt="芋道 Yudao · Department access · 角色部门数据范围 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png" width="49%" align="top" alt="芋道 Yudao · Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png" width="49%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png" width="49%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture></summary>
 
 **DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png" width="100%" align="top" alt="芋道 Yudao · Department access · 角色部门数据范围 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png" width="100%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md"></picture>
 
 **DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png" width="100%" align="top" alt="芋道 Yudao · Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png" width="100%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture>
 
-[↑ Back to thumbnails · 回到缩略图](#user-content-pair)
+[↑ Back · 回到缩略图](#user-content-pair-scope)
 
 </details>
 
-## Implementation · 现有实现
+**DESIGN.md**　Read role identity and scope above the conditional department tree. · 部门树上方保留角色标识与数据范围。
 
-### Role　角色定位
+**DESIGN.md + UX.md**　Separate expansion from selection and explain the submitted scope. · 区分展开与选择，说明实际提交范围。
 
-The form shows role name, code and scope.　表单同时显示角色名称、标识与权限范围。
+**Try it · 试一试**　Collapse and expand the tree. East stays selected. Clear both departments to check the empty-selection guard. · 收起再展开，East 应保持选中。清空勾选后核对保存限制。
 
-[data-permission-form.vue · L135–150](https://github.com/yudaocode/yudao-ui-admin-vue3/blob/96de5789c50a6d89b794f5cb4dde65a075467a67/src/views/system/role/modules/data-permission-form.vue#L135-L150)　`name` `code` `dataScope`
+[Download ZIP · 下载并解压](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html` → `#scope` · Department access · 角色部门数据范围
 
-### Departments　部门树
+Undo after confirmation to revisit the input. Reset returns this case to its initial state. 确认后可撤销并继续编辑，重置只影响当前示例。
 
-Custom scope reveals separate select-all and expand controls.　自定义范围展示独立的全选和展开开关。
+Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
 
-[data-permission-form.vue · L151–174](https://github.com/yudaocode/yudao-ui-admin-vue3/blob/96de5789c50a6d89b794f5cb4dde65a075467a67/src/views/system/role/modules/data-permission-form.vue#L151-L174)　`DEPT_CUSTOM` `treeNodeAll` `deptExpand`
+[DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/WORKFLOW.md) · [demo.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/demo.js)
 
-### Submit　提交范围
+## Reference project · 参考项目
 
-Only custom scope collects checked IDs. Other scopes send an empty list.　仅自定义范围读取勾选标识，其他范围提交空列表。
+[芋道 Yudao · 96de5789](https://github.com/yudaocode/yudao-ui-admin-vue3/tree/96de5789c50a6d89b794f5cb4dde65a075467a67) · [File change · 文件变更 2026-12-22](https://github.com/yudaocode/yudao-ui-admin-vue3/commit/b4fe03de77de1383a86a965aeb2d7f37f81ae1e6) · [Reference · 项目参考](https://github.com/yudaocode/yudao-ui-admin-vue3/tree/96de5789c50a6d89b794f5cb4dde65a075467a67)
 
-[data-permission-form.vue · L55–81](https://github.com/yudaocode/yudao-ui-admin-vue3/blob/96de5789c50a6d89b794f5cb4dde65a075467a67/src/views/system/role/modules/data-permission-form.vue#L55-L81)　`dataScopeDeptIds` `getCheckedKeys` `assignRoleDataScope`
-
-## UX proposals · 体验建议
-
-**Role　角色定位**　Keep the role code visible while editing a long tree.　浏览长树时固定角色标识。
-
-**Departments　部门树**　Separate expansion from selection and announce selection changes.　展开与全选拉开距离，播报选中变化。
-
-**Submit　提交范围**　Warn before switching away from a populated custom selection.　切出已有勾选的自定义范围前说明提交影响。
-
-**Verify in source · 源码复核**　Find the empty list initialization and missing-tree guard.　定位空列表初始化与部门树未挂载的处理。
-
-**Scope · 边界**　Runtime data access remains a server decision.　实际数据访问由服务端判定。
-
-[DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/WORKFLOW.md) · [example.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scope/example.js)
-
-[Download ZIP · 下载仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html`. Read offline in English or Chinese. Follow source links online. 解压后可离线切换中英文和阅读模式，同类案例可并排阅读，查看上游源码需要联网。
-
-[Compare · 同类案例　Keycloak · Role mappings · 直接与继承角色](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin)
+**More in ADMIN · 同类案例**　[Role mappings · 直接与继承角色](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin) · [Organization members · 组织成员角色](https://github.com/Billy775326/frontend-md/wiki/Enterprise-org)

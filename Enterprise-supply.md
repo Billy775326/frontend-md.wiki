@@ -1,67 +1,51 @@
-[Enterprise · 企业应用](https://github.com/Billy775326/frontend-md/wiki/Enterprise)　[Compare · 同类案例　frePPLe · Purchase order status · 采购计划与入库](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scm)
+[Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
 
-# SCM / Odoo · Replenishment rules · 补货规则
+[SCM](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-SCM) / Replenishment planner · 补货计划员
 
-> Can a planner change the suggested order quantity?　计划员能否改写建议订购量？
+# SCM / Replenishment rules · 补货规则
 
-[odoo/odoo · 29b724d9](https://github.com/odoo/odoo/tree/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db) · [File change · 文件变更 2026-08-19](https://github.com/odoo/odoo/commit/5d739f24054bdb894239c21bef0c89820d3c6567) · [Project reference · 项目参考](https://github.com/odoo/odoo/tree/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db)
+> Can a planner change the suggested order quantity? · 计划员能否改写建议订购量？
 
-**Reading order · 阅读顺序**　Compare on-hand and forecast stock before the minimum and maximum bands.　先比较在手与预测库存，再看补货上下限。
+**Role · 岗位**　Replenishment planner · 补货计划员　　**Design language · 设计语言**　Editable grid · 可编辑表格
 
-These images show our source reader. UX proposals have not been tested with participants. 对照图展示本项目的源码解读与 UX 建议，未采集产品运行截图、用户研究结果或业务记录。
+**Same action · 同一步操作**　Enable automatic ordering · 开启自动补货
 
 <a name="pair"></a>
 
+<a name="pair-supply"></a>
+
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design.png" width="49%" align="top" alt="Odoo · Replenishment rules · 补货规则 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design-ux.png" width="49%" align="top" alt="Odoo · Replenishment rules · 补货规则 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design.png" width="49%" align="top" alt="Replenishment rules · 补货规则 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design-ux.png" width="49%" align="top" alt="Replenishment rules · 补货规则 · DESIGN.md + UX.md"></picture></summary>
 
 **DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design.png" width="100%" align="top" alt="Odoo · Replenishment rules · 补货规则 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design.png" width="100%" align="top" alt="Replenishment rules · 补货规则 · DESIGN.md"></picture>
 
 **DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design-ux.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design-ux.png" width="100%" align="top" alt="Odoo · Replenishment rules · 补货规则 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/supply/design-ux.png" width="100%" align="top" alt="Replenishment rules · 补货规则 · DESIGN.md + UX.md"></picture>
 
-[↑ Back to thumbnails · 回到缩略图](#user-content-pair)
+[↑ Back · 回到缩略图](#user-content-pair-supply)
 
 </details>
 
-## Implementation · 现有实现
+**DESIGN.md**　Compare on-hand and forecast stock before the minimum and maximum bands. · 先比较在手与预测库存，再看补货上下限。
 
-### Forecast　预测风险
+**DESIGN.md + UX.md**　Explain the quantity lock and preserve manual input. · 说明数量锁定原因并保留手动值。
 
-A warning links to forecast information for future receipts.　未来到货造成的过量风险可从警告进入预测报告。
+**Try it · 试一试**　Enter 19 manually. Check the automatic result of 30, then switch back to recover 19. · 手动填 19，切到自动核对结果 30，再切回确认手动值仍为 19。
 
-[stock_orderpoint_views.xml · L36–45](https://github.com/odoo/odoo/blob/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db/addons/stock/views/stock_orderpoint_views.xml#L36-L45)　`qty_on_hand` `qty_forecast` `unwanted_replenish`
+[Download ZIP · 下载并解压](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html` → `#supply` · Replenishment rules · 补货规则
 
-### Override　手动覆盖
+Undo after confirmation to revisit the input. Reset returns this case to its initial state. 确认后可撤销并继续编辑，重置只影响当前示例。
 
-Automatic mode makes order quantity read-only.　自动模式下订购量只读。
+Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
 
-[stock_orderpoint_views.xml · L46–54](https://github.com/odoo/odoo/blob/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db/addons/stock/views/stock_orderpoint_views.xml#L46-L54)　`product_min_qty` `product_max_qty` `qty_to_order` `trigger`
+[DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/WORKFLOW.md) · [demo.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/demo.js)
 
-### Order　订购与暂缓
+## Reference project · 参考项目
 
-Ordering depends on quantity and snoozing on manual mode.　订购入口检查数量，暂缓入口检查手动模式。
+[Odoo · 29b724d9](https://github.com/odoo/odoo/tree/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db) · [File change · 文件变更 2026-08-19](https://github.com/odoo/odoo/commit/5d739f24054bdb894239c21bef0c89820d3c6567) · [Reference · 项目参考](https://github.com/odoo/odoo/tree/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db)
 
-[stock_orderpoint_views.xml · L58–63](https://github.com/odoo/odoo/blob/29b724d9d1df2da6df07f9e6b79a7bdefc40a8db/addons/stock/views/stock_orderpoint_views.xml#L58-L63)　`action_replenish` `action_orderpoint_snooze` `manual`
-
-## UX proposals · 体验建议
-
-**Forecast　预测风险**　Keep outstanding receipts visible before ordering.　下单前就近展示未到货背景。
-
-**Override　手动覆盖**　Explain the active rule beside the locked quantity.　锁定数量时标明当前补货规则。
-
-**Order　订购与暂缓**　Make postponement scope explicit before leaving the queue.　暂缓前说明哪些规则将离开待办。
-
-**Verify in source · 源码复核**　Compare the quantity lock with the snooze condition.　比较数量锁定和暂缓条件。
-
-**Scope · 边界**　No demand forecast or purchase quantity is provided.　没有提供实际需求预测和采购量。
-
-[DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/WORKFLOW.md) · [example.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/supply/example.js)
-
-[Download ZIP · 下载仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html`. Read offline in English or Chinese. Follow source links online. 解压后可离线切换中英文和阅读模式，同类案例可并排阅读，查看上游源码需要联网。
-
-[Compare · 同类案例　frePPLe · Purchase order status · 采购计划与入库](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scm)
+**More in SCM · 同类案例**　[Purchase order status · 采购计划与入库](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scm)

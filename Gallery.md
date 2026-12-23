@@ -1,8 +1,10 @@
-[UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Enterprise · 企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Find a workflow · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Workflow gallery · 交互对照图库
 
-[11 categories · 分类](#user-content-categories) · [Five journeys · 五套精选](#user-content-highlights) · [134 UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/tree/main/ux)
+[163 examples · 25 categories · 全部分类](#user-content-categories) · [Five journeys · 五套精选](#user-content-highlights) · [Browse by role · 按岗位选型](https://github.com/Billy775326/frontend-md/wiki/Enterprise)
+
+Compare the same action in two designs using fictional records. 选择任务，对照同一操作前提下的两版设计。所有示例使用模拟数据。
 
 <a name="example-anthropic"></a>
 
@@ -43,6 +45,20 @@ Both pages open **Evidence [3]**. Check whether the claim stays visible while yo
 | [Enterprise & Consulting](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) | [企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) | 3 |
 | [Automotive](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) | [汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) | 7 |
 | [Retro Web](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro) | [复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro) | 2 |
+| [ADMIN](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ADMIN) | [直接与继承角色 · 组织成员角色 · 角色部门数据范围](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ADMIN) | 3 |
+| [OA](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-OA) | [请假发起与修订 · 审批退回与拒绝](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-OA) | 2 |
+| [BI](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-BI) | [图表明细下钻 · 查询提醒](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-BI) | 2 |
+| [ERP](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ERP) | [询价转采购订单 · 采购发票取数](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ERP) | 2 |
+| [CRM](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-CRM) | [商机合并向导 · 线索同步失败](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-CRM) | 2 |
+| [HRM](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-HRM) | [批量休假审批 · 移动端请假 · 休假审批卡片](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-HRM) | 3 |
+| [PLM](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-PLM) | [装配物料清单对比 · 物料清单级联签入](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-PLM) | 2 |
+| [MES](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-MES) | [制造单排程与生产 · 生产报工审核](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-MES) | 2 |
+| [WMS](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-WMS) | [调拨预留与确认 · 扫码拣货 · 调拨完结 · 出库拣货分配](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-WMS) | 4 |
+| [PM](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-PM) | [问题状态与分派](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-PM) | 1 |
+| [QMS](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-QMS) | [质检判定规则 · 纠正与预防措施](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-QMS) | 2 |
+| [SCM](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-SCM) | [采购计划与入库 · 补货规则](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-SCM) | 2 |
+| [ITSM](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ITSM) | [服务工单优先级](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ITSM) | 1 |
+| [Support](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-Support) | [批量回复工单](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-Support) | 1 |
 
 <a name="highlights"></a>
 
@@ -62,8 +78,8 @@ Both pages open **Evidence [3]**. Check whether the claim stays visible while yo
 
 ## Sources · 示例从哪里来？
 
-Each page links to an upstream visual reference, the shared page data and the example interaction. Screenshots come from the local demo.
+References and open-source projects inform the designs. Both modes are local simulations. Open the offline example linked on each page.
 
-上游 DESIGN.md 提供视觉参考。场景、交互提案和数据由本项目编写，截图来自本地演示。示例没有使用品牌历史截图、真实用户数据或 A/B 测试结果。
+项目与上游设计文档提供参考。场景、交互提案和数据由本项目编写，截图来自本地演示。示例没有使用品牌历史截图、真实用户数据或 A/B 测试结果。
 
 [How examples are made · 制作方法](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/README.md)

@@ -1,10 +1,10 @@
-[English](https://github.com/Billy775326/frontend-md/wiki)　·　[快速入门](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　[134 套图库](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories)　·　[按交互问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)　·　[接入项目](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#user-content-project)
+[English](https://github.com/Billy775326/frontend-md/wiki)　·　[快速入门](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　[全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories)　·　[按交互问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)　·　[接入项目](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#user-content-project)
 
 ## frontend-md 设计指南
 
 从用户要完成的任务出发，比较同一套视觉设计下的两种交互。每个案例都提供视觉参考、体验设计与取舍，以及可以离线操作的示例。
 
-**[企业应用 · 25 个源码案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise)**　[ERP](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) · [HRM](https://github.com/Billy775326/frontend-md/wiki/Enterprise-hrm) · [WMS](https://github.com/Billy775326/frontend-md/wiki/Enterprise-wms) · [MES](https://github.com/Billy775326/frontend-md/wiki/Enterprise-mes) · [OA](https://github.com/Billy775326/frontend-md/wiki/Enterprise-oa) · [管理员角色映射](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin)
+**[查找全部案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index)**　[按岗位和设计语言选型](https://github.com/Billy775326/frontend-md/wiki/Enterprise) · [批量审批](https://github.com/Billy775326/frontend-md/wiki/Enterprise-days) · [仓储作业](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-WMS) · [权限管理](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ADMIN)
 
 ### 哪一批任务还没跑完？
 
@@ -35,7 +35,7 @@
 | 想解决的问题 | 从这里开始 |
 | --- | --- |
 | 控件该放在哪？ | [比较批次](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [行内改状态](https://github.com/Billy775326/frontend-md/wiki/Example-monday) · [核对后审批](https://github.com/Billy775326/frontend-md/wiki/Example-sap) |
-| 想按产品找参考？ | [11 个业务分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [五套精选](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-highlights) |
+| 想按产品找参考？ | [按分类浏览](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [五套精选](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-highlights) |
 | 切换讨论时如何保留草稿？ | [跟着 Slack 示例动手试](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) |
 | 如何验证完整流程？ | [比较桌面和手机布局](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) → [保存失败、重试与恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) |
 | 如何交给编程助手？ | [六个设计问题](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md) · [页面方案与开发请求](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#user-content-project) |

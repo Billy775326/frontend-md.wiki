@@ -41,6 +41,8 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [Expo](https://github.com/Billy775326/frontend-md/wiki/Example-expo) | Distribute a test build · 测试构建分发 |
 | [Threads](https://github.com/Billy775326/frontend-md/wiki/Example-threads) | Read a reply chain · 社交回复链阅读 |
 | [Palantir](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) | Investigate an operations exception · 运营异常研判 |
+| [ERP · ERPNext](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) | Purchase invoice sources · 采购发票取数 |
+| [BI · Metabase](https://github.com/Billy775326/frontend-md/wiki/Enterprise-met) | Question alerts · 查询提醒 |
 
 [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -79,6 +81,11 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [Suno](https://github.com/Billy775326/frontend-md/wiki/Example-suno) | Compare generated takes · 生成歌曲多版本试听 |
 | [Uber](https://github.com/Billy775326/frontend-md/wiki/Example-uber) | Confirm a pickup point · 上车点确认 |
 | [BMW M](https://github.com/Billy775326/frontend-md/wiki/Example-bmw-m) | Explore a circuit lap · 赛道圈速分析 |
+| [HRM · Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-leave) | Time off review · 休假审批卡片 |
+| [WMS · Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pick) | Transfer validation · 调拨预留与确认 |
+| [PM · Redmine](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pm) | Issue assignment · 问题状态与分派 |
+| [QMS · ERPNext](https://github.com/Billy775326/frontend-md/wiki/Enterprise-quality) | Quality action · 纠正与预防措施 |
+| [SCM · Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-supply) | Replenishment rules · 补货规则 |
 
 [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -112,6 +119,15 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [Ghost](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) | Review a newsletter draft · 邮件简报审稿 |
 | [IBM](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) | Compare monitoring runs · 跨行比较监测批次 |
 | [Renault](https://github.com/Billy775326/frontend-md/wiki/Example-renault) | Build a compatible option set · 选装组合配置 |
+| [ADMIN · Keycloak](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin) | Role mappings · 直接与继承角色 |
+| [ERP · Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy) | Request for quotation · 询价转采购订单 |
+| [CRM · Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-crm) | Merge opportunities · 商机合并向导 |
+| [HRM · OrangeHRM](https://github.com/Billy775326/frontend-md/wiki/Enterprise-days) | Bulk leave review · 批量休假审批 |
+| [MES · Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-make) | Manufacturing order · 制造单排程与生产 |
+| [OA · 芋道 Yudao](https://github.com/Billy775326/frontend-md/wiki/Enterprise-oa) | Task decisions · 审批退回与拒绝 |
+| [PLM · DocDokuPLM](https://github.com/Billy775326/frontend-md/wiki/Enterprise-plm) | BOM check-in · 物料清单级联签入 |
+| [ADMIN · 芋道 Yudao](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scope) | Department access · 角色部门数据范围 |
+| [Support · Frappe Helpdesk](https://github.com/Billy775326/frontend-md/wiki/Enterprise-ticket) | Bulk replies · 批量回复工单 |
 
 [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -124,6 +140,10 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [DeepSeek](https://github.com/Billy775326/frontend-md/wiki/Example-deepseek) | Submit a first question · 首次提问 |
 | [Kraken](https://github.com/Billy775326/frontend-md/wiki/Example-kraken) | Set a threshold alert · 阈值提醒设置 |
 | [Nike](https://github.com/Billy775326/frontend-md/wiki/Example-nike) | Find an available shoe size · 鞋款尺码筛选 |
+| [HRM · Frappe HR](https://github.com/Billy775326/frontend-md/wiki/Enterprise-hrm) | Leave application · 移动端请假 |
+| [MES · KTG MES](https://github.com/Billy775326/frontend-md/wiki/Enterprise-mes) | Production feedback · 生产报工审核 |
+| [QMS · ERPNext](https://github.com/Billy775326/frontend-md/wiki/Enterprise-qms) | Inspection criteria · 质检判定规则 |
+| [WMS · ERPNext](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scan) | Barcode picking · 扫码拣货 |
 
 [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -155,6 +175,8 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [McKinsey](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) | Inspect a research exhibit · 研究图表核验 |
 | [BMW](https://github.com/Billy775326/frontend-md/wiki/Example-bmw) | Compare vehicle trims · 车型配置级别对比 |
 | [Lamborghini](https://github.com/Billy775326/frontend-md/wiki/Example-lamborghini) | Preview exterior finishes · 车身涂装预览 |
+| [PLM · InvenTree](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv) | Compare bills of materials · 装配物料清单对比 |
+| [WMS · OpenBoxes](https://github.com/Billy775326/frontend-md/wiki/Enterprise-wms) | Outbound picking · 出库拣货分配 |
 
 [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -191,6 +213,8 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [Oura](https://github.com/Billy775326/frontend-md/wiki/Example-oura) | Review a daily trend · 每日趋势回顾 |
 | [SpaceX](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) | Track a mission timeline · 任务时间线跟踪 |
 | [Vodafone](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) | Check mobile plan allowances · 通信套餐余量核对 |
+| [SCM · frePPLe](https://github.com/Billy775326/frontend-md/wiki/Enterprise-scm) | Purchase order status · 采购计划与入库 |
+| [WMS · InvenTree](https://github.com/Billy775326/frontend-md/wiki/Enterprise-stock) | Transfer completion · 调拨完结 |
 
 [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -203,6 +227,7 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [v0](https://github.com/Billy775326/frontend-md/wiki/Example-v0) | Iterate on a generated screen · 生成页面迭代 |
 | [Resend](https://github.com/Billy775326/frontend-md/wiki/Example-resend) | Trace an email delivery · 邮件投递追踪 |
 | [Stripe](https://github.com/Billy775326/frontend-md/wiki/Example-stripe) | Investigate webhook delivery · 事件投递排查 |
+| [CRM · Frappe CRM](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales) | Lead sync failures · 线索同步失败 |
 
 [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -217,6 +242,7 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [Binance](https://github.com/Billy775326/frontend-md/wiki/Example-binance) | Monitor a market watchlist · 行情自选观察 |
 | [1win](https://github.com/Billy775326/frontend-md/wiki/Example-1win) | Follow a live fixture board · 实时赛程跟踪 |
 | [Al Jazeera](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) | Follow a developing story · 突发事件跟进 |
+| [ITSM · GLPI](https://github.com/Billy775326/frontend-md/wiki/Enterprise-serv) | Ticket priority · 服务工单优先级 |
 
 [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -243,6 +269,8 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [WIRED](https://github.com/Billy775326/frontend-md/wiki/Example-wired) | Read a long feature · 长篇专题阅读 |
 | [Deloitte](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) | Find an industry specialist · 行业顾问匹配 |
 | [Tesla](https://github.com/Billy775326/frontend-md/wiki/Example-tesla) | Resume a vehicle configuration · 车辆配置续选 |
+| [OA · 芋道 Yudao](https://github.com/Billy775326/frontend-md/wiki/Enterprise-apply) | Leave workflow · 请假发起与修订 |
+| [BI · Apache Superset](https://github.com/Billy775326/frontend-md/wiki/Enterprise-bi) | Drill to detail · 图表明细下钻 |
 
 [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Questions · 问题目录](#user-content-questions)
 
@@ -279,6 +307,7 @@ Choose a question to compare examples. 选择问题后，点击案例名称查�
 | [Pinterest](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) | Collect visual references · 灵感素材收藏 |
 | [Dell (1996)](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) | Navigate an archival catalogue · 复古产品目录导航 |
 | [Nintendo.com (2001)](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001) | Browse a retro media library · 复古媒体库浏览 |
+| [ADMIN · Grafana](https://github.com/Billy775326/frontend-md/wiki/Enterprise-org) | Organization members · 组织成员角色 |
 
 [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Questions · 问题目录](#user-content-questions)
 
