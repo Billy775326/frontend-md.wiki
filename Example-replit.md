@@ -4,7 +4,15 @@
 
 **Start a runnable workspace**
 
+**给参与者的任务**　首次运行遇到端口占用。重新跑通后，请指出当前端口以及原来的工作区是否还在。
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A student needs to retry a busy port without creating a second development workspace.
+
+**体验目标**　橙色入口从模板创建工作区，区分环境就绪和首次运行，失败复用原环境。
+
+Both images show the result of **Retry first run**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,46 @@ Replay failure
 
 Keep the workspace identity next to a first-run log. On retry append the recovered port so a failed launch cannot look like a lost workspace. 按工作区查看首次运行记录，重试后追加新端口，区分环境就绪和应用启动。
 
+**Same action · 同一步操作**　`Retry first run` → `Running on port 3000`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Workspace #8
+Port 3001 busy
+Port 3000 live
+Notebook API
+Workspace #8 · Ready
+Template · Node server
+workspace_8
+Running on port 3000
+Replay failure
+Show launch history
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replit-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/replit/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L147)
+
+[![Replit · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replit-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replit-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#replit`
+
+Reset before each trial. Keep the steps within a trial together. Open **Environment** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Environment**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　重试首次启动，检查两次端口记录，重现失败后核对环境编号。
+
+`Retry first run` → `Show launch history` → `Replay failure`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/developer-tools.js#L100)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Show launch history` → `Attempt 1`　·　Undo / 返回　`Hide history`
 
 <details>
@@ -57,29 +105,17 @@ Attempt 1 · Port 3001 busy
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replit-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/replit/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/developer-tools.js#L147)
-
-[![Replit · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replit-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replit-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#replit`
-
-Choose a version and reset before each action. Open **Environment** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Environment**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Let a template seed an editable project brief. Show setup progress separately from the first successful run.
-
-橙色入口从模板创建工作区，区分环境就绪和首次运行，失败复用原环境。
 
 **Trade-off · 取舍**　Using the same completion badge for provisioning and execution hides runtime failures.
 
 **Check in your project · 项目验收**　Fail the initial run after setup and verify that retry reuses the workspace.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For hosted notebooks track kernel and cell separately. Ask whether workspace eight was rebuilt during the retry.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/replit.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L269) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 

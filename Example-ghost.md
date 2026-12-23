@@ -4,7 +4,15 @@
 
 **Review a newsletter draft**
 
+**给参与者的任务**　正式发给订阅者之前先给编辑看一封。现在分别有多少人收到了邮件？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　An editor testing a newsletter needs confirmation that subscribers have yet to receive it.
+
+**体验目标**　正文与发送区分离，测试投递和全量发送显示不同受众与状态。
+
+Both images show the result of **Send test**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,46 @@ Reset test
 
 Separate test delivery from the subscriber count. Keep the full audience visibly pending after the editor receives the test. 核对测试与正式收件范围，试发后订阅者投递数仍为零。
 
+**Same action · 同一步操作**　`Send test` → `Preview sent to editor`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+A new walking route
+The river path is open again, just in time for spring.
+Audience · 1,208 subscribers
+Full delivery pending
+Preview sent to editor · 1 recipient
+Reset test
+Audit recipients
+Subscribers reached
+0 / 1208
+editor test only
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ghost-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ghost/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L49)
+
+[![Ghost · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ghost`
+
+Reset before each trial. Keep the steps within a trial together. Open **Publication** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　发送测试邮件，核对正式受众计数，再重置测试。
+
+`Send test` → `Audit recipients` → `Close audit` → `Reset test`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/media.js#L28)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Audit recipients` → `0 of 1,208`　·　Undo / 返回　`Close audit`
 
 <details>
@@ -57,29 +105,17 @@ Subscribers | 0 of 1,208
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ghost-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ghost/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L49)
-
-[![Ghost · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ghost`
-
-Choose a version and reset before each action. Open **Publication** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Keep the reading column clean. Place audience and test delivery in a separate review strip before sending.
-
-正文与发送区分离，测试投递和全量发送显示不同受众与状态。
 
 **Trade-off · 取舍**　An identical button for test and full delivery obscures audience scope.
 
 **Check in your project · 项目验收**　Send a fixture preview to one address. Subscriber delivery remains pending and clearly distinct.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For campaign previews log test destinations separately. Any claim of full delivery disqualifies the confirmation.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/ghost.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L869) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 

@@ -4,7 +4,15 @@
 
 **Reproduce an inference result**
 
+**给参与者的任务**　你改了下次实验的种子，但同事想重现已经保存的那幅山景。该把哪套参数发给他？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A designer tweaking a seed wants to send a colleague the parameters that produced the saved image.
+
+**体验目标**　代码框绑定图片生成时的参数快照，更改种子后仍能复现旧结果。
+
+Both images show the result of **Change seed to 92**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -39,6 +47,49 @@ seed: 41
 
 Keep the saved run immutable. Compare pending parameters against the snapshot and flag exactly what a new run would change. 把已生成图片的参数锁定为快照，调整种子后可逐项比较，恢复后差异归零。
 
+**Same action · 同一步操作**　`Change seed to 92` → `Unsaved seed 92`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Run 17
+Generated with seed 41
+Unsaved seed 92
+Revert to 41
+Reproduce the saved output
+model: ridge:v3
+seed: 41
+Diff parameters
+Run 17 · Read only
+Reproduction target
+Run 17
+Experiment
+ridge:v3 · seed 41
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replicate-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/replicate/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L285)
+
+[![Replicate · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#replicate`
+
+Reset before each trial. Keep the steps within a trial together. Open **Run details** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　改变种子，对比快照与草稿，再还原并确认没有差异。
+
+`Change seed to 92` → `Diff parameters` → `Revert to 41`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/ai.js#L164)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Diff parameters` → `No changes`　·　Undo / 返回　`Close diff`
 
 <details>
@@ -59,29 +110,17 @@ No changes · seed 41
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/replicate-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/replicate/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L285)
-
-[![Replicate · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#replicate`
-
-Choose a version and reset before each action. Open **Run details** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Bind each preview to a frozen input snapshot. Offer a copyable invocation for that snapshot and mark subsequent edits as pending.
-
-代码框绑定图片生成时的参数快照，更改种子后仍能复现旧结果。
 
 **Trade-off · 取舍**　A live code block bound only to current controls can misrepresent an earlier result.
 
 **Check in your project · 项目验收**　Change the seed after generation. Copying the previous run still yields its original seed and version.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　Transfer to saved chart queries with an immutable execution ID. Reproducing the draft instead of run 17 counts as failure.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/replicate.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L149) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 

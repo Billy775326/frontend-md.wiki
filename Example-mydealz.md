@@ -4,7 +4,15 @@
 
 **Check whether an offer still applies**
 
+**给参与者的任务**　一条热门优惠已经过期。有很多人投票是否意味着你仍然能用兑换码？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A bargain hunter needs to distinguish community interest from a currently usable promotion.
+
+**体验目标**　白色信息卡分开展示热度和有效性，过期保留评价并移除兑换入口。
+
+Both images show the result of **Expire offer**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,47 @@ View active offer
 
 Separate historic votes from current eligibility. Keep the conditions readable after expiry and remove any suggestion of redemption. 把历史票数和当前资格分开，过期后保留条件和评价，移除可兑换暗示。
 
+**Same action · 同一步操作**　`Expire offer` → `Offer ended`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Interest
+482 votes
+Redemption
+Closed
+Studio Mini
+482 votes
+Pixel Market
+Portable screen · $80
+Offer ended · Code unavailable
+View active offer
+Check eligibility
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/mydealz/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L42)
+
+[![mydealz · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mydealz-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mydealz-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mydealz`
+
+Reset before each trial. Keep the steps within a trial together. Open **Offer terms** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　先核对会员要求，让优惠过期，再回到有效状态复核可用性。
+
+`Check eligibility` → `Expire offer` → `View active offer`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/commerce.js#L18)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`
 
 <details>
@@ -57,29 +106,17 @@ Membership required
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/mydealz/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L42)
-
-[![mydealz · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mydealz-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mydealz-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mydealz`
-
-Choose a version and reset before each action. Open **Offer terms** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Keep merchant, conditions and expiry on the card. Separate community opinion from verified availability.
-
-白色信息卡分开展示热度和有效性，过期保留评价并移除兑换入口。
 
 **Trade-off · 取舍**　A vote count alone can make an expired offer look current.
 
 **Check in your project · 项目验收**　Expire a popular offer and verify its vote history remains while the redemption action disappears.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For event listings keep past ratings separate from ticket availability. Count attempts to redeem an expired code.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/mydealz.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L797) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 

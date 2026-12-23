@@ -2,11 +2,11 @@
 
 [Getting started](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [快速入门](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
-[Five journeys](https://github.com/Billy775326/frontend-md/blob/main/FRONTEND.md) · [五套完整流程](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)
+[Five journeys](https://github.com/Billy775326/frontend-md/blob/main/FRONTEND.md) · [五套精选](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)
 
 **Examples · 查找示例**
 
-- [134 UX.md · 专属规范](https://github.com/Billy775326/frontend-md/tree/main/ux)
+- [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/tree/main/ux)
 - [16 UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
 - [134 examples · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 - [Table actions · 表格操作](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)

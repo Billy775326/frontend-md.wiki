@@ -18,21 +18,25 @@ Keep the period styling but make every destination available through labels, key
 
 保留年代感，用文字、键盘和媒体失效时的替代入口保证可访问。
 
-Both versions use the same visual reference and fictional records. Select an image for its full size.
+Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
 
-两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
+两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
 
 ## Dell (1996) · 复古产品目录导航
 
-**Navigate an archival catalogue**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/dell-1996/UX.md)
+**Navigate an archival catalogue**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/dell-1996/UX.md)
 
-复古色带配文本目录，关闭图片仍可按型号查找和键盘访问。
+**User journey · 用户旅程**　A visitor with images disabled wants to locate a portable model through text alone.
+
+**体验目标**　复古色带配文本目录，关闭图片仍可按型号查找和键盘访问。
+
+Both images show the result of **Text index**. 两版在同一步截图，其他操作见下方试走路径。
 
 Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable.
 
 **Base example · 基础示例**　`Text index` → `Model D-440`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dell-1996-design.png)
 
-**UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dell-1996-design-ux.png)
+**Same action · 同一步操作**　`Text index` → `Model D-440`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dell-1996-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -41,7 +45,13 @@ Make the notebook code a direct keyboard destination from the colored directory.
 <details>
 <summary>Try both pages · 试一试　Text index</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Ordering guide**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Ordering guide**，按 Esc 返回，核对操作结果是否保留。
+
+进入文字索引，查找笔记本，返回目录后切回图片版。
+
+`Text index` → `Find notebook` → `Back to directory` → `Picture catalogue`
+
+**UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L1)
 
@@ -51,15 +61,19 @@ Make the notebook code a direct keyboard destination from the colored directory.
 
 ## Nintendo.com (2001) · 复古媒体库浏览
 
-**Browse a retro media library**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/nintendo-2001/UX.md)
+**Browse a retro media library**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/nintendo-2001/UX.md)
 
-金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
+**User journey · 用户旅程**　A visitor using a keyboard wants to locate the controller manual without playing a clip.
+
+**体验目标**　金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
+
+Both images show the result of **Manuals**. 两版在同一步截图，其他操作见下方试走路径。
 
 Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden.
 
 **Base example · 基础示例**　`Manuals` → `Guide 07`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design.png)
 
-**UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design-ux.png)
+**Same action · 同一步操作**　`Manuals` → `Guide 07`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -68,7 +82,13 @@ Use a quiet text mode for the console menu. Preserve the selected media, its ite
 <details>
 <summary>Try both pages · 试一试　Manuals</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Library guide**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Library guide**，按 Esc 返回，核对操作结果是否保留。
+
+打开文字菜单，切到手册，核对第七份说明的页数，再回到短片。
+
+`Text menu` → `Manuals` → `Clips`
+
+**UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L15)
 

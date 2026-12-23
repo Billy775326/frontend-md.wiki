@@ -4,7 +4,15 @@
 
 **Audition a voice sample**
 
+**给参与者的任务**　导演只想比较两位旁白对尾句停顿的处理。怎样确保听到的是同一句？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A producer is casting two narrators against the same final phrase and needs the voices aligned in time.
+
+**体验目标**　浅色波形卡承载播放和进度，切换音色时沿用同一试读句，避免多段声音重叠。
+
+Both images show the result of **June**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -37,6 +45,45 @@ of 00:20 · Simulated playback
 
 Use the waveform as the playback ruler. A phrase jump should move one playhead and keep that time across auditions. 波形和时间码共用一个播放位置，切到另一种声音时从同一句开始。
 
+**Same action · 同一步操作**　`June` → `June · 00:08`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Rowan
+June
+“The afternoon light falls across the empty station.”
+June · playhead
+8 / 20
+seconds
+June · 00:08
+/ 00:20 · Simulated
+Jump to final phrase
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/elevenlabs-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/elevenlabs/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L56)
+
+[![ElevenLabs · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/elevenlabs-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/elevenlabs-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#elevenlabs`
+
+Reset before each trial. Keep the steps within a trial together. Open **Voice direction** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Voice direction**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　跳到尾句，交替试听 June 与 Rowan，核对切换前后时间，再回到第八秒。
+
+`Jump to final phrase` → `June` → `Rowan` → `Return to 00:08`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/ai.js#L39)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Jump to final phrase` → `00:16`　·　Undo / 返回　`Return to 00:08`
 
 <details>
@@ -53,29 +100,17 @@ Return to 00:08
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/elevenlabs-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/elevenlabs/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L56)
-
-[![ElevenLabs · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/elevenlabs-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/elevenlabs-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#elevenlabs`
-
-Choose a version and reset before each action. Open **Voice direction** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Voice direction**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Keep the same sample sentence and timestamp when switching voices. Put play, pause and duration next to the waveform.
-
-浅色波形卡承载播放和进度，切换音色时沿用同一试读句，避免多段声音重叠。
 
 **Trade-off · 取舍**　Simultaneous hover playback makes comparison unintelligible and excludes touch.
 
 **Check in your project · 项目验收**　Switch voices midway. Only one sample plays and its place in the sentence is recoverable.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For language lessons synchronize translations by phrase if durations differ. Measure unnecessary seeks after switching speaker.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/elevenlabs.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L53) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
 

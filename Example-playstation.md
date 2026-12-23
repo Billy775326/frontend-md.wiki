@@ -4,7 +4,15 @@
 
 **Check game edition contents**
 
+**给参与者的任务**　给上一代主机选版本。哪些内容能用，哪些即使选更贵的版本也无法使用？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A returning player wants to know whether a premium edition includes usable content on an older console.
+
+**体验目标**　明暗章节间集中对齐平台和版本内容，切换平台解释不可用附加项。
+
+Both images show the result of **Previous console**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,47 @@ Expansion unavailable · Requires current console
 
 Let a buyer focus on edition differences. Preserve hardware selection and explain when the extra content cannot run. 比较版本时隐藏相同内容，切换旧主机后不能把不兼容扩展算成增值内容。
 
+**Same action · 同一步操作**　`Previous console` → `Expansion unavailable`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Edition differences
+Current console
+Previous console
+Content | Core | Deluxe
+Base title | Included | Included
+Expansion | — | Unsupported
+Expansion unavailable · Requires current console
+Previous console
+Core
+Deluxe
+Base content
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/playstation-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/playstation/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L126)
+
+[![PlayStation · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#playstation`
+
+Reset before each trial. Keep the steps within a trial together. Open **Edition guide** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　只看版本差别，换成旧主机，核对扩展支持情况，再切回。
+
+`Edition differences` → `Previous console` → `Current console`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/media.js#L77)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Edition differences` → `Expansion only`　·　Undo / 返回　`Full contents`
 
 <details>
@@ -55,29 +104,17 @@ Both editions available
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/playstation-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/playstation/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L126)
-
-[![PlayStation · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#playstation`
-
-Choose a version and reset before each action. Open **Edition guide** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Use one comparison chapter for platform, included content and upgrade conditions. Keep the chosen edition beside the next action.
-
-明暗章节间集中对齐平台和版本内容，切换平台解释不可用附加项。
 
 **Trade-off · 取舍**　Separate trailers for each edition cannot expose content differences efficiently.
 
 **Check in your project · 项目验收**　Change platform and confirm unavailable editions and their add-ons are explained.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For software bundles check host compatibility before upselling. Ask what remains playable without the expansion.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/playstation.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L917) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 

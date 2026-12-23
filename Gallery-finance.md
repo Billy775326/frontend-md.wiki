@@ -29,21 +29,25 @@ Make identity, units, timing and commitment visible together. Separate calculati
 
 把对象、金额单位、时间和生效条件放在一起，区分试算、复核与实际入账。
 
-Both versions use the same visual reference and fictional records. Select an image for its full size.
+Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
 
-两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
+两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
 
 ## Binance · 行情自选观察
 
-**Monitor a market watchlist**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/binance/UX.md)
+**Monitor a market watchlist**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/binance/UX.md)
 
-黑底用黄色定位关注项，数据延迟显示时间，更新不打乱当前行。
+**User journey · 用户旅程**　An observer needs to identify which of two simulated quotes is stale without losing the selected row.
+
+**体验目标**　黑底用黄色定位关注项，数据延迟显示时间，更新不打乱当前行。
+
+Both images show the result of **Pause updates**. 两版在同一步截图，其他操作见下方试走路径。
 
 Keep the watched instrument fixed. Compare quote timestamps directly so readers can distinguish a stale row from a market move.
 
 **Base example · 基础示例**　`Pause updates` → `Delayed`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/binance-design.png)
 
-**UX.md**　`Compare timestamps` → `Quotes aligned`　·　Undo / 返回　`Hide timing`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/binance-design-ux.png)
+**Same action · 同一步操作**　`Pause updates` → `Delayed`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/binance-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -52,7 +56,13 @@ Keep the watched instrument fixed. Compare quote timestamps directly so readers 
 <details>
 <summary>Try both pages · 试一试　Pause updates</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Feed settings**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Feed settings**，按 Esc 返回，核对操作结果是否保留。
+
+暂停更新，对照两行时间，再恢复并核对延迟标志。
+
+`Pause updates` → `Compare timestamps` → `Resume feed`
+
+**UX.md**　`Compare timestamps` → `Quotes aligned`　·　Undo / 返回　`Hide timing`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L1)
 
@@ -62,15 +72,19 @@ Keep the watched instrument fixed. Compare quote timestamps directly so readers 
 
 ## Chase · 账户方案比较
 
-**Compare account options**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/chase/UX.md)
+**Compare account options**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/chase/UX.md)
 
-蓝色用于浏览，绿色申请入口跟随选择，提交前显示对应条件。
+**User journey · 用户旅程**　A visitor comparing fictional accounts wants to check the selected minimum before proceeding.
+
+**体验目标**　蓝色用于浏览，绿色申请入口跟随选择，提交前显示对应条件。
+
+Both images show the result of **Everyday Plus**. 两版在同一步截图，其他操作见下方试走路径。
 
 Compare the minimum requirement before opening an application. Retain the selected product and show its threshold again at review.
 
 **Base example · 基础示例**　`Everyday Plus` → `Plus selected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/chase-design.png)
 
-**UX.md**　`Review account minimum` → `Everyday · No minimum`　·　Undo / 返回　`Close requirements`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/chase-design-ux.png)
+**Same action · 同一步操作**　`Everyday Plus` → `Plus selected`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/chase-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -79,7 +93,13 @@ Compare the minimum requirement before opening an application. Retain the select
 <details>
 <summary>Try both pages · 试一试　Everyday Plus</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Account terms**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Account terms**，按 Esc 返回，核对操作结果是否保留。
+
+查看基础账户门槛，切到 Plus，核对条件，再切回无需最低额的选项。
+
+`Review account minimum` → `Everyday Plus` → `Everyday`
+
+**UX.md**　`Review account minimum` → `Everyday · No minimum`　·　Undo / 返回　`Close requirements`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L12)
 
@@ -89,15 +109,19 @@ Compare the minimum requirement before opening an application. Retain the select
 
 ## Coinbase · 资产变动核对
 
-**Review asset activity**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/coinbase/UX.md)
+**Review asset activity**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/coinbase/UX.md)
 
-白底按资产分组，待处理与已完成分开，凭据随同一标识更新。
+**User journey · 用户旅程**　A wallet owner wants to reconcile a pending transfer with the settled balance exactly once.
+
+**体验目标**　白底按资产分组，待处理与已完成分开，凭据随同一标识更新。
+
+Both images show the result of **Complete transfer**. 两版在同一步截图，其他操作见下方试走路径。
 
 Reconcile the balance by transaction ID. Move the transfer from pending to settled only once and show the arithmetic on the receipt.
 
 **Base example · 基础示例**　`Complete transfer` → `Settled balance · 8`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/coinbase-design.png)
 
-**UX.md**　`View TR-907 receipt` → `Pending · 3 AUR`　·　Undo / 返回　`Close receipt`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/coinbase-design-ux.png)
+**Same action · 同一步操作**　`Complete transfer` → `Settled balance · 8`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/coinbase-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -106,7 +130,13 @@ Reconcile the balance by transaction ID. Move the transfer from pending to settl
 <details>
 <summary>Try both pages · 试一试　Complete transfer</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Wallet details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Wallet details**，按 Esc 返回，核对操作结果是否保留。
+
+先看待处理凭据，完成转账模拟，核对同一编号和余额，再重放。
+
+`View TR-907 receipt` → `Complete transfer` → `Replay pending status`
+
+**UX.md**　`View TR-907 receipt` → `Pending · 3 AUR`　·　Undo / 返回　`Close receipt`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L35)
 
@@ -116,15 +146,19 @@ Reconcile the balance by transaction ID. Move the transfer from pending to settl
 
 ## Kraken · 阈值提醒设置
 
-**Set a threshold alert**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md)
+**Set a threshold alert**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md)
 
-紫色突出当前条件，保存前用完整语句复核方向和阈值。
+**User journey · 用户旅程**　A user drafting a simulated price alert needs to understand strict inequality at the threshold.
+
+**体验目标**　紫色突出当前条件，保存前用完整语句复核方向和阈值。
+
+Both images show the result of **Below**. 两版在同一步截图，其他操作见下方试走路径。
 
 Test the direction with prices on either side of the threshold and at equality. Keep the test separate from enabling notifications.
 
 **Base example · 基础示例**　`Below` → `falls below`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design.png)
 
-**UX.md**　`Test threshold` → `$100 · No alert`　·　Undo / 返回　`Close test`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design-ux.png)
+**Same action · 同一步操作**　`Below` → `falls below`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -133,7 +167,13 @@ Test the direction with prices on either side of the threshold and at equality. 
 <details>
 <summary>Try both pages · 试一试　Below</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Alert details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Alert details**，按 Esc 返回，核对操作结果是否保留。
+
+切成低于条件，测试临界值，再切成高于，核对等于阈值时的结果。
+
+`Below` → `Test threshold` → `Above`
+
+**UX.md**　`Test threshold` → `$100 · No alert`　·　Undo / 返回　`Close test`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
 
@@ -143,15 +183,19 @@ Test the direction with prices on either side of the threshold and at equality. 
 
 ## Mastercard · 卡片权益查询
 
-**Find a card benefit**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mastercard/UX.md)
+**Find a card benefit**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mastercard/UX.md)
 
-暖色分区突出权益，地区与卡种联动，适用条件和期限就近展示。
+**User journey · 用户旅程**　A traveler wants to check whether the same sample benefit applies in a different region.
+
+**体验目标**　暖色分区突出权益，地区与卡种联动，适用条件和期限就近展示。
+
+Both images show the result of **Region B**. 两版在同一步截图，其他操作见下方试走路径。
 
 Compare regional restrictions against one fixed card. Show expiry with the eligible region and exclusion with the other region.
 
 **Base example · 基础示例**　`Region B` → `Unavailable in Region B`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mastercard-design.png)
 
-**UX.md**　`Compare regions` → `B · Excluded`　·　Undo / 返回　`Hide regions`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mastercard-design-ux.png)
+**Same action · 同一步操作**　`Region B` → `Unavailable in Region B`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mastercard-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -160,7 +204,13 @@ Compare regional restrictions against one fixed card. Show expiry with the eligi
 <details>
 <summary>Try both pages · 试一试　Region B</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
+
+切换到 B 区，查看地区差别，回到 A 区确认适用条件。
+
+`Region B` → `Compare regions` → `Region A`
+
+**UX.md**　`Compare regions` → `B · Excluded`　·　Undo / 返回　`Hide regions`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L74)
 
@@ -170,15 +220,19 @@ Compare regional restrictions against one fixed card. Show expiry with the eligi
 
 ## Mercury · 待处理发票审核
 
-**Review incoming invoices**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mercury/UX.md)
+**Review incoming invoices**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/mercury/UX.md)
 
-浅色区并排发票和识别结果，字段定位原文，更正时保留原件。
+**User journey · 用户旅程**　A bookkeeper comparing an OCR result to an invoice needs to fix just the first character.
+
+**体验目标**　浅色区并排发票和识别结果，字段定位原文，更正时保留原件。
+
+Both images show the result of **Correct reference**. 两版在同一步截图，其他操作见下方试走路径。
 
 Isolate the ambiguous first glyph at document scale. Refresh only the extracted character after correction, preserving the original scan.
 
 **Base example · 基础示例**　`Correct reference` → `Reference matched`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mercury-design.png)
 
-**UX.md**　`Magnify first character` → `Scan · B`　·　Undo / 返回　`Fit reference`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mercury-design-ux.png)
+**Same action · 同一步操作**　`Correct reference` → `Reference matched`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mercury-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -187,7 +241,13 @@ Isolate the ambiguous first glyph at document scale. Refresh only the extracted 
 <details>
 <summary>Try both pages · 试一试　Correct reference</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Invoice notes**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Invoice notes**，按 Esc 返回，核对操作结果是否保留。
+
+放大首字符，更正编号，再撤销并核对扫描件保持原样。
+
+`Magnify first character` → `Correct reference` → `Undo correction`
+
+**UX.md**　`Magnify first character` → `Scan · B`　·　Undo / 返回　`Fit reference`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L97)
 
@@ -197,15 +257,19 @@ Isolate the ambiguous first glyph at document scale. Refresh only the extracted 
 
 ## NerdWallet · 费用方案比较
 
-**Compare cost scenarios**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/nerdwallet/UX.md)
+**Compare cost scenarios**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/nerdwallet/UX.md)
 
-薄荷色分区共享假设，调整周期后统一重算并展示明细。
+**User journey · 用户旅程**　A reader comparing sample plans needs to tell a monthly gap from a full-year difference.
+
+**体验目标**　薄荷色分区共享假设，调整周期后统一重算并展示明细。
+
+Both images show the result of **12 months**. 两版在同一步截图，其他操作见下方试走路径。
 
 Compare the difference using the same term for both plans. Include the multiplier so switching periods cannot hide a change of units.
 
 **Base example · 基础示例**　`12 months` → `12-month totals`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nerdwallet-design.png)
 
-**UX.md**　`Calculate difference` → `1 × $4 = $4`　·　Undo / 返回　`Hide calculation`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nerdwallet-design-ux.png)
+**Same action · 同一步操作**　`12 months` → `12-month totals`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nerdwallet-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -214,7 +278,13 @@ Compare the difference using the same term for both plans. Include the multiplie
 <details>
 <summary>Try both pages · 试一试　12 months</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Assumptions**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Assumptions**，按 Esc 返回，核对操作结果是否保留。
+
+展开月差额，切换十二个月，核对年差额后回到单月。
+
+`Calculate difference` → `12 months` → `1 month`
+
+**UX.md**　`Calculate difference` → `1 × $4 = $4`　·　Undo / 返回　`Hide calculation`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L112)
 
@@ -224,15 +294,19 @@ Compare the difference using the same term for both plans. Include the multiplie
 
 ## PayPal · 收款请求核对
 
-**Check a payment request**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/paypal/UX.md)
+**Check a payment request**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/paypal/UX.md)
 
-大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
+**User journey · 用户旅程**　A recipient has two equal requests and must find the one for train tickets by requester and ID.
+
+**体验目标**　大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
+
+Both images show the result of **Request 92**. 两版在同一步截图，其他操作见下方试走路径。
 
 Resolve equal amounts by requester and purpose. Show the selected request ID with the currency in the review step, including on phones.
 
 **Base example · 基础示例**　`Request 92` → `Rina Patel`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design.png)
 
-**UX.md**　`Verify requester` → `Evan Park · #91`　·　Undo / 返回　`Close verification`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design-ux.png)
+**Same action · 同一步操作**　`Request 92` → `Rina Patel`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -241,7 +315,13 @@ Resolve equal amounts by requester and purpose. Show the selected request ID wit
 <details>
 <summary>Try both pages · 试一试　Request 92</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
+
+先核对 91 的请求人，切到 92 找出车票，再回到原请求。
+
+`Verify requester` → `Request 92` → `Request 91`
+
+**UX.md**　`Verify requester` → `Evan Park · #91`　·　Undo / 返回　`Close verification`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L127)
 
@@ -251,15 +331,19 @@ Resolve equal amounts by requester and purpose. Show the selected request ID wit
 
 ## Ramp · 缺失凭据补交
 
-**Resolve missing receipts**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/ramp/UX.md)
+**Resolve missing receipts**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/ramp/UX.md)
 
-亮色入口跟随当前费用，上传进度按记录显示，失败单独重试。
+**User journey · 用户旅程**　A traveler wants to retry one failed upload without touching receipts that already succeeded.
+
+**体验目标**　亮色入口跟随当前费用，上传进度按记录显示，失败单独重试。
+
+Both images show the result of **Retry hotel**. 两版在同一步截图，其他操作见下方试走路径。
 
 Filter the queue to failed files while retaining the affected expense. On successful retry replace the empty queue with an explicit completion state.
 
 **Base example · 基础示例**　`Retry hotel` → `Hotel receipt attached`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ramp-design.png)
 
-**UX.md**　`Failed receipts only` → `1 file needs attention`　·　Undo / 返回　`Show all expenses`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ramp-design-ux.png)
+**Same action · 同一步操作**　`Retry hotel` → `Hotel receipt attached`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ramp-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -268,7 +352,13 @@ Filter the queue to failed files while retaining the affected expense. On succes
 <details>
 <summary>Try both pages · 试一试　Retry hotel</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Trip report**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Trip report**，按 Esc 返回，核对操作结果是否保留。
+
+筛选失败收据，重试酒店发票，查看空结果，再还原失败场景。
+
+`Failed receipts only` → `Retry hotel` → `Replay upload`
+
+**UX.md**　`Failed receipts only` → `1 file needs attention`　·　Undo / 返回　`Show all expenses`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L148)
 
@@ -278,15 +368,19 @@ Filter the queue to failed files while retaining the affected expense. On succes
 
 ## Revolut · 多账户余额切换
 
-**Switch account balances**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/revolut/UX.md)
+**Switch account balances**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/revolut/UX.md)
 
-彩色账户选择器配名称和币种，快速切换时余额与流水保持同一归属。
+**User journey · 用户旅程**　A traveler sharing a screen needs to switch accounts without disclosing balances or line amounts.
+
+**体验目标**　彩色账户选择器配名称和币种，快速切换时余额与流水保持同一归属。
+
+Both images show the result of **Travel · EUR**. 两版在同一步截图，其他操作见下方试走路径。
 
 Offer a discreet balance view while retaining account and currency labels. Keep amounts masked during account changes and restore the active ledger only.
 
 **Base example · 基础示例**　`Travel · EUR` → `€820.00`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/revolut-design.png)
 
-**UX.md**　`Hide amounts` → `••••`　·　Undo / 返回　`Reveal amounts`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/revolut-design-ux.png)
+**Same action · 同一步操作**　`Travel · EUR` → `€820.00`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/revolut-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -295,7 +389,13 @@ Offer a discreet balance view while retaining account and currency labels. Keep 
 <details>
 <summary>Try both pages · 试一试　Travel · EUR</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Wallet notes**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Wallet notes**，按 Esc 返回，核对操作结果是否保留。
+
+隐藏金额，切换欧元旅行账户，回到英镑账户再显示金额。
+
+`Hide amounts` → `Travel · EUR` → `Daily · GBP` → `Reveal amounts`
+
+**UX.md**　`Hide amounts` → `••••`　·　Undo / 返回　`Reveal amounts`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L171)
 
@@ -305,15 +405,19 @@ Offer a discreet balance view while retaining account and currency labels. Keep 
 
 ## Square · 明细收据生成
 
-**Issue an itemized receipt**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/squareup/UX.md)
+**Issue an itemized receipt**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/squareup/UX.md)
 
-衬线店名与明细分层，预览后选择打印或电子送达，数量修改同步更新。
+**User journey · 用户旅程**　A cashier changing the quantity needs the receipt preview to match the current basket.
+
+**体验目标**　衬线店名与明细分层，预览后选择打印或电子送达，数量修改同步更新。
+
+Both images show the result of **Add one coffee**. 两版在同一步截图，其他操作见下方试走路径。
 
 Let the cashier check the print copy before handoff. Update line extensions, item count and total on each quantity change.
 
 **Base example · 基础示例**　`Add one coffee` → `$11.00`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/squareup-design.png)
 
-**UX.md**　`Print preview` → `2 items`　·　Undo / 返回　`Back to register`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/squareup-design-ux.png)
+**Same action · 同一步操作**　`Add one coffee` → `$11.00`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/squareup-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -322,7 +426,13 @@ Let the cashier check the print copy before handoff. Update line extensions, ite
 <details>
 <summary>Try both pages · 试一试　Add one coffee</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Order details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Order details**，按 Esc 返回，核对操作结果是否保留。
+
+先预览小票，加一杯咖啡，核对数量与金额，再减回。
+
+`Print preview` → `Add one coffee` → `Remove extra coffee`
+
+**UX.md**　`Print preview` → `2 items`　·　Undo / 返回　`Back to register`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L181)
 
@@ -332,15 +442,19 @@ Let the cashier check the print copy before handoff. Update line extensions, ite
 
 ## Stripe · 事件投递排查
 
-**Investigate webhook delivery**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/stripe/UX.md)
+**Investigate webhook delivery**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/stripe/UX.md)
 
-靛色重试入口绑定具体端点，成功目标不重复投递。
+**User journey · 用户旅程**　An integrator needs to retry a single failed webhook without redelivering an accepted endpoint.
+
+**体验目标**　靛色重试入口绑定具体端点，成功目标不重复投递。
+
+Both images show the result of **Retry /billing**. 两版在同一步截图，其他操作见下方试走路径。
 
 Preview the failed endpoint separately from delivered targets. Mark queued delivery as pending until a response arrives and preserve the event ID.
 
 **Base example · 基础示例**　`Retry /billing` → `Billing retry queued`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design.png)
 
-**UX.md**　`Review retry scope` → `Excluded · /orders`　·　Undo / 返回　`Close scope`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design-ux.png)
+**Same action · 同一步操作**　`Retry /billing` → `Billing retry queued`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -349,7 +463,13 @@ Preview the failed endpoint separately from delivered targets. Mark queued deliv
 <details>
 <summary>Try both pages · 试一试　Retry /billing</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Event payload**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Event payload**，按 Esc 返回，核对操作结果是否保留。
+
+核对重发范围，只重试账单端点，检查订单端点次数，再重放。
+
+`Review retry scope` → `Retry /billing` → `Replay failure`
+
+**UX.md**　`Review retry scope` → `Excluded · /orders`　·　Undo / 返回　`Close scope`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L206)
 
@@ -359,15 +479,19 @@ Preview the failed endpoint separately from delivered targets. Mark queued deliv
 
 ## Wise · 转账报价复核
 
-**Review a transfer quote**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/wise/UX.md)
+**Review a transfer quote**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/wise/UX.md)
 
-粗体并列两端金额，过期保留输入，更新费用后重新核对。
+**User journey · 用户旅程**　A sender reviewing a fictional quote wants to identify why a refresh changes the recipient amount.
+
+**体验目标**　粗体并列两端金额，过期保留输入，更新费用后重新核对。
+
+Both images show the result of **Refresh expired quote**. 两版在同一步截图，其他操作见下方试走路径。
 
 Break out the fee before exchange. After refresh, show the recipient delta against the expired quote and retain the send amount.
 
 **Base example · 基础示例**　`Refresh expired quote` → `€115.20`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/wise-design.png)
 
-**UX.md**　`Show conversion math` → `£97 × 1.20`　·　Undo / 返回　`Hide conversion`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/wise-design-ux.png)
+**Same action · 同一步操作**　`Refresh expired quote` → `€115.20`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/wise-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -376,7 +500,13 @@ Break out the fee before exchange. After refresh, show the recipient delta again
 <details>
 <summary>Try both pages · 试一试　Refresh expired quote</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Quote details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Quote details**，按 Esc 返回，核对操作结果是否保留。
+
+核对过期报价的算式，刷新后检查费用与到账额，再查看原报价。
+
+`Show conversion math` → `Refresh expired quote` → `View expired quote`
+
+**UX.md**　`Show conversion math` → `£97 × 1.20`　·　Undo / 返回　`Hide conversion`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L226)
 

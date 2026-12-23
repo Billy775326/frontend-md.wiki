@@ -4,7 +4,15 @@
 
 **Check mobile plan allowances**
 
+**给参与者的任务**　查五月可用的漫游流量。它与本地流量、通话额度各用什么单位，何时重置？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A subscriber comparing cycles wants to distinguish remaining roaming data from domestic allowance.
+
+**体验目标**　白底分列流量、分钟与漫游额度，各自显示单位和重置日期。
+
+Both images show the result of **May cycle**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -41,6 +49,50 @@ Resets June 1 · All allowances
 
 Compare cycles as signed changes in each allowance’s own unit. Reverse the signs when the selected period changes. 按各自单位计算与另一周期的差值，切换月份后同步翻转差值方向。
 
+**Same action · 同一步操作**　`May cycle` → `Resets June 1`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+April cycle
+May cycle
+Data
+18 GB
+Calls
+88 min
+Roaming
+5 GB
+Resets June 1 · All allowances
+Compare cycles
+Allowance after switch
+Domestic data
+Roaming
+18 GB
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vodafone-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/vodafone/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L229)
+
+[![Vodafone · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#vodafone`
+
+Reset before each trial. Keep the steps within a trial together. Open **Plan details** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Plan details**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　切到五月，查看两期差异，再回四月核对变化方向和单位。
+
+`May cycle` → `Compare cycles` → `April cycle`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/media.js#L141)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Compare cycles` → `−14 GB`　·　Undo / 返回　`Single cycle`
 
 <details>
@@ -65,29 +117,17 @@ April minus May
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vodafone-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/vodafone/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L229)
-
-[![Vodafone · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#vodafone`
-
-Choose a version and reset before each action. Open **Plan details** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Plan details**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Use distinct labeled meters for data, minutes and roaming. Keep the reset date adjacent to each allowance.
-
-白底分列流量、分钟与漫游额度，各自显示单位和重置日期。
 
 **Trade-off · 取舍**　An aggregate percentage mixes unrelated units and periods.
 
 **Check in your project · 项目验收**　Change billing period and verify each meter shows the right unit, date and remaining allowance.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For cloud quotas keep units and renewal dates with each meter. Ask for roaming only and listen for the domestic value.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/vodafone.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L973) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 

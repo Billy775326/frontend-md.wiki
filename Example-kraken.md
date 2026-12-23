@@ -4,7 +4,15 @@
 
 **Set a threshold alert**
 
+**给参与者的任务**　只想在价格严格跌破阈值时收到提醒。刚好等于阈值会怎样？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A user drafting a simulated price alert needs to understand strict inequality at the threshold.
+
+**体验目标**　紫色突出当前条件，保存前用完整语句复核方向和阈值。
+
+Both images show the result of **Below**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,47 @@ Rule preview · No notification sent
 
 Test the direction with prices on either side of the threshold and at equality. Keep the test separate from enabling notifications. 用低于、等于和高于阈值的三个样本验证方向，测试不会启用通知。
 
+**Same action · 同一步操作**　`Below` → `falls below`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Demo pair · AUR / USD
+100 USD
+Above
+Below
+Notify me when AUR falls below $100.
+Rule preview · No notification sent
+Test threshold
+Try a sample value
+$99
+$100
+Below 100 · would trigger
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
+
+[![Kraken · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#kraken`
+
+Reset before each trial. Keep the steps within a trial together. Open **Alert details** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Alert details**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　切成低于条件，测试临界值，再切成高于，核对等于阈值时的结果。
+
+`Below` → `Test threshold` → `Above`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/finance.js#L32)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Test threshold` → `$100 · No alert`　·　Undo / 返回　`Close test`
 
 <details>
@@ -58,29 +107,17 @@ $101 · Alert
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
-
-[![Kraken · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#kraken`
-
-Choose a version and reset before each action. Open **Alert details** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Alert details**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Group instrument, direction and threshold into a readable condition. Preview the alert sentence before saving.
-
-紫色突出当前条件，保存前用完整语句复核方向和阈值。
 
 **Trade-off · 取舍**　An isolated numeric input leaves the comparison direction ambiguous.
 
 **Check in your project · 项目验收**　Change above to below and verify the preview and saved rule match.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For inventory alarms state equality explicitly. Ask whether exactly 100 triggers either rule and watch for direction mistakes.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/kraken.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L701) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts)
 

@@ -4,7 +4,15 @@
 
 **Preview editorial changes**
 
+**给参与者的任务**　早先的预览比新预览更晚返回。编辑现在应审阅哪一版，依据是什么？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　An editor waiting for two previews needs to know which revision is safe to review.
+
+**体验目标**　深色面板标注预览修订，迟到响应不得覆盖新内容。
+
+Both images show the result of **Receive late preview**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,49 @@ Older response ignored · v17
 
 Expose request order alongside the preview revision. When a stale response arrives, record the discard and retain the newer article. 用请求记录核对返回顺序，迟到的旧预览标记为已丢弃，正文仍绑定新修订。
 
+**Same action · 同一步操作**　`Receive late preview` → `Older response ignored`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Visible
+v18
+Discarded
+v17
+Reason
+Older revision
+Draft 18
+A guide to Seoul
+Replay
+Seoul
+Preview 18
+Older response ignored · v17
+Trace requests
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sanity-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sanity/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L232)
+
+[![Sanity · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#sanity`
+
+Reset before each trial. Keep the steps within a trial together. Open **Document** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Document**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　模拟旧预览迟到，查看请求记录，重放并确认新版标题不回退。
+
+`Receive late preview` → `Trace requests` → `Replay`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/infrastructure.js#L135)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Trace requests` → `v18 → displayed`　·　Undo / 返回　`Close trace`
 
 <details>
@@ -57,29 +108,17 @@ v17 → pending
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sanity-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sanity/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L232)
-
-[![Sanity · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#sanity`
-
-Choose a version and reset before each action. Open **Document** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Document**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Pair editable fields with a preview. Mark the revision rendered in the preview and indicate pending changes.
-
-深色面板标注预览修订，迟到响应不得覆盖新内容。
 
 **Trade-off · 取舍**　An unlabeled live preview can make unsaved edits appear published.
 
 **Check in your project · 项目验收**　Delay preview rendering and type twice. An older response cannot replace the newest revision.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　In collaborative editing compare version tokens before paint. Ask for the version shown after the final network response.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/sanity.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L453) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 

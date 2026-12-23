@@ -24,7 +24,11 @@
 
 ### 3. 验证读者是否理解
 
-在图库中点 **5 journeys · 完整流程**，选择 [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic)。先问“这个研究能说明手机用户的阅读表现吗”。分别体验两版，每次开始前点 Reset。查看第三条引证中的样本限制。再打开第二条引证，重试失败的查询，按 Esc 返回，核对焦点是否回到原句。示例只覆盖桌面阅读，验证理解时还要听读者如何解释适用范围。
+在图库中点 **5 highlights · 精选**，选择 [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic)。先问“这个研究能说明手机用户的阅读表现吗”。分别体验两版，每次开始前点 Reset。查看第三条引证中的样本限制。再打开第二条引证，重试失败的查询，按 Esc 返回，核对焦点是否回到原句。示例只覆盖桌面阅读，验证理解时还要听读者如何解释适用范围。
+
+### 4. 验证差值是否还成立
+
+在 [Cohere](https://github.com/Billy775326/frontend-md/wiki/Example-cohere) 中先点 **Compare recall**，再切到 **Support tickets**。这里只有一组实验数据，差值应消失。回到 **Product manuals**，差值恢复。试着解释为什么缺测不能记成零分。每套案例都有可以交给参与者的验证问题。
 
 ## 接入自己的项目
 

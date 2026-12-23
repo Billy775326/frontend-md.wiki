@@ -4,7 +4,15 @@
 
 **Trace an agent run**
 
+**给参与者的任务**　三次同名搜索里，哪次拖慢了这轮规划？给出能让同事定位到同一次调用的信息。
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　An agent maintainer needs the slow invocation among three searches with the same display name.
+
+**体验目标**　深色节点图联动时间线，按调用标识定位重复步骤，保留父级上下文。
+
+Both images show the result of **Search 02**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -43,6 +51,52 @@ hits: 3
 
 Bind each trace node to its measured duration. Show the three calls on one scale with the selected span and parent still identifiable. 三次同名搜索用统一时间尺度比较，选中节点后沿父调用查看输入与结果。
 
+**Same action · 同一步操作**　`Search 02` → `span_b2`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+planner_9
+span_b2
+415 ms
+planner_9
+Plot call times
+Planner
+→
+Search 01
+Search 02
+Search 03
+Selected call
+415 ms
+span_b2
+parent: planner_9
+input: routes
+hits: 3
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/langchain-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/langchain/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L137)
+
+[![LangChain · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#langchain`
+
+Reset before each trial. Keep the steps within a trial together. Open **Run details** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　展开计时，定位第二次搜索，换到第三次再回来，核对调用标识和父级。
+
+`Plot call times` → `Search 02` → `Search 03` → `Search 02`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/ai.js#L75)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Plot call times` → `415 ms`　·　Undo / 返回　`Collapse timings`
 
 <details>
@@ -75,29 +129,17 @@ hits: 6
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/langchain-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/langchain/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L137)
-
-[![LangChain · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#langchain`
-
-Choose a version and reset before each action. Open **Run details** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Run details**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Link graph nodes to timed steps. Selecting one step should reveal its input, output and parent span without replacing the trace.
-
-深色节点图联动时间线，按调用标识定位重复步骤，保留父级上下文。
 
 **Trade-off · 取舍**　A graph alone makes repeated calls to the same tool difficult to distinguish.
 
 **Check in your project · 项目验收**　Select the second of three calls with identical names. Graph, time and details all identify the same span.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　A trace of database queries needs transaction IDs too. Have the maintainer quote the exact slow span and record any wrong-parent attribution.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/langchain.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L85) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 

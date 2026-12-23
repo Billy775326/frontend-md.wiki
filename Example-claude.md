@@ -4,13 +4,15 @@
 
 **Revise a long draft**
 
+**给参与者的任务**　把渡海那句写短一些，但让叙述者始终是“我们”。如果对第二处反悔，第一处会怎样？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-**Journey · 完整流程**　Read the draft, accept the first edit and decline the second. Undo just the second decision, then check the proposed wording in the reading preview. 通读改稿，采纳第一处，拒绝第二处。只撤销第二次决定，核对预览里的文字。
+**User journey · 用户旅程**　Read the draft, accept the first edit and decline the second. Undo just the second decision, then check the proposed wording in the reading preview.
 
 **体验目标**　作者掌握最后决定权。能看懂建议为什么出现、哪些文字已生效、哪些还可以单独撤销。
 
-Both images show the result of **Accept revision**. 两版在同一步截图，下方另列可尝试的专属操作。
+Both images show the result of **Accept revision**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -83,7 +85,7 @@ Editorial note　/　Keep the narrator’s voice.
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/claude-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/claude/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/claude.js#L1)
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/claude-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/claude/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/claude.js#L1)
 
 [![Claude · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/claude-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/claude-design-ux.png)
 
@@ -91,9 +93,13 @@ Editorial note　/　Keep the narrator’s voice.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#claude`
 
-Choose a version and reset before each action. Open **Editorial brief** and press Esc to verify the result is retained.
+Reset before each trial. Keep the steps within a trial together. Open **Editorial brief** and press Esc to verify the result is retained.
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Editorial brief**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Editorial brief**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　通读预览后返回，确认尚未采纳。接受第一条、保留第二条原文，再撤销第二次决定。整个过程不应改变首尾句。
+
+**Separate trial · 重置后另试**
 
 **UX.md**　`Read revised paragraph` → `Reading preview`　·　Undo / 返回　`Show revision marks`
 
@@ -116,17 +122,15 @@ Includes pending suggestions. Your decisions are unchanged.
 
 </details>
 
-**试走路径**　通读预览后返回，确认尚未采纳。接受第一条、保留第二条原文，再撤销第二次决定。整个过程不应改变首尾句。
-
 ## Review · 设计评审
 
 Keep prose in a single column and reveal a before-and-after view for a selected passage. Reserve coral for accepting the revision.
 
-暖白正文保留阅读节奏，选中段落再比较修改，珊瑚色只强调采纳。
-
 **Trade-off · 取舍**　An accept button on every paragraph distracts from the argument.
 
 **Check in your project · 项目验收**　Reject the second suggestion and verify the first accepted change survives and the cursor returns to the passage.
+
+**Study prompt · 用户验证**　Ask a writer to make the passage shorter while retaining first-person narration. Have them predict what remains after leaving preview and undoing their second choice. Check their final text, uncertainty about authorship and unintended changes. The simulation does not save to a server.
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 

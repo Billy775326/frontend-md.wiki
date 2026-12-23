@@ -24,7 +24,11 @@ Open `examples/queue/index.html`. Choose **Linear · Review**, search for **Mobi
 
 ### 3. Check what a reader understood
 
-In the gallery select **5 journeys**, then [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic). Ask whether the study supports a claim about phone readers. Try both versions with a reset between attempts. Find the restriction in the third citation. Try the second citation, retry the failed lookup and press Escape. Check which sentence has focus. The sample covers desktop reading only. A successful click alone cannot tell you if a reader caught that distinction.
+In the gallery select **5 highlights**, then [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic). Ask whether the study supports a claim about phone readers. Try both versions with a reset between attempts. Find the restriction in the third citation. Try the second citation, retry the failed lookup and press Escape. Check which sentence has focus. The sample covers desktop reading only. A successful click alone cannot tell you if a reader caught that distinction.
+
+### 4. Compare incompatible scores
+
+In [Cohere](https://github.com/Billy775326/frontend-md/wiki/Example-cohere), try **Compare recall** before changing the dataset. On **Support tickets** only one run is available. Returning to **Product manuals** restores the comparison. Check whether you can explain why the result disappeared. Each of the 134 walkthroughs includes a question you can put to a participant.
 
 ## Use in a project
 

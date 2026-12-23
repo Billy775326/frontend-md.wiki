@@ -19,21 +19,25 @@ Tie decisions to the supporting record. Keep ownership, routing and evidence ava
 
 让决策可回查原始记录，交接前后都能核对负责人和依据。
 
-Both versions use the same visual reference and fictional records. Select an image for its full size.
+Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
 
-两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
+两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
 
 ## Deloitte · 行业顾问匹配
 
-**Find an industry specialist**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md)
+**Find an industry specialist**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md)
 
-深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
+**User journey · 用户旅程**　An energy client wants to route an inquiry to the right regional team without re-entering the service.
+
+**体验目标**　深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
+
+Both images show the result of **Start inquiry**. 两版在同一步截图，其他操作见下方试走路径。
 
 Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft.
 
 **Base example · 基础示例**　`Start inquiry` → `Inquiry draft`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design.png)
 
-**UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design-ux.png)
+**Same action · 同一步操作**　`Start inquiry` → `Inquiry draft`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -42,7 +46,13 @@ Carry the selected service path into the inquiry. Let the visitor reopen the rou
 <details>
 <summary>Try both pages · 试一试　Start inquiry</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Engagement**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Engagement**，按 Esc 返回，核对操作结果是否保留。
+
+确认路由，开始咨询，返回匹配页复核行业、地区和服务。
+
+`Check routing` → `Start inquiry` → `Back to matches`
+
+**UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L1)
 
@@ -52,15 +62,19 @@ Carry the selected service path into the inquiry. Let the visitor reopen the rou
 
 ## McKinsey · 研究图表核验
 
-**Inspect a research exhibit**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/mckinsey/UX.md)
+**Inspect a research exhibit**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/mckinsey/UX.md)
 
-轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
+**User journey · 用户旅程**　An executive needs to verify a percentage in a quarterly report against the sample size.
+
+**体验目标**　轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
+
+Both images show the result of **View exhibit data**. 两版在同一步截图，其他操作见下方试走路径。
 
 Pair the numbered exhibit with its sample base. Convert shares to counts without detaching the data from the quarter and report.
 
 **Base example · 基础示例**　`View exhibit data` → `Survey responses`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mckinsey-design.png)
 
-**UX.md**　`Show team counts` → `48 hybrid teams`　·　Undo / 返回　`Hide counts`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mckinsey-design-ux.png)
+**Same action · 同一步操作**　`View exhibit data` → `Survey responses`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mckinsey-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -69,7 +83,13 @@ Pair the numbered exhibit with its sample base. Convert shares to counts without
 <details>
 <summary>Try both pages · 试一试　View exhibit data</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Methodology**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Methodology**，按 Esc 返回，核对操作结果是否保留。
+
+显示团队数，打开图表数据，回到图表检查报告季度。
+
+`Show team counts` → `View exhibit data` → `Return to chart`
+
+**UX.md**　`Show team counts` → `48 hybrid teams`　·　Undo / 返回　`Hide counts`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L11)
 
@@ -79,15 +99,19 @@ Pair the numbered exhibit with its sample base. Convert shares to counts without
 
 ## Palantir · 运营异常研判
 
-**Investigate an operations exception**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/palantir/UX.md)
+**Investigate an operations exception**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/palantir/UX.md)
 
-标题直述异常，证据链接到时间线，转交后保留原案例与依据。
+**User journey · 用户旅程**　An intake analyst needs to transfer an inventory discrepancy with its evidence attached.
+
+**体验目标**　标题直述异常，证据链接到时间线，转交后保留原案例与依据。
+
+Both images show the result of **Assign to operations**. 两版在同一步截图，其他操作见下方试走路径。
 
 Prepare an evidence summary tied to the case number. Update the handoff owner independently of the two original scan events.
 
 **Base example · 基础示例**　`Assign to operations` → `Owner · Operations`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/palantir-design.png)
 
-**UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/palantir-design-ux.png)
+**Same action · 同一步操作**　`Assign to operations` → `Owner · Operations`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/palantir-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -96,7 +120,13 @@ Prepare an evidence summary tied to the case number. Update the handoff owner in
 <details>
 <summary>Try both pages · 试一试　Assign to operations</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Shipment**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Shipment**，按 Esc 返回，核对操作结果是否保留。
+
+准备交接，分派给运营，再退回受理，检查案例编号和差额。
+
+`Prepare handoff` → `Assign to operations` → `Return to intake`
+
+**UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L26)
 

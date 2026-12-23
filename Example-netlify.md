@@ -4,7 +4,15 @@
 
 **Review a site preview**
 
+**给参与者的任务**　正在给预览提意见时新构建完成了。你刚写的批注会交给哪一版？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A reviewer writing feedback must keep the preview attached to the build originally inspected.
+
+**体验目标**　白色预览区固定构建版本，出现新构建也不替换正在验收的页面。
+
+Both images show the result of **Finish newer build**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -37,6 +45,46 @@ Replay build
 
 Record review notes against build 41. A newer build may announce readiness but must never inherit a draft for the older preview. 验收意见绑定固定的构建 41，新构建就绪时不迁移草稿。
 
+**Same action · 同一步操作**　`Finish newer build` → `Build 42 ready`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Review target
+#41
+Latest available
+#42
+Edition 41
+Pinned · Build 41
+Field notes
+Build 42 ready · Your preview stays on 41.
+Replay build
+Annotate build 41
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/netlify-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/netlify/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L148)
+
+[![Netlify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#netlify`
+
+Reset before each trial. Keep the steps within a trial together. Open **Build context** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Build context**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　先在 41 上写批注，再让 42 完成，确认原预览和批注归属后重放。
+
+`Annotate build 41` → `Finish newer build` → `Replay build`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/infrastructure.js#L90)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Annotate build 41` → `Review for #41`　·　Undo / 返回　`Hide review note`
 
 <details>
@@ -54,29 +102,17 @@ Local draft · Edition 41
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/netlify-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/netlify/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L148)
-
-[![Netlify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#netlify`
-
-Choose a version and reset before each action. Open **Build context** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Build context**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Show a preview and its build status together. Open the selected preview in a separate tab with its version visible.
-
-白色预览区固定构建版本，出现新构建也不替换正在验收的页面。
 
 **Trade-off · 取舍**　A global latest link can replace the build under review.
 
 **Check in your project · 项目验收**　Finish a newer build while reviewing an older one. The active preview remains pinned.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For document proofs pin comments to the reviewed revision. Ask which version the editor will receive them on.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/netlify.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L413) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 

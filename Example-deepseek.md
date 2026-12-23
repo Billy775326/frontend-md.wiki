@@ -4,7 +4,15 @@
 
 **Submit a first question**
 
+**给参与者的任务**　通勤时网络中断了。把问题换个说法再试一次，说明现在有几份问题、分别在哪里。
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A commuter on intermittent Wi-Fi needs to revise a question after losing the connection without sending it twice.
+
+**体验目标**　浅蓝背景突出单一输入框，中文选词不触发发送，失败保留问题。
+
+Both images show the result of **Send question**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -35,6 +43,44 @@ Retry
 
 Offer a locally saved draft before sending. Keep the cobalt action for submitting and leave the editable question in place during an offline retry. 在输入框里先保存草稿，断网后可继续修改和重试。中文输入法选词时不能误发。
 
+**Same action · 同一步操作**　`Send question` → `Offline`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Question · Why do tides change twice a day?
+Offline · The question is still here.
+Retry
+Composed
+Offline
+Delivery pending
+Save a draft here
+Local only · Cleared on reset
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deepseek-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/deepseek/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L41)
+
+[![DeepSeek · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deepseek-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deepseek-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#deepseek`
+
+Reset before each trial. Keep the steps within a trial together. Open **Research notes** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Research notes**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　保存初稿，尝试发送，离线时改写再重试，分清本地排队和已收到回答。
+
+`Save a draft here` → `Send question` → `Retry`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/ai.js#L30)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Save a draft here` → `Saved in this preview`　·　Undo / 返回　`Remove saved copy`
 
 <details>
@@ -50,29 +96,17 @@ Why do tides change twice a day?
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deepseek-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/deepseek/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L41)
-
-[![DeepSeek · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deepseek-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deepseek-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#deepseek`
-
-Choose a version and reset before each action. Open **Research notes** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Research notes**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Expose one editable prompt and a visible Send action. Keep a failed question in place with a retry explanation.
-
-浅蓝背景突出单一输入框，中文选词不触发发送，失败保留问题。
 
 **Trade-off · 取舍**　A launcher full of templates would displace the first input on a phone.
 
 **Check in your project · 项目验收**　With a Chinese input method, confirm a candidate without submitting. Then send once and simulate a failure.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　In a support form separate the outbox from delivery. Ask how many messages reached the agent and watch for repeat submissions.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/deepseek.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L45) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts)
 

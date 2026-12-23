@@ -4,7 +4,15 @@
 
 **Iterate on a generated screen**
 
+**给参与者的任务**　最新生成失败，客户想先看旧版再回到最近的可用版本。还有哪些工作可以找回？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A product owner needs to recover an earlier working preview without treating a failed build as the current version.
+
+**体验目标**　白色分栏并列需求和预览，生成失败保留已完成版本，恢复旧稿无需覆盖新稿。
+
+Both images show the result of **Restore v1**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,47 @@ v1 restored · v2 retained
 
 Preview the restore target beside the working build. A failed build stays in history and previewing v1 never overwrites v2. 恢复前并排看目标版本和当前可用版本。失败构建留在历史里，预览不改工作版本。
 
+**Same action · 同一步操作**　`Restore v1` → `v1 restored`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+v3 failed
+v1 restored
+v2 available
+Compare with v1
+v3 · Failed navigation build
+Project history
+v3 · Build failed
+v2 · Blue horizon
+Return to v2
+Terra
+v1 restored · v2 retained
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/v0/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L335)
+
+[![v0 · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#v0`
+
+Reset before each trial. Keep the steps within a trial together. Open **Revision notes** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Revision notes**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　比较可用版本，恢复 v1，切回 v2，确认失败的 v3 仍有记录。
+
+`Compare with v1` → `Restore v1` → `Return to v2`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/ai.js#L194)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Compare with v1` → `Restore target`　·　Undo / 返回　`Close comparison`
 
 <details>
@@ -56,29 +105,17 @@ Restore v1
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/v0/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L335)
-
-[![v0 · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#v0`
-
-Choose a version and reset before each action. Open **Revision notes** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Revision notes**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Keep a preview beside the request. Give each generation its own revision and let a user restore one without losing later drafts.
-
-白色分栏并列需求和预览，生成失败保留已完成版本，恢复旧稿无需覆盖新稿。
 
 **Trade-off · 取舍**　Overwriting the preview on every submission removes the basis for comparison.
 
 **Check in your project · 项目验收**　Submit two revisions, fail a third and restore the first. The second remains available.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For site revisions distinguish draft recovery from publication. Ask which version a visitor would see and record any assumed deployment.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/v0.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L173) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery)
 

@@ -32,21 +32,25 @@ Follow the working object across views. Keep drafts with the right person, threa
 
 视图变化时保留工作对象，按收件人、讨论串或记录隔离草稿，撤销只影响目标操作。
 
-Both versions use the same visual reference and fictional records. Select an image for its full size.
+Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
 
-两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
+两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
 
 ## Arc · 产品迁移公告
 
-**Publish a product transition letter**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/arc/UX.md)
+**Publish a product transition letter**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/arc/UX.md)
 
-署名信配时间轴，迁移入口紧邻生效日期，窄屏可直接定位。
+**User journey · 用户旅程**　A subscriber reading a closure notice needs to find a deadline and leave with a usable export plan.
+
+**体验目标**　署名信配时间轴，迁移入口紧邻生效日期，窄屏可直接定位。
+
+Both images show the result of **Jump to June**. 两版在同一步截图，其他操作见下方试走路径。
 
 Turn the migration paragraph into a small export checklist. Keep its progress visible while moving between notice and deadline.
 
 **Base example · 基础示例**　`Jump to June` → `June 30`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/arc-design.png)
 
-**UX.md**　`Show export steps` → `1 · Open Settings`　·　Undo / 返回　`Close steps`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/arc-design-ux.png)
+**Same action · 同一步操作**　`Jump to June` → `June 30`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/arc-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -55,7 +59,13 @@ Turn the migration paragraph into a small export checklist. Keep its progress vi
 <details>
 <summary>Try both pages · 试一试　Jump to June</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Reader resources**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Reader resources**，按 Esc 返回，核对操作结果是否保留。
+
+跳到六月生效日，展开导出步骤，回到四月重读通知。
+
+`Jump to June` → `Show export steps` → `Close steps` → `Back to April`
+
+**UX.md**　`Show export steps` → `1 · Open Settings`　·　Undo / 返回　`Close steps`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L1)
 
@@ -65,15 +75,19 @@ Turn the migration paragraph into a small export checklist. Keep its progress vi
 
 ## Basecamp · 项目进度汇报
 
-**Collect project check-ins**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/basecamp/UX.md)
+**Collect project check-ins**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/basecamp/UX.md)
 
-彩纸式分组按日期归档，黄色标记待答问题，补答旧问题不影响本期。
+**User journey · 用户旅程**　A teammate answering an overdue check-in needs to keep this week’s response private.
+
+**体验目标**　彩纸式分组按日期归档，黄色标记待答问题，补答旧问题不影响本期。
+
+Both images show the result of **Reply to May 1**. 两版在同一步截图，其他操作见下方试走路径。
 
 Keep one reply draft per check-in date. Answering the previous question must leave this week’s question and unfinished response intact.
 
 **Base example · 基础示例**　`Reply to May 1` → `May 1 · Answered`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/basecamp-design.png)
 
-**UX.md**　`Draft May 8 reply` → `May 8 draft`　·　Undo / 返回　`Hide May 8 draft`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/basecamp-design-ux.png)
+**Same action · 同一步操作**　`Reply to May 1` → `May 1 · Answered`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/basecamp-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -82,7 +96,13 @@ Keep one reply draft per check-in date. Answering the previous question must lea
 <details>
 <summary>Try both pages · 试一试　Reply to May 1</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Team updates**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Team updates**，按 Esc 返回，核对操作结果是否保留。
+
+先写本期草稿，再补答五月一日，撤销旧回复，核对五月八日草稿。
+
+`Draft May 8 reply` → `Reply to May 1` → `Undo reply`
+
+**UX.md**　`Draft May 8 reply` → `May 8 draft`　·　Undo / 返回　`Hide May 8 draft`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L16)
 
@@ -92,15 +112,19 @@ Keep one reply draft per check-in date. Answering the previous question must lea
 
 ## Cal.com · 会议时段预约
 
-**Reserve a meeting slot**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/cal/UX.md)
+**Reserve a meeting slot**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/cal/UX.md)
 
-白底时段旁显示时区，跨日切换后确认页保留同一时刻。
+**User journey · 用户旅程**　A coordinator in London scheduling with Tokyo needs to communicate the correct date across midnight.
+
+**体验目标**　白底时段旁显示时区，跨日切换后确认页保留同一时刻。
+
+Both images show the result of **Tokyo**. 两版在同一步截图，其他操作见下方试走路径。
 
 Review the same appointment in both cities together. Mark the date rollover explicitly so changing display zones cannot reschedule the meeting.
 
 **Base example · 基础示例**　`Tokyo` → `May 06`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design.png)
 
-**UX.md**　`Check both dates` → `Next day · 07:30`　·　Undo / 返回　`Single timezone`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design-ux.png)
+**Same action · 同一步操作**　`Tokyo` → `May 06`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -109,7 +133,13 @@ Review the same appointment in both cities together. Mark the date rollover expl
 <details>
 <summary>Try both pages · 试一试　Tokyo</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Invitation**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Invitation**，按 Esc 返回，核对操作结果是否保留。
+
+切换东京，核对两个日期，再回伦敦确认预约时刻没有改变。
+
+`Tokyo` → `Check both dates` → `London`
+
+**UX.md**　`Check both dates` → `Next day · 07:30`　·　Undo / 返回　`Single timezone`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L27)
 
@@ -119,15 +149,19 @@ Review the same appointment in both cities together. Mark the date rollover expl
 
 ## Gamma · 演示内容编排
 
-**Reorder presentation sections**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gamma/UX.md)
+**Reorder presentation sections**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gamma/UX.md)
 
-渐变章节配大纲和预览，键盘整体移动章节时保留子页顺序。
+**User journey · 用户旅程**　A presenter moving a section needs its Timeline slide to remain second inside that section.
+
+**体验目标**　渐变章节配大纲和预览，键盘整体移动章节时保留子页顺序。
+
+Both images show the result of **Move section up**. 两版在同一步截图，其他操作见下方试走路径。
 
 Show the selected page’s outline address outside the gradient preview. Recompute the parent section number after a move and keep the page order.
 
 **Base example · 基础示例**　`Move section up` → `02 · Market`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gamma-design.png)
 
-**UX.md**　`Locate Timeline` → `02 / Launch / 02`　·　Undo / 返回　`Hide location`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gamma-design-ux.png)
+**Same action · 同一步操作**　`Move section up` → `02 · Market`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gamma-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -136,7 +170,13 @@ Show the selected page’s outline address outside the gradient preview. Recompu
 <details>
 <summary>Try both pages · 试一试　Move section up</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Speaker notes**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Speaker notes**，按 Esc 返回，核对操作结果是否保留。
+
+先定位时间线，再上移整章并还原，观察章序改变而页序不变。
+
+`Locate Timeline` → `Move section up` → `Move section down`
+
+**UX.md**　`Locate Timeline` → `02 / Launch / 02`　·　Undo / 返回　`Hide location`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L50)
 
@@ -146,15 +186,19 @@ Show the selected page’s outline address outside the gradient preview. Recompu
 
 ## GitBook · 版本化文档查阅
 
-**Navigate versioned documentation**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gitbook/UX.md)
+**Navigate versioned documentation**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gitbook/UX.md)
 
-白色阅读区固定版本，旧版缺少章节时说明并返回最近父级。
+**User journey · 用户旅程**　A maintainer reading older documentation needs a valid ancestor when the selected topic is missing.
+
+**体验目标**　白色阅读区固定版本，旧版缺少章节时说明并返回最近父级。
+
+Both images show the result of **Version 1**. 两版在同一步截图，其他操作见下方试走路径。
 
 Open the nearest shared parent when a version lacks the topic. Keep the requested path so returning to v2 can recover the example.
 
 **Base example · 基础示例**　`Version 1` → `Unavailable in v1`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitbook-design.png)
 
-**UX.md**　`Open Imports overview` → `Imports overview · v2`　·　Undo / 返回　`Return to topic`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitbook-design-ux.png)
+**Same action · 同一步操作**　`Version 1` → `Unavailable in v1`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitbook-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -163,7 +207,13 @@ Open the nearest shared parent when a version lacks the topic. Keep the requeste
 <details>
 <summary>Try both pages · 试一试　Version 1</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Related guides**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Related guides**，按 Esc 返回，核对操作结果是否保留。
+
+切到旧版，打开导入概览，回到主题并恢复新版，核对原路径。
+
+`Version 1` → `Open Imports overview` → `Return to topic` → `Return to v2`
+
+**UX.md**　`Open Imports overview` → `Imports overview · v2`　·　Undo / 返回　`Return to topic`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L61)
 
@@ -173,15 +223,19 @@ Open the nearest shared parent when a version lacks the topic. Keep the requeste
 
 ## Intercom · 客服会话转接
 
-**Hand a case to support**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/intercom/UX.md)
+**Hand a case to support**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/intercom/UX.md)
 
-暖白对话区旁预览接收方与转交摘要，取消时分别保留内外草稿。
+**User journey · 用户旅程**　A support agent reconsidering a handoff must keep the private summary separate from the customer reply.
+
+**体验目标**　暖白对话区旁预览接收方与转交摘要，取消时分别保留内外草稿。
+
+Both images show the result of **Cancel transfer**. 两版在同一步截图，其他操作见下方试走路径。
 
 Isolate the customer view from the internal handoff. Render only the current unsent customer reply and restore both drafts on return.
 
 **Base example · 基础示例**　`Cancel transfer` → `Transfer canceled`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/intercom-design.png)
 
-**UX.md**　`Preview customer message` → `Customer preview`　·　Undo / 返回　`Back to handoff`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/intercom-design-ux.png)
+**Same action · 同一步操作**　`Cancel transfer` → `Transfer canceled`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/intercom-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -190,7 +244,13 @@ Isolate the customer view from the internal handoff. Render only the current uns
 <details>
 <summary>Try both pages · 试一试　Cancel transfer</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Case details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Case details**，按 Esc 返回，核对操作结果是否保留。
+
+取消转交，预览客户会看到的内容，再回到转交界面核对草稿。
+
+`Cancel transfer` → `Preview customer message` → `Back to handoff` → `Review transfer`
+
+**UX.md**　`Preview customer message` → `Customer preview`　·　Undo / 返回　`Back to handoff`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L79)
 
@@ -200,21 +260,19 @@ Isolate the customer view from the internal handoff. Render only the current uns
 
 ## Linear · 连续审阅监测计划
 
-**Review successive monitoring plans**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/linear.app/UX.md)
+**Review successive monitoring plans**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/linear.app/UX.md)
 
-深灰列表配常驻详情，连续审阅时切换选中项，过滤后同步更新计划。
-
-**Journey · 完整流程**　Review the two mobile plans with the arrow keys. Mark a plan reviewed, filter to running tasks and reverse the review. 用方向键连续审阅两个移动端计划。标记已审、只看运行中，再撤销审阅。
+**User journey · 用户旅程**　Review the two mobile plans with the arrow keys. Mark a plan reviewed, filter to running tasks and reverse the review.
 
 **体验目标**　让审阅人始终知道正在读哪条计划、还剩哪条没审。批次“运行完成”和人工“已经审阅”是两件独立的事。
 
-Both images show the result of **Mobile support answers**. 两版在同一步截图，下方另列可尝试的专属操作。
+Both images show the result of **Mobile support answers**. 两版在同一步截图，其他操作见下方试走路径。
 
 Move between the two selected plans without leaving the split view. Recalculate remaining questions from the active result and retain the mobile scope.
 
 **Base example · 基础示例**　`Mobile support answers` → `#3 · Complete`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/linear.app-design.png)
 
-**UX.md**　`Inspect question plan` → `Orion · 8 pending`　·　Undo / 返回　`Hide plan`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/linear.app-design-ux.png)
+**Same action · 同一步操作**　`Mobile support answers` → `#3 · Complete`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/linear.app-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -223,7 +281,13 @@ Move between the two selected plans without leaving the split view. Recalculate 
 <details>
 <summary>Try both pages · 试一试　Mobile support answers</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Plan settings**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Plan settings**，按 Esc 返回，核对操作结果是否保留。
+
+切换到 Atlas，标记已审，再只看运行中。核对计划、问题与按钮同步切到 Orion。恢复全部后只撤销 Atlas 的审阅。
+
+Review the two mobile plans with the arrow keys. Mark a plan reviewed, filter to running tasks and reverse the review.
+
+**UX.md**　`Inspect question plan` → `Orion · 8 pending`　·　Undo / 返回　`Hide plan`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/linear.app.js#L1)
 
@@ -233,15 +297,19 @@ Move between the two selected plans without leaving the split view. Recalculate 
 
 ## Loom · 录屏时间点评论
 
-**Comment on a recording**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/loom/UX.md)
+**Comment on a recording**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/loom/UX.md)
 
-蓝色操作贴近视频，评论绑定起草时刻，拖动进度后时间锚点不漂移。
+**User journey · 用户旅程**　A teammate writing a comment wants to inspect a later frame without moving the original annotation.
+
+**体验目标**　蓝色操作贴近视频，评论绑定起草时刻，拖动进度后时间锚点不漂移。
+
+Both images show the result of **Seek to 01:10**. 两版在同一步截图，其他操作见下方试走路径。
 
 Let reviewers return from a seek to the original comment time. Leave the editable comment pinned to its creation instant.
 
 **Base example · 基础示例**　`Seek to 01:10` → `Player · 01:10`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/loom-design.png)
 
-**UX.md**　`Pin comment time` → `Pinned · 00:16`　·　Undo / 返回　`Unpin time`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/loom-design-ux.png)
+**Same action · 同一步操作**　`Seek to 01:10` → `Player · 01:10`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/loom-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -250,7 +318,13 @@ Let reviewers return from a seek to the original comment time. Leave the editabl
 <details>
 <summary>Try both pages · 试一试　Seek to 01:10</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Chapters**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Chapters**，按 Esc 返回，核对操作结果是否保留。
+
+固定十六秒评论，跳到一分十秒，再回到评论时刻。
+
+`Pin comment time` → `Seek to 01:10` → `Return to comment`
+
+**UX.md**　`Pin comment time` → `Pinned · 00:16`　·　Undo / 返回　`Unpin time`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L97)
 
@@ -260,15 +334,19 @@ Let reviewers return from a seek to the original comment time. Leave the editabl
 
 ## Mintlify · 接口文档试用
 
-**Try an API example**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/mintlify/UX.md)
+**Try an API example**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/mintlify/UX.md)
 
-密集文档并列参数与示例，切换语言时保留已填参数。
+**User journey · 用户旅程**　An integrator porting a request to Python needs the same result limit in both snippets.
+
+**体验目标**　密集文档并列参数与示例，切换语言时保留已填参数。
+
+Both images show the result of **Python**. 两版在同一步截图，其他操作见下方试走路径。
 
 Keep the request limit outside the language switch. Update the displayed parameter and active language snippet from the same value.
 
 **Base example · 基础示例**　`Python` → `client.list`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mintlify-design.png)
 
-**UX.md**　`Limit to 10` → `10 documents`　·　Undo / 返回　`Restore 25`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mintlify-design-ux.png)
+**Same action · 同一步操作**　`Python` → `client.list`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mintlify-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -277,7 +355,13 @@ Keep the request limit outside the language switch. Update the displayed paramet
 <details>
 <summary>Try both pages · 试一试　Python</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request fields**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Request fields**，按 Esc 返回，核对操作结果是否保留。
+
+限制为十条，切到 Python，回 JavaScript，核对参数后恢复默认。
+
+`Limit to 10` → `Python` → `JavaScript` → `Restore 25`
+
+**UX.md**　`Limit to 10` → `10 documents`　·　Undo / 返回　`Restore 25`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L108)
 
@@ -287,15 +371,19 @@ Keep the request limit outside the language switch. Update the displayed paramet
 
 ## monday.com · 工作状态快速更新
 
-**Update work status inline**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/monday/UX.md)
+**Update work status inline**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/monday/UX.md)
 
-多色状态格直接切换并显示文字，保存失败只还原对应行。
+**User journey · 用户旅程**　A project lead needs to distinguish a locally chosen status from a confirmed update.
+
+**体验目标**　多色状态格直接切换并显示文字，保存失败只还原对应行。
+
+Both images show the result of **Mark ready**. 两版在同一步截图，其他操作见下方试走路径。
 
 Rehearse a failed status save only on Preview. Restore that cell and keep the other owner and status untouched, then allow retry.
 
 **Base example · 基础示例**　`Mark ready` → `Preview · Ready`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/monday-design.png)
 
-**UX.md**　`Simulate save failure` → `Preview unchanged`　·　Undo / 返回　`Retry editing`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/monday-design-ux.png)
+**Same action · 同一步操作**　`Mark ready` → `Preview · Ready`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/monday-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -304,7 +392,13 @@ Rehearse a failed status save only on Preview. Restore that cell and keep the ot
 <details>
 <summary>Try both pages · 试一试　Mark ready</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Release notes**，按 Esc 返回，核对操作结果是否保留。
+
+标记就绪，模拟保存失败，重回编辑，检查另一行状态未变化。
+
+`Mark ready` → `Simulate save failure` → `Retry editing`
+
+**UX.md**　`Simulate save failure` → `Preview unchanged`　·　Undo / 返回　`Retry editing`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L119)
 
@@ -314,15 +408,19 @@ Rehearse a failed status save only on Preview. Restore that cell and keep the ot
 
 ## Notion · 共享文档大纲整理
 
-**Organize a shared outline**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/notion/UX.md)
+**Organize a shared outline**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/notion/UX.md)
 
-文档块聚焦后显示操作，移动时预览层级，撤销保留整棵子树。
+**User journey · 用户旅程**　A document owner nesting a launch plan needs to move its children as one subtree.
+
+**体验目标**　文档块聚焦后显示操作，移动时预览层级，撤销保留整棵子树。
+
+Both images show the result of **Indent launch**. 两版在同一步截图，其他操作见下方试走路径。
 
 Preview the entire subtree before changing indentation. Show the resulting path and keep both child blocks in their original order on undo.
 
 **Base example · 基础示例**　`Indent launch` → `Nested under planning`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/notion-design.png)
 
-**UX.md**　`Preview hierarchy` → `Planning / Launch`　·　Undo / 返回　`Close hierarchy`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/notion-design-ux.png)
+**Same action · 同一步操作**　`Indent launch` → `Nested under planning`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/notion-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -331,7 +429,13 @@ Preview the entire subtree before changing indentation. Show the resulting path 
 <details>
 <summary>Try both pages · 试一试　Indent launch</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Document outline**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Document outline**，按 Esc 返回，核对操作结果是否保留。
+
+先预览层级，缩进发布计划，再撤销，核对子项顺序。
+
+`Preview hierarchy` → `Indent launch` → `Undo indent`
+
+**UX.md**　`Preview hierarchy` → `Planning / Launch`　·　Undo / 返回　`Close hierarchy`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L145)
 
@@ -341,15 +445,19 @@ Preview the entire subtree before changing indentation. Show the resulting path 
 
 ## Resend · 邮件投递追踪
 
-**Trace an email delivery**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/resend/UX.md)
+**Trace an email delivery**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/resend/UX.md)
 
-深色事件流按邮件标识归组，重发前仅列失败收件人。
+**User journey · 用户旅程**　A sender must retry a failed address without sending a duplicate to the successful recipient.
+
+**体验目标**　深色事件流按邮件标识归组，重发前仅列失败收件人。
+
+Both images show the result of **Retry failed recipient**. 两版在同一步截图，其他操作见下方试走路径。
 
 Preview the retry envelope using the message ID. Remove delivered addresses and distinguish a queued attempt from a confirmed delivery.
 
 **Base example · 基础示例**　`Retry failed recipient` → `Attempt 2 queued`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/resend-design.png)
 
-**UX.md**　`Preview retry list` → `1 eligible · b@example.org`　·　Undo / 返回　`Close list`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/resend-design-ux.png)
+**Same action · 同一步操作**　`Retry failed recipient` → `Attempt 2 queued`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/resend-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -358,7 +466,13 @@ Preview the retry envelope using the message ID. Remove delivered addresses and 
 <details>
 <summary>Try both pages · 试一试　Retry failed recipient</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Message details**，按 Esc 返回，核对操作结果是否保留。
+
+先预览重试名单，再重试失败地址，重放后核对成功地址的次数。
+
+`Preview retry list` → `Retry failed recipient` → `Replay delivery`
+
+**UX.md**　`Preview retry list` → `1 eligible · b@example.org`　·　Undo / 返回　`Close list`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L160)
 
@@ -368,15 +482,19 @@ Preview the retry envelope using the message ID. Remove delivered addresses and 
 
 ## SAP · 采购审批
 
-**Approve a purchase request**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/sap/UX.md)
+**Approve a purchase request**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/sap/UX.md)
 
-灰白审批区集中申请人、金额和例外，超出权限时解释限制。
+**User journey · 用户旅程**　A delegated approver needs to determine the authority gap before routing a purchase.
+
+**体验目标**　灰白审批区集中申请人、金额和例外，超出权限时解释限制。
+
+Both images show the result of **Review request**. 两版在同一步截图，其他操作见下方试走路径。
 
 Show the approval gap on the request before opening review. Route the exception to finance and keep requester and amount together.
 
 **Base example · 基础示例**　`Review request` → `Outside your limit`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sap-design.png)
 
-**UX.md**　`Check approval gap` → `$1,620 over limit`　·　Undo / 返回　`Close calculation`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sap-design-ux.png)
+**Same action · 同一步操作**　`Review request` → `Outside your limit`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sap-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -385,7 +503,13 @@ Show the approval gap on the request before opening review. Route the exception 
 <details>
 <summary>Try both pages · 试一试　Review request</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
+
+进入申请，计算超出额度的部分，返回队列前说明由谁处理。
+
+`Review request` → `Check approval gap` → `Close calculation` → `Return to queue`
+
+**UX.md**　`Check approval gap` → `$1,620 over limit`　·　Undo / 返回　`Close calculation`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L179)
 
@@ -395,15 +519,19 @@ Show the approval gap on the request before opening review. Route the exception 
 
 ## Slack · 频道内回复讨论串
 
-**Reply inside a channel thread**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/slack/UX.md)
+**Reply inside a channel thread**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/slack/UX.md)
 
-深紫区标明频道，回复框紧贴原消息，切换讨论串分别保留草稿，转发到频道需明确选择。
+**User journey · 用户旅程**　A contributor drafting two replies must know whether a message will reach the thread or the entire channel.
+
+**体验目标**　深紫区标明频道，回复框紧贴原消息，切换讨论串分别保留草稿，转发到频道需明确选择。
+
+Both images show the result of **Sprint notes**. 两版在同一步截图，其他操作见下方试走路径。
 
 Preview channel sharing for one thread only. Keep each recipient and draft separate, and require a fresh decision after a thread switch.
 
 **Base example · 基础示例**　`Sprint notes` → `Thread 2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/slack-design.png)
 
-**UX.md**　`Preview channel share` → `Evan → #product`　·　Undo / 返回　`Cancel preview`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/slack-design-ux.png)
+**Same action · 同一步操作**　`Sprint notes` → `Thread 2`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/slack-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -412,7 +540,13 @@ Preview channel sharing for one thread only. Keep each recipient and draft separ
 <details>
 <summary>Try both pages · 试一试　Sprint notes</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Channel details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Channel details**，按 Esc 返回，核对操作结果是否保留。
+
+预览第一条的频道分享，换到冲刺讨论，核对收件人，再回到发布计划。
+
+`Preview channel share` → `Sprint notes` → `Launch plan` → `Preview channel share`
+
+**UX.md**　`Preview channel share` → `Evan → #product`　·　Undo / 返回　`Cancel preview`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L194)
 
@@ -422,15 +556,19 @@ Preview channel sharing for one thread only. Keep each recipient and draft separ
 
 ## Todoist · 快速记录待办
 
-**Capture a task quickly**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/todoist/UX.md)
+**Capture a task quickly**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/todoist/UX.md)
 
-暖白底单一红色入口优先记录标题，移除识别出的日期不破坏原文。
+**User journey · 用户旅程**　A writer uses Friday in the title of a recurring report without intending to set a due date.
+
+**体验目标**　暖白底单一红色入口优先记录标题，移除识别出的日期不破坏原文。
+
+Both images show the result of **Remove date**. 两版在同一步截图，其他操作见下方试走路径。
 
 Review the exact typed title and inferred date as separate values. Removing the suggestion should leave the word Friday in the original text.
 
 **Base example · 基础示例**　`Remove date` → `No due date`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/todoist-design.png)
 
-**UX.md**　`Preview task` → `Due · Friday`　·　Undo / 返回　`Edit task`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/todoist-design-ux.png)
+**Same action · 同一步操作**　`Remove date` → `No due date`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/todoist-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -439,7 +577,13 @@ Review the exact typed title and inferred date as separate values. Removing the 
 <details>
 <summary>Try both pages · 试一试　Remove date</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Task details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Task details**，按 Esc 返回，核对操作结果是否保留。
+
+去掉自动日期，预览任务，恢复建议后核对标题中的 Friday 没有丢。
+
+`Remove date` → `Preview task` → `Edit task` → `Restore suggestion`
+
+**UX.md**　`Preview task` → `Due · Friday`　·　Undo / 返回　`Edit task`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L219)
 
@@ -449,15 +593,19 @@ Review the exact typed title and inferred date as separate values. Removing the 
 
 ## Zapier · 自动化步骤验证
 
-**Test an automation step**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/zapier/UX.md)
+**Test an automation step**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/zapier/UX.md)
 
-暖色步骤区展示输入、映射与结果，上游修改后标出待重测的下游步骤。
+**User journey · 用户旅程**　An automation owner changes an input field and needs to know which downstream checks are stale.
+
+**体验目标**　暖色步骤区展示输入、映射与结果，上游修改后标出待重测的下游步骤。
+
+Both images show the result of **Change source field**. 两版在同一步截图，其他操作见下方试走路径。
 
 Follow the source field through the mapping before notifying. Mark stale downstream steps and suspend notification until the new mapping passes.
 
 **Base example · 基础示例**　`Change source field` → `Retest required`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/zapier-design.png)
 
-**UX.md**　`Trace dependencies` → `Email → Map`　·　Undo / 返回　`Hide dependency path`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/zapier-design-ux.png)
+**Same action · 同一步操作**　`Change source field` → `Retest required`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/zapier-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -466,7 +614,13 @@ Follow the source field through the mapping before notifying. Mark stale downstr
 <details>
 <summary>Try both pages · 试一试　Change source field</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Workflow settings**，按 Esc 返回，核对操作结果是否保留。
+
+显示依赖，替换来源字段，找出暂停步骤，恢复测试过的映射。
+
+`Trace dependencies` → `Change source field` → `Restore tested mapping`
+
+**UX.md**　`Trace dependencies` → `Email → Map`　·　Undo / 返回　`Hide dependency path`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L237)
 

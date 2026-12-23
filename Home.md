@@ -8,7 +8,7 @@ Start with a decision someone needs to make. Preserve the visual cues they rely 
 
 [Check a research claim](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) · [Review a rewrite](https://github.com/Billy775326/frontend-md/wiki/Example-claude) · [Triage plans](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) · [Compare batches](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [Confirm a configuration](https://github.com/Billy775326/frontend-md/wiki/Example-apple)
 
-These five compare the same task at the same step. The other 129 examples isolate individual interactions. [Try the controls offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) and decide what you would ask a participant to do.
+All 134 examples compare both versions after the same action. Follow the task path to check which decisions and context survive a change. [Try the controls offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) and decide what you would ask a participant to do.
 
 ### How does UX.md change the monitoring page?
 

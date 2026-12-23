@@ -4,7 +4,15 @@
 
 **Navigate versioned documentation**
 
+**给参与者的任务**　你维护的旧版缺少当前章节。找到旧版最接近的可用说明，再回新版原主题。
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A maintainer reading older documentation needs a valid ancestor when the selected topic is missing.
+
+**体验目标**　白色阅读区固定版本，旧版缺少章节时说明并返回最近父级。
+
+Both images show the result of **Version 1**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,46 @@ Return to v2
 
 Open the nearest shared parent when a version lacks the topic. Keep the requested path so returning to v2 can recover the example. 旧版缺页时查看最近的共有父级，返回新版仍定位到原章节。
 
+**Same action · 同一步操作**　`Version 1` → `Unavailable in v1`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Guide
+Imports
+Topic missing in v1
+Version 2
+Version 1
+Guide / Imports / Scheduled runs
+Unavailable in v1
+This topic was added in v2.
+Return to v2
+Open Imports overview
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitbook-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gitbook/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L61)
+
+[![GitBook · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gitbook-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gitbook-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#gitbook`
+
+Reset before each trial. Keep the steps within a trial together. Open **Related guides** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Related guides**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　切到旧版，打开导入概览，回到主题并恢复新版，核对原路径。
+
+`Version 1` → `Open Imports overview` → `Return to topic` → `Return to v2`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/productivity.js#L39)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Open Imports overview` → `Imports overview · v2`　·　Undo / 返回　`Return to topic`
 
 <details>
@@ -53,29 +101,17 @@ Return to topic
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/gitbook-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/gitbook/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L61)
-
-[![GitBook · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gitbook-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gitbook-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#gitbook`
-
-Choose a version and reset before each action. Open **Related guides** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Related guides**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Keep the documentation version beside the page title. Link to the equivalent section when it exists.
-
-白色阅读区固定版本，旧版缺少章节时说明并返回最近父级。
 
 **Trade-off · 取舍**　Sending every version change to the home page loses the reader's task.
 
 **Check in your project · 项目验收**　Select a version missing the current topic. Explain the gap and offer the nearest parent.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For regional manuals offer the nearest applicable section. Ask if an unavailable topic was mistaken for a loading failure.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/gitbook.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L517) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 

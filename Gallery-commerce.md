@@ -23,21 +23,25 @@ Help people compare compatible options without losing preferences. Recheck avail
 
 保留已选偏好，按兼容条件对比，下单前复核可用性。
 
-Both versions use the same visual reference and fictional records. Select an image for its full size.
+Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
 
-两版使用同一视觉参考和虚构数据。完整流程样板在同一步截图，其余示例展示入口与专属操作结果。点图查看原图。
+两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
 
 ## Airbnb · 住宿候选比较
 
-**Shortlist accommodation**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/airbnb/UX.md)
+**Shortlist accommodation**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/airbnb/UX.md)
 
-圆角房源卡联动地图，返回时保留日期、人数和总价。
+**User journey · 用户旅程**　Two guests comparing a short stay need to match a map pin to the total for their dates.
+
+**体验目标**　圆角房源卡联动地图，返回时保留日期、人数和总价。
+
+Both images show the result of **Map view**. 两版在同一步截图，其他操作见下方试走路径。
 
 Give both listings the same nightly price basis. Keep the stay total, dates and selected pin together when moving to the map.
 
 **Base example · 基础示例**　`Map view` → `Pin 12 selected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airbnb-design.png)
 
-**UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airbnb-design-ux.png)
+**Same action · 同一步操作**　`Map view` → `Pin 12 selected`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airbnb-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -46,7 +50,13 @@ Give both listings the same nightly price basis. Keep the stay total, dates and 
 <details>
 <summary>Try both pages · 试一试　Map view</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Trip details**，按 Esc 返回，核对操作结果是否保留。
+
+展开每晚均价，切地图找 12 号房源，再回列表核对人数与两晚总价。
+
+`Show nightly average` → `Map view` → `Return to list`
+
+**UX.md**　`Show nightly average` → `$140 / night`　·　Undo / 返回　`Totals only`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L1)
 
@@ -56,15 +66,19 @@ Give both listings the same nightly price basis. Keep the stay total, dates and 
 
 ## Meta · 硬件兼容性比较
 
-**Compare device compatibility**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/meta/UX.md)
+**Compare device compatibility**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/meta/UX.md)
 
-产品大图下对齐兼容规格，切换代际后解释配件适用性。
+**User journey · 用户旅程**　A customer with an existing dock needs to check a second-generation device before choosing an accessory.
+
+**体验目标**　产品大图下对齐兼容规格，切换代际后解释配件适用性。
+
+Both images show the result of **Generation 2**. 两版在同一步截图，其他操作见下方试走路径。
 
 Place a connector matrix under the product image. Highlight the selected generation while leaving the alternative visible for comparison.
 
 **Base example · 基础示例**　`Generation 2` → `Adapter required`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/meta-design.png)
 
-**UX.md**　`Compare connectors` → `Studio II · Adapter`　·　Undo / 返回　`Close matrix`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/meta-design-ux.png)
+**Same action · 同一步操作**　`Generation 2` → `Adapter required`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/meta-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -73,7 +87,13 @@ Place a connector matrix under the product image. Highlight the selected generat
 <details>
 <summary>Try both pages · 试一试　Generation 2</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Product guide**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Product guide**，按 Esc 返回，核对操作结果是否保留。
+
+对照接口再切第二代，找出转接需求，切回第一代复核。
+
+`Compare connectors` → `Generation 2` → `Generation 1`
+
+**UX.md**　`Compare connectors` → `Studio II · Adapter`　·　Undo / 返回　`Close matrix`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L19)
 
@@ -83,15 +103,19 @@ Place a connector matrix under the product image. Highlight the selected generat
 
 ## mydealz · 优惠有效性核对
 
-**Check whether an offer still applies**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/mydealz/UX.md)
+**Check whether an offer still applies**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/mydealz/UX.md)
 
-白色信息卡分开展示热度和有效性，过期保留评价并移除兑换入口。
+**User journey · 用户旅程**　A bargain hunter needs to distinguish community interest from a currently usable promotion.
+
+**体验目标**　白色信息卡分开展示热度和有效性，过期保留评价并移除兑换入口。
+
+Both images show the result of **Expire offer**. 两版在同一步截图，其他操作见下方试走路径。
 
 Separate historic votes from current eligibility. Keep the conditions readable after expiry and remove any suggestion of redemption.
 
 **Base example · 基础示例**　`Expire offer` → `Offer ended`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design.png)
 
-**UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design-ux.png)
+**Same action · 同一步操作**　`Expire offer` → `Offer ended`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -100,7 +124,13 @@ Separate historic votes from current eligibility. Keep the conditions readable a
 <details>
 <summary>Try both pages · 试一试　Expire offer</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Offer terms**，按 Esc 返回，核对操作结果是否保留。
+
+先核对会员要求，让优惠过期，再回到有效状态复核可用性。
+
+`Check eligibility` → `Expire offer` → `View active offer`
+
+**UX.md**　`Check eligibility` → `Membership required`　·　Undo / 返回　`Hide eligibility`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L42)
 
@@ -110,15 +140,19 @@ Separate historic votes from current eligibility. Keep the conditions readable a
 
 ## Nike · 鞋款尺码筛选
 
-**Find an available shoe size**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/nike/UX.md)
+**Find an available shoe size**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/nike/UX.md)
 
-中性商品区联动尺码和配色，组合缺货时阻止误加购。
+**User journey · 用户旅程**　A runner committed to EU 42 wants a color change without silently changing shoe size.
+
+**体验目标**　中性商品区联动尺码和配色，组合缺货时阻止误加购。
+
+Both images show the result of **Sunset**. 两版在同一步截图，其他操作见下方试走路径。
 
 Let shoppers pin their size before exploring colors. Show the exact in-stock combination and a direct way back from the unavailable finish.
 
 **Base example · 基础示例**　`Sunset` → `Size 42 unavailable`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nike-design.png)
 
-**UX.md**　`Find EU 42 colors` → `Slate · Available`　·　Undo / 返回　`Hide stock by color`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nike-design-ux.png)
+**Same action · 同一步操作**　`Sunset` → `Size 42 unavailable`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nike-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -127,7 +161,13 @@ Let shoppers pin their size before exploring colors. Show the exact in-stock com
 <details>
 <summary>Try both pages · 试一试　Sunset</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Product details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Product details**，按 Esc 返回，核对操作结果是否保留。
+
+查 42 码库存，换到日落色，找到有货配色并切回。
+
+`Find EU 42 colors` → `Sunset` → `Slate`
+
+**UX.md**　`Find EU 42 colors` → `Slate · Available`　·　Undo / 返回　`Hide stock by color`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L57)
 
@@ -137,15 +177,19 @@ Let shoppers pin their size before exploring colors. Show the exact in-stock com
 
 ## Saint Laurent · 服装细节查看
 
-**Inspect garment details**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/ysl/UX.md)
+**Inspect garment details**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/ysl/UX.md)
 
-方正留白让服装图优先，放大控件避开细节，关闭后保留尺码配色。
+**User journey · 用户旅程**　A shopper wants to inspect the fabric of a saved jacket without losing size or finish.
+
+**体验目标**　方正留白让服装图优先，放大控件避开细节，关闭后保留尺码配色。
+
+Both images show the result of **Inspect weave**. 两版在同一步截图，其他操作见下方试走路径。
 
 Keep a minimal fitting note below the image. Carry color and size into the fabric inspection without covering the weave.
 
 **Base example · 基础示例**　`Inspect weave` → `Linen detail`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design.png)
 
-**UX.md**　`Remember this look` → `Look 08 saved`　·　Undo / 返回　`Forget look`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design-ux.png)
+**Same action · 同一步操作**　`Inspect weave` → `Linen detail`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -154,7 +198,13 @@ Keep a minimal fitting note below the image. Carry color and size into the fabri
 <details>
 <summary>Try both pages · 试一试　Inspect weave</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Garment details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Garment details**，按 Esc 返回，核对操作结果是否保留。
+
+记住当前造型，进入面料细节，回到外套，核对颜色与尺码后取消记录。
+
+`Remember this look` → `Inspect weave` → `Back to jacket` → `Forget look`
+
+**UX.md**　`Remember this look` → `Look 08 saved`　·　Undo / 返回　`Forget look`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L109)
 
@@ -164,15 +214,19 @@ Keep a minimal fitting note below the image. Carry color and size into the fabri
 
 ## Shopify · 店铺主题试装
 
-**Preview a storefront theme**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/shopify/UX.md)
+**Preview a storefront theme**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/shopify/UX.md)
 
-深色画廊选主题，浅色预览验证真实商品长度，试装不改变线上主题。
+**User journey · 用户旅程**　A merchant wants to see a long title on a phone while trying a theme that is still unpublished.
+
+**体验目标**　深色画廊选主题，浅色预览验证真实商品长度，试装不改变线上主题。
+
+Both images show the result of **Try Studio**. 两版在同一步截图，其他操作见下方试走路径。
 
 Test long product names in a phone-width storefront before publishing. Preserve the live theme label outside the constrained preview.
 
 **Base example · 基础示例**　`Try Studio` → `Unpublished draft`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/shopify-design.png)
 
-**UX.md**　`Preview phone` → `Phone · 320 px`　·　Undo / 返回　`Fit storefront`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/shopify-design-ux.png)
+**Same action · 同一步操作**　`Try Studio` → `Unpublished draft`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/shopify-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -181,7 +235,13 @@ Test long product names in a phone-width storefront before publishing. Preserve 
 <details>
 <summary>Try both pages · 试一试　Try Studio</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Store settings**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Store settings**，按 Esc 返回，核对操作结果是否保留。
+
+试装 Studio，切到手机宽度检查长标题，离开预览核对线上主题。
+
+`Try Studio` → `Preview phone` → `Fit storefront` → `Leave preview`
+
+**UX.md**　`Preview phone` → `Phone · 320 px`　·　Undo / 返回　`Fit storefront`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L72)
 
@@ -191,15 +251,19 @@ Test long product names in a phone-width storefront before publishing. Preserve 
 
 ## Starbucks · 自取饮品定制
 
-**Customize a pickup order**　·　[UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/starbucks/UX.md)
+**Customize a pickup order**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/starbucks/UX.md)
 
-暖白分组定制饮品，绿色摘要保留门店与规格，切店只提示失效选项。
+**User journey · 用户旅程**　A commuter changing pickup stores wants to retain the drink details while identifying the unavailable ingredient.
+
+**体验目标**　暖白分组定制饮品，绿色摘要保留门店与规格，切店只提示失效选项。
+
+Both images show the result of **Central station**. 两版在同一步截图，其他操作见下方试走路径。
 
 Summarize the drink separately from store availability. If the milk becomes unavailable, interrupt review while preserving the compatible choices.
 
 **Base example · 基础示例**　`Central station` → `Oat drink unavailable`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/starbucks-design.png)
 
-**UX.md**　`Review drink` → `West end · Grande`　·　Undo / 返回　`Edit drink`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/starbucks-design-ux.png)
+**Same action · 同一步操作**　`Central station` → `Oat drink unavailable`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/starbucks-design-ux.png)
 
 | DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
@@ -208,7 +272,13 @@ Summarize the drink separately from store availability. If the milk becomes unav
 <details>
 <summary>Try both pages · 试一试　Central station</summary>
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Drink details**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Drink details**，按 Esc 返回，核对操作结果是否保留。
+
+打开饮品摘要，更换到车站门店，核对规格与冰量，返回原店。
+
+`Review drink` → `Central station` → `West end`
+
+**UX.md**　`Review drink` → `West end · Grande`　·　Undo / 返回　`Edit drink`
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L90)
 

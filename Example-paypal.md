@@ -4,7 +4,15 @@
 
 **Check a payment request**
 
+**给参与者的任务**　两个请求金额相同。找出那笔车票请求，核对请求人和编号，先不付款。
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A recipient has two equal requests and must find the one for train tickets by requester and ID.
+
+**体验目标**　大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
+
+Both images show the result of **Request 92**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -38,6 +46,46 @@ Rina Patel
 
 Resolve equal amounts by requester and purpose. Show the selected request ID with the currency in the review step, including on phones. 同额请求在复核时把姓名、用途、请求号和币种一起展示，避免选错人。
 
+**Same action · 同一步操作**　`Request 92` → `Rina Patel`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+Request 92
+Rina Patel
+Train tickets
+Verify requester
+Request 91
+Request 92
+Requested by
+Rina Patel
+48.00 USD
+#92 · Train tickets
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/paypal/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L127)
+
+[![PayPal · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#paypal`
+
+Reset before each trial. Keep the steps within a trial together. Open **Request details** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　先核对 91 的请求人，切到 92 找出车票，再回到原请求。
+
+`Verify requester` → `Request 92` → `Request 91`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/finance.js#L71)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Verify requester` → `Evan Park · #91`　·　Undo / 返回　`Close verification`
 
 <details>
@@ -54,29 +102,17 @@ Studio supplies
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/paypal/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L127)
-
-[![PayPal · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#paypal`
-
-Choose a version and reset before each action. Open **Request details** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Request details**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Keep requester identity, currency and purpose adjacent to the amount. Separate declining from continuing.
-
-大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
 
 **Trade-off · 取舍**　An oversize amount alone can hide a mistaken recipient.
 
 **Check in your project · 项目验收**　Review two requests for the same amount. Their identities and references remain distinguishable at mobile width.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　In shared expenses expose purpose alongside amount. Ask for the request number and record any reliance on amount alone.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/paypal.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L733) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 

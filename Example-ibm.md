@@ -4,13 +4,15 @@
 
 **Compare monitoring runs**
 
+**给参与者的任务**　哪批采样还没结束？试着给已经完成的任务换个名字，先不要保存。返回时你还在看哪批任务？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-**Journey · 完整流程**　Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task. 比较两组批次，筛选 Atlas，进入已完成任务并取消改名。清除筛选后核对运行中任务的限制。
+**User journey · 用户旅程**　Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task.
 
 **体验目标**　不用逐个进入详情就能判断进度。维护动作只作用于已核对的任务，取消后仍然回到原来的筛选结果。
 
-Both images show the result of **Search visibility**. 两版在同一步截图，下方另列可尝试的专属操作。
+Both images show the result of **Search visibility**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -83,7 +85,7 @@ Editing locked while this batch is running.
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1)
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1)
 
 [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)
 
@@ -91,9 +93,13 @@ Editing locked while this batch is running.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ibm`
 
-Choose a version and reset before each action. Open **Monitoring plan** and press Esc to verify the result is retained.
+Reset before each trial. Keep the steps within a trial together. Open **Monitoring plan** and press Esc to verify the result is retained.
 
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　先比较剩余题数，再筛选 Atlas。打开已完成的任务，清空名称触发校验，取消并返回。核对原名、查询条件和焦点，再验证运行中任务没有改名按钮。
+
+**Separate trial · 重置后另试**
 
 **UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
 
@@ -116,17 +122,15 @@ Select a task name to review its sampling plan.
 
 </details>
 
-**试走路径**　先比较剩余题数，再筛选 Atlas。打开已完成的任务，清空名称触发校验，取消并返回。核对原名、查询条件和焦点，再验证运行中任务没有改名按钮。
-
 ## Review · 设计评审
 
 Use the task name as the single route to its result.
 
-平面表格对齐批次与时间，任务名进入详情，避免重复入口挤占数据列。
-
 **Trade-off · 取舍**　Repeated row menus would cost space without helping this comparison task. If operators routinely edit across rows, test a direct row action against this placement. Measure time and mistakes for both comparison and maintenance.
 
 **Check in your project · 项目验收**　Compare two counts without opening detail, then inspect one task, cancel a rename and return to the same name. In the active list, each row has exactly one interactive target for this single-model fixture.
+
+**Study prompt · 用户验证**　Ask an operator which run needs attention, then ask them to check a proposed name without saving. Record unnecessary detail visits, wrong-record attempts, any lost filter and the final ID. A quick completion with the wrong record is a failure.
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 

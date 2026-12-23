@@ -4,11 +4,11 @@
 
 从用户要做的判断出发，保留帮助他们定位的视觉线索，决定每一步怎么操作，再检查能否确认结果、从失误中恢复。[设计决策指南](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)说明如何把示例用到自己的业务里。
 
-### 先试五套完整流程
+### 先试五套精选流程
 
 [查证研究范围](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) · [逐条审稿](https://github.com/Billy775326/frontend-md/wiki/Example-claude) · [连续审阅计划](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) · [跨行比较批次](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [复核产品配置](https://github.com/Billy775326/frontend-md/wiki/Example-apple)
 
-五套样板的两版都在同一步截图。其余 129 套聚焦单项交互。可以[下载示例动手操作](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)，再想想怎样请用户验证这些设计假设。
+全部 134 套都在同一步截图。每套都有用户目标、连续操作路径和验证问题。可以[下载示例动手操作](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)，再想想怎样请用户验证这些设计假设。
 
 ### 同一张监测列表，UX.md 改变了什么？
 

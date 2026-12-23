@@ -4,7 +4,15 @@
 
 **Track a mission timeline**
 
+**给参与者的任务**　发射推迟后，北京的提醒应调到几点？保持视频暂停也能找到答案吗？
+
 Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+
+**User journey · 用户旅程**　A viewer following a delayed launch needs to update a local reminder without resuming video.
+
+**体验目标**　黑色影像下保留独立时间线，暂停视频后仍可查看延期状态和时区。
+
+Both images show the result of **Delay 30 min**. 两版在同一步截图，其他操作见下方试走路径。
 
 ## DESIGN.md
 
@@ -37,6 +45,45 @@ View original time
 
 Attach a time conversion to the mission clock independently of video. Propagate schedule changes to both zones together. 在暂停视频时也能查看北京时间，延期后两地时钟同步更新。
 
+**Same action · 同一步操作**　`Delay 30 min` → `14:30 UTC`
+
+<details>
+<summary>Text version after the action · 查看操作结果（文字版）</summary>
+
+~~~text
+14:00 UTC
++30 min
+14:30 UTC
+Polar orbit
+Video paused
+June 14
+14:30 UTC · Delayed
+View original time
+Add Beijing time
+~~~
+
+</details>
+
+[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spacex-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spacex/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L140)
+
+[![SpaceX · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#spacex`
+
+Reset before each trial. Keep the steps within a trial together. Open **Flight plan** and press Esc to verify the result is retained.
+
+每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
+
+**试走路径**　显示北京时间，模拟延后半小时，再查看原时间并核对两个时区。
+
+`Add Beijing time` → `Delay 30 min` → `View original time`
+
+[Journey code · 流程实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/routes/media.js#L85)
+
+**Separate trial · 重置后另试**
+
 **UX.md**　`Add Beijing time` → `22:00`　·　Undo / 返回　`UTC only`
 
 <details>
@@ -54,29 +101,17 @@ June 14 · 22:00 Beijing · UTC+08
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spacex-design-ux.png) · [UX.md · 专属规范](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spacex/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L140)
-
-[![SpaceX · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)
-
-## Try both pages · 动手对照
-
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#spacex`
-
-Choose a version and reset before each action. Open **Flight plan** and press Esc to verify the result is retained.
-
-每次切换版本后先点 **Reset**，再按对应步骤操作。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
-
 ## Review · 设计评审
 
 Give the current milestone a text timeline below the media. Pair countdowns with an absolute time and zone.
-
-黑色影像下保留独立时间线，暂停视频后仍可查看延期状态和时区。
 
 **Trade-off · 取舍**　A video-only status page hides changes when playback is unavailable.
 
 **Check in your project · 项目验收**　Pause media and delay the scheduled event. The new time and status remain readable.
 
-The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
+**Study prompt · 用户验证**　For a broadcast schedule tie reminders to one instant. Ask for the revised local time and verify the player stayed paused.
+
+These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/spacex.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L925) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
