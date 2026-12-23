@@ -1,37 +1,51 @@
-[Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)
 
 # Raycast · 键盘命令启动
 
 **Launch a keyboard command**
 
-深色命令面板聚焦搜索，键盘选择与执行对象一致，危险命令单独确认。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/raycast/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L261) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/developer-tools.js#L102)
 
-Commands sit behind nested menus · 高频命令藏在多级菜单
+## DESIGN.md
 
-![Raycast · Commands sit behind nested menus](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/raycast-before.png)
+**Visual reference · 视觉参考**　Thin dark frames and compact command cards put the query and results in one small area.
 
-## 2. Layout · 界面设计
+The main task comes first. **Command details** follows below. 主任务在上，相关资料在页面下方。
 
-Thin dark frames and compact command cards put the query and results in one small area.
+[![Raycast · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/raycast-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/raycast-design.png)
+
+## DESIGN.md + UX.md
+
+Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+
+[![Raycast · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/raycast-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/raycast-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#raycast`
+
+`Open calendar` → `Calendar opened`
+
+Open **Command details** and press Esc to return. In the UX version, inspect **Calendar** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Command details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Calendar**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Focus search immediately. Show the highlighted action and shortcut together, with a second decision for destructive commands.
 
-![Raycast · Open calendar](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/raycast-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Open calendar` → `Calendar opened`
-
-![Raycast · Calendar opened](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/raycast-ux.png)
-
-## Review · 设计评审
+深色命令面板聚焦搜索，键盘选择与执行对象一致，危险命令单独确认。
 
 **Trade-off · 取舍**　A nested toolbar forces a pointer detour for common commands.
 
 **Check in your project · 项目验收**　Filter, move down twice and press Enter. Only the highlighted command is chosen and Escape returns focus.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/raycast.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/raycast.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
+
+---
+
+[← Nuxt](https://github.com/Billy775326/frontend-md/wiki/Example-nuxt) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools) · [Replit →](https://github.com/Billy775326/frontend-md/wiki/Example-replit)

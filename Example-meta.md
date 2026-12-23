@@ -1,37 +1,51 @@
-[E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)
 
 # Meta · 硬件兼容性比较
 
 **Compare device compatibility**
 
-产品大图下对齐兼容规格，切换代际后解释配件适用性。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/meta/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L789) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L13)
 
-No generation compatibility · 展示设备却未注明适配代际
+## DESIGN.md
 
-![Meta · No generation compatibility](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-before.png)
+**Visual reference · 视觉参考**　Large photographs alternate with white specification tables and feature icons.
 
-## 2. Layout · 界面设计
+The main task comes first. **Product guide** follows below. 主任务在上，相关资料在页面下方。
 
-Large photographs alternate with white specification tables and feature icons.
+[![Meta · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-design.png)
+
+## DESIGN.md + UX.md
+
+Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+
+[![Meta · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#meta`
+
+`Generation 2` → `Adapter required`
+
+Open **Product guide** and press Esc to return. In the UX version, inspect **Dock** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Product guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Dock**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Start from a device family and expose compatibility fields in a shared grid. Keep the selected accessory visible.
 
-![Meta · Generation 2](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Generation 2` → `Adapter required`
-
-![Meta · Adapter required](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/meta-ux.png)
-
-## Review · 设计评审
+产品大图下对齐兼容规格，切换代际后解释配件适用性。
 
 **Trade-off · 取舍**　Photography alone cannot establish connector or generation support.
 
 **Check in your project · 项目验收**　Switch device generation and confirm affected accessories update with a reason.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/meta.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/meta.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
+
+---
+
+[← Airbnb](https://github.com/Billy775326/frontend-md/wiki/Example-airbnb) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce) · [mydealz →](https://github.com/Billy775326/frontend-md/wiki/Example-mydealz)

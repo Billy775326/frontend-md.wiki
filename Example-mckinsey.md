@@ -1,37 +1,51 @@
-[Enterprise & Consulting · 企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Enterprise & Consulting · 企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise)
 
 # McKinsey · 研究图表核验
 
 **Inspect a research exhibit**
 
-轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/mckinsey/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L997) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L17)
 
-Chart omits sample and period · 图表缺少样本与时间范围
+## DESIGN.md
 
-![McKinsey · Chart omits sample and period](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-before.png)
+**Visual reference · 视觉参考**　Light oversized headings and expansive photography introduce long editorial arguments.
 
-## 2. Layout · 界面设计
+The main task comes first. **Methodology** follows below. 主任务在上，相关资料在页面下方。
 
-Light oversized headings and expansive photography introduce long editorial arguments.
+[![McKinsey · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png)
+
+## DESIGN.md + UX.md
+
+Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+
+[![McKinsey · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mckinsey`
+
+`View exhibit data` → `Survey responses`
+
+Open **Methodology** and press Esc to return. In the UX version, inspect **Window** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Methodology**，按 Esc 返回。切到第二版，可在工作区旁核对 **Window**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Pair each exhibit with a numbered reference, method and source. Offer an accessible data view within the article.
 
-![McKinsey · View exhibit data](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`View exhibit data` → `Survey responses`
-
-![McKinsey · Survey responses](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-ux.png)
-
-## Review · 设计评审
+轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
 
 **Trade-off · 取舍**　A standalone slide gallery divorces figures from their assumptions.
 
 **Check in your project · 项目验收**　Open the third exhibit's data view and return to its associated claim with the same period selected.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/enterprise/mckinsey.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/enterprise/mckinsey.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
+
+---
+
+[← Deloitte](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) · [Enterprise & Consulting · 企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) · [Palantir →](https://github.com/Billy775326/frontend-md/wiki/Example-palantir)

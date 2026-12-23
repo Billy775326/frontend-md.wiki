@@ -1,37 +1,51 @@
-[AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # Anthropic · 研究简报审阅
 
 **Review a research brief**
 
-象牙色长文靠粗体引句定位结论，引用跳转后回到原句，避免卡片切断论证。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/anthropic/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L13) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L1)
 
-Evidence detached from the claim · 引用与结论分离
+## DESIGN.md
 
-![Anthropic · Evidence detached from the claim](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-before.png)
+**Visual reference · 视觉参考**　On ivory pages, a bold sans lead flows into serif prose. Small oat tabs keep navigation subordinate to reading.
 
-## 2. Layout · 界面设计
+The main task comes first. **Study notes** follows below. 主任务在上，相关资料在页面下方。
 
-On ivory pages, a bold sans lead flows into serif prose. Small oat tabs keep navigation subordinate to reading.
+[![Anthropic · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design.png)
+
+## DESIGN.md + UX.md
+
+Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+
+[![Anthropic · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#anthropic`
+
+`Evidence [3]` → `Appendix C`
+
+Open **Study notes** and press Esc to return. In the UX version, inspect **Method** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Study notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Method**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Let reviewers jump from a finding to its evidence in the same reading column. Return to the cited sentence.
 
-![Anthropic · Evidence (3)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Evidence [3]` → `Appendix C`
-
-![Anthropic · Appendix C](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-ux.png)
-
-## Review · 设计评审
+象牙色长文靠粗体引句定位结论，引用跳转后回到原句，避免卡片切断论证。
 
 **Trade-off · 取舍**　A tile per finding would separate qualifications from claims.
 
 **Check in your project · 项目验收**　Follow the third citation and return by keyboard. The third claim remains in view.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/anthropic.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/anthropic.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
+
+---
+
+[AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [Character.AI →](https://github.com/Billy775326/frontend-md/wiki/Example-character)

@@ -1,37 +1,51 @@
-[Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure)
 
 # MongoDB · 嵌套文档浏览
 
 **Explore nested documents**
 
-浅色树形区显示字段类型，复制嵌套路径保留数组下标。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/mongodb/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L405) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L107)
 
-Nested values are flattened · 展开后数组下标丢失
+## DESIGN.md
 
-![MongoDB · Nested values are flattened](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-before.png)
+**Visual reference · 视觉参考**　Deep teal and green accents give way to white documentation surfaces for dense text.
 
-## 2. Layout · 界面设计
+The main task comes first. **Collection** follows below. 主任务在上，相关资料在页面下方。
 
-Deep teal and green accents give way to white documentation surfaces for dense text.
+[![MongoDB · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png)
+
+## DESIGN.md + UX.md
+
+Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+
+[![MongoDB · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mongodb`
+
+`Expand item 1` → `items[1].city`
+
+Open **Collection** and press Esc to return. In the UX version, inspect **Key** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Collection**，按 Esc 返回。切到第二版，可在工作区旁核对 **Key**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Show a collapsible field tree with type labels and a copyable path at the current node.
 
-![MongoDB · Expand item 1](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Expand item 1` → `items[1].city`
-
-![MongoDB · items(1).city](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-ux.png)
-
-## Review · 设计评审
+浅色树形区显示字段类型，复制嵌套路径保留数组下标。
 
 **Trade-off · 取舍**　Flattening arrays into columns loses nesting and index context.
 
 **Check in your project · 项目验收**　Open the second array element and copy a child path. Its index survives.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/mongodb.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/mongodb.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
+
+---
+
+[← Mixpanel](https://github.com/Billy775326/frontend-md/wiki/Example-mixpanel) · [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure) · [Netlify →](https://github.com/Billy775326/frontend-md/wiki/Example-netlify)

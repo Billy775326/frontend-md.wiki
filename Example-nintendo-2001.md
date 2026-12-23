@@ -1,37 +1,51 @@
-[Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro)
 
 # Nintendo.com (2001) · 复古媒体库浏览
 
 **Browse a retro media library**
 
-金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/nintendo-2001/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1077) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L14)
 
-Navigation depends on hover · 导航只能悬停触发
+## DESIGN.md
 
-![Nintendo.com (2001) · Navigation depends on hover](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-before.png)
+**Visual reference · 视觉参考**　Beveled periwinkle panels and amber active markers evoke console navigation.
 
-## 2. Layout · 界面设计
+The main task comes first. **Library guide** follows below. 主任务在上，相关资料在页面下方。
 
-Beveled periwinkle panels and amber active markers evoke console navigation.
+[![Nintendo.com (2001) · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png)
+
+## DESIGN.md + UX.md
+
+Enlarge an image, then press Esc. Check that the current options and focus survive the preview. 点开商品图，按 Esc 关闭，核对当前选项和焦点是否保留。
+
+[![Nintendo.com (2001) · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#nintendo-2001`
+
+`Manuals` → `Guide 07`
+
+Open **Library guide** and press Esc to return. In the UX version, inspect **Clips** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Library guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Clips**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Pair the illuminated section with a text label and visible focus. Offer direct links to categories without animation.
 
-![Nintendo.com (2001) · Manuals](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Manuals` → `Guide 07`
-
-![Nintendo.com (2001) · Guide 07](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-ux.png)
-
-## Review · 设计评审
+金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
 
 **Trade-off · 取舍**　A hover-driven animated console makes category changes inaccessible on touch.
 
 **Check in your project · 项目验收**　Enable reduced motion and switch categories by keyboard. The active label and content stay synchronized.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/retro/nintendo-2001.md) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/retro/nintendo-2001.md) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
+
+---
+
+[← Dell (1996)](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) · [Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro)

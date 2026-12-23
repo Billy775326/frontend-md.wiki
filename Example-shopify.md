@@ -1,37 +1,51 @@
-[E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)
 
 # Shopify · 店铺主题试装
 
 **Preview a storefront theme**
 
-深色画廊选主题，浅色预览验证真实商品长度，试装不改变线上主题。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/shopify/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L821) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L65)
 
-Preview and live theme look alike · 试装与线上主题缺少区分
+## DESIGN.md
 
-![Shopify · Preview and live theme look alike](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/shopify-before.png)
+**Visual reference · 视觉参考**　Cinematic dark presentation and light product surfaces offer two distinct viewing contexts.
 
-## 2. Layout · 界面设计
+The main task comes first. **Store settings** follows below. 主任务在上，相关资料在页面下方。
 
-Cinematic dark presentation and light product surfaces offer two distinct viewing contexts.
+[![Shopify · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/shopify-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/shopify-design.png)
+
+## DESIGN.md + UX.md
+
+Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+
+[![Shopify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/shopify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/shopify-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#shopify`
+
+`Try Studio` → `Unpublished draft`
+
+Open **Store settings** and press Esc to return. In the UX version, inspect **Live store** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Store settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Live store**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Separate theme browsing from previewing the merchant's own inventory. Label the live theme and the draft throughout.
 
-![Shopify · Try Studio](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/shopify-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Try Studio` → `Unpublished draft`
-
-![Shopify · Unpublished draft](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/shopify-ux.png)
-
-## Review · 设计评审
+深色画廊选主题，浅色预览验证真实商品长度，试装不改变线上主题。
 
 **Trade-off · 取舍**　A gallery thumbnail cannot reveal how long item names will wrap.
 
 **Check in your project · 项目验收**　Preview a theme with long titles, leave and verify the live storefront selection has not changed.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/shopify.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/shopify.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
+
+---
+
+[← Saint Laurent](https://github.com/Billy775326/frontend-md/wiki/Example-ysl) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce) · [Starbucks →](https://github.com/Billy775326/frontend-md/wiki/Example-starbucks)

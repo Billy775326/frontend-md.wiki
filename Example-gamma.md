@@ -1,37 +1,51 @@
-[Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity)
 
 # Gamma · 演示内容编排
 
 **Reorder presentation sections**
 
-渐变章节配大纲和预览，键盘整体移动章节时保留子页顺序。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/gamma/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L509) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L39)
 
-Thumbnails lack section boundaries · 缩略图没有章节归属
+## DESIGN.md
 
-![Gamma · Thumbnails lack section boundaries](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gamma-before.png)
+**Visual reference · 视觉参考**　A progression of sky gradients and rounded headings reinforces a sequence of sections.
 
-## 2. Layout · 界面设计
+The main task comes first. **Speaker notes** follows below. 主任务在上，相关资料在页面下方。
 
-A progression of sky gradients and rounded headings reinforces a sequence of sections.
+[![Gamma · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gamma-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gamma-design.png)
+
+## DESIGN.md + UX.md
+
+Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+
+[![Gamma · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gamma-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gamma-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#gamma`
+
+`Move section up` → `02 · Market`
+
+Open **Speaker notes** and press Esc to return. In the UX version, inspect **Market** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Speaker notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Market**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Provide an outline next to the slide preview. Move a section together with its child slides using keyboard controls.
 
-![Gamma · Move section up](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gamma-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Move section up` → `02 · Market`
-
-![Gamma · 02 · Market](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/gamma-ux.png)
-
-## Review · 设计评审
+渐变章节配大纲和预览，键盘整体移动章节时保留子页顺序。
 
 **Trade-off · 取舍**　Thumbnail-only dragging makes section boundaries hard to preserve.
 
 **Check in your project · 项目验收**　Move a three-slide section and verify its internal order and selected slide remain intact.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/gamma.md) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/gamma.md) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
+
+---
+
+[← Cal.com](https://github.com/Billy775326/frontend-md/wiki/Example-cal) · [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity) · [GitBook →](https://github.com/Billy775326/frontend-md/wiki/Example-gitbook)

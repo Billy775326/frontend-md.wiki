@@ -4,15 +4,15 @@
 
 从用户要完成的任务出发，决定控件放在哪里、操作后如何反馈、出错后怎样继续。每套方案都配有视觉参考和具体任务。可以直接看图，也可以[下载示例动手操作](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)。
 
-### 表格每一行都要放“编辑”吗？
+### 同一张监测列表，UX.md 改变了什么？
 
-假设你要找出仍在运行的任务。看下面两张图，哪一张能让你直接核对执行进度和时间？
+两版都能查看任务。先找出执行中的任务，再核对采样计划。点图查看原图。
 
-| 每行重复放置操作 | 按列对齐批次和时间 |
+| DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
-| ![任务名和进入任务重复，其他操作挤到了下一行](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-before.png) | ![任务名打开详情，数据列展示进度、状态和时间](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-ui.png) |
+| [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png) | [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png) |
 
-[IBM 示例](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)让任务名直接打开结果。换个场景，入口的位置也会变。[monday.com](https://github.com/Billy775326/frontend-md/wiki/Example-monday) 需要频繁改状态，适合在单元格里操作。[SAP](https://github.com/Billy775326/frontend-md/wiki/Example-sap) 的采购审批则要先让人核对金额和权限。
+第一版把计划放在表格下方。第二版允许按模型筛选，旁边保留监测计划。试着筛选 `Orion`，查看任务，切到计划再返回。检查筛选词和原任务是否保留。[查看 IBM 整页对照](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
 
 ### 从你的任务开始
 
@@ -25,4 +25,4 @@
 | 验证一次完整操作 | [保存失败、重试、移除和恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) |
 | 用到自己的项目 | [写页面方案并交给编程助手](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) |
 
-示例采用模拟数据。左图按常见问题构造，不代表品牌曾经使用的界面。视觉参考的出处和许可见[来源与致谢](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md)。
+示例采用模拟数据。两版都是本项目基于相同视觉参考实现的页面。视觉参考的出处和许可见[来源与致谢](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md)。

@@ -4,6 +4,9 @@
 
 <a name="examples"></a>
 
+<details>
+<summary>Browse 18 examples · 按任务选择示例（18）</summary>
+
 | Example · 示例 | Task · 任务 |
 | --- | --- |
 | [Algolia](https://github.com/Billy775326/frontend-md/wiki/Example-algolia) | Tune search relevance · 搜索相关性调优 |
@@ -25,330 +28,388 @@
 | [Snowflake](https://github.com/Billy775326/frontend-md/wiki/Example-snowflake) | Inspect compute usage · 计算用量核对 |
 | [Supabase](https://github.com/Billy775326/frontend-md/wiki/Example-supabase) | Edit a database row · 数据库单行编辑 |
 
-The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+</details>
+
+Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+
+两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
 
 ## Algolia · 搜索相关性调优
 
 **Tune search relevance**
 
-A single ranking hides movement · 单一排序看不到排名变化
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Algolia · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design.png) | [![Algolia · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Algolia · A single ranking hides movement](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-before.png) | ![Algolia · Boost title](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-ui.png) | ![Algolia · Moved up 2](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Boost title</summary>
 
-**Try · 试一试**　`Boost title` → `Moved up 2`
+`Boost title` → `Moved up 2`
 
-Pin a query above paired rankings. Mark moved results with their old and new ranks.
+Open **Query settings** and press Esc to return. In the UX version, inspect **Search term** alongside your work. Try **Focus** to hide the panel.
 
-深色区固定查询，浅色双列对照排名，调权时保留原基线。
+打开 **Query settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Search term**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-algolia) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-algolia) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L1) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## CircleCI · 偶发测试失败分析
 
 **Review flaky test history**
 
-Only the last result survives · 只显示重试后的结果
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![CircleCI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png) | [![CircleCI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![CircleCI · Only the last result survives](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-before.png) | ![CircleCI · Run again](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-ui.png) | ![CircleCI · Attempt 2 passed](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Run again</summary>
 
-**Try · 试一试**　`Run again` → `Attempt 2 passed`
+`Run again` → `Attempt 2 passed`
 
-Line up attempts by commit and expose the selected failure output below.
+Open **Test context** and press Esc to return. In the UX version, inspect **Suite** alongside your work. Try **Focus** to hide the panel.
 
-浅灰区排列历次结果，深蓝区看日志，重试通过保留失败记录。
+打开 **Test context**，按 Esc 返回。切到第二版，可在工作区旁核对 **Suite**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-circleci) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-circleci) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L17) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## ClickHouse · 查询性能排查
 
 **Inspect query performance**
 
-Metric values lose their keys · 数值与查询标识分离
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![ClickHouse · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design.png) | [![ClickHouse · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![ClickHouse · Metric values lose their keys](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-before.png) | ![ClickHouse · Sort by rows](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-ui.png) | ![ClickHouse · Largest scan first](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Sort by rows</summary>
 
-**Try · 试一试**　`Sort by rows` → `Largest scan first`
+`Sort by rows` → `Largest scan first`
 
-Highlight one selected metric. Align execution time, scanned rows and query ID for comparison.
+Open **Query window** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
 
-亮黄突出当前指标，按扫描量排序后仍用查询标识关联详情。
+打开 **Query window**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-clickhouse) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-clickhouse) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L27) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Composio · 外部工具接入
 
 **Connect an integration**
 
-No account or scope review · 授权前看不到账号与范围
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Composio · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design.png) | [![Composio · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Composio · No account or scope review](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-before.png) | ![Composio · Cancel authorization](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-ui.png) | ![Composio · Disconnected](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Cancel authorization</summary>
 
-**Try · 试一试**　`Cancel authorization` → `Disconnected`
+`Cancel authorization` → `Disconnected`
 
-Show the destination account and requested capabilities before connection. Keep a test action beside the confirmed account.
+Open **Access details** and press Esc to return. In the UX version, inspect **Identity** alongside your work. Try **Focus** to hide the panel.
 
-深色面板先列目标账号与权限，蓝色连接操作取消后保持未连接。
+打开 **Access details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Identity**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-composio) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-composio) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L49) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Databricks · 数据血缘追溯
 
 **Trace a dataset upstream**
 
-Lineage has no path back · 血缘关系没有返回路径
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Databricks · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design.png) | [![Databricks · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Databricks · Lineage has no path back](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-before.png) | ![Databricks · Trace upstream](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-ui.png) | ![Databricks · orders_raw](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Trace upstream</summary>
 
-**Try · 试一试**　`Trace upstream` → `orders_raw`
+`Trace upstream` → `orders_raw`
 
-Keep the selected dataset in a fixed header and let people step through upstream jobs with a path back.
+Open **Data catalogue** and press Esc to return. In the UX version, inspect **Dataset** alongside your work. Try **Focus** to hide the panel.
 
-暖灰分区固定数据集，等宽路径逐层追溯，返回时保留版本。
+打开 **Data catalogue**，按 Esc 返回。切到第二版，可在工作区旁核对 **Dataset**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-databricks) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-databricks) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L62) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## Docker · 容器镜像选择
 
 **Select a container image**
 
-Command ignores platform · 复制命令没有目标架构
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Docker · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design.png) | [![Docker · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Docker · Command ignores platform](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-before.png) | ![Docker · ARM64](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-ui.png) | ![Docker · sha256:1f9d](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-ux.png) |
+<details>
+<summary>Try both pages · 试一试　ARM64</summary>
 
-**Try · 试一试**　`ARM64` → `sha256:1f9d`
+`ARM64` → `sha256:1f9d`
 
-Pair platform and tag selectors with a command preview containing the resolved digest.
+Open **Image details** and press Esc to return. In the UX version, inspect **Tag** alongside your work. Try **Focus** to hide the panel.
 
-深色命令区联动平台和标签，切换架构后核对复制的摘要。
+打开 **Image details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Tag**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-docker) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-docker) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L73) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## HashiCorp · 基础设施变更审核
 
 **Review infrastructure changes**
 
-Counts conceal affected resources · 总数掩盖移除对象
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![HashiCorp · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design.png) | [![HashiCorp · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![HashiCorp · Counts conceal affected resources](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-before.png) | ![HashiCorp · Removals only](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-ui.png) | ![HashiCorp · 1 of 3 changes](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Removals only</summary>
 
-**Try · 试一试**　`Removals only` → `1 of 3 changes`
+`Removals only` → `1 of 3 changes`
 
-Show environment and affected resources above the plan. Use text and symbols for additions and removals.
+Open **Workspace** and press Esc to return. In the UX version, inspect **Region** alongside your work. Try **Focus** to hide the panel.
 
-产品色标识工具，文字区分增减，筛选删除项仍能看到整体变更量。
+打开 **Workspace**，按 Esc 返回。切到第二版，可在工作区旁核对 **Region**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hashicorp) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hashicorp) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L87) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Mixpanel · 漏斗流失分析
 
 **Investigate funnel drop-off**
 
-Percentage without population · 百分比缺少人数与口径
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Mixpanel · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design.png) | [![Mixpanel · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Mixpanel · Percentage without population](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-before.png) | ![Mixpanel · Returning](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-ui.png) | ![Mixpanel · 96 / 120](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Returning</summary>
 
-**Try · 试一试**　`Returning` → `96 / 120`
+`Returning` → `96 / 120`
 
-Put cohort controls over aligned funnel steps. Selecting a drop reveals its denominator and time window.
+Open **Funnel definition** and press Esc to return. In the UX version, inspect **Visits** alongside your work. Try **Focus** to hide the panel.
 
-浅色刻度对齐漏斗步骤，切换人群后同步核对分母与时间窗。
+打开 **Funnel definition**，按 Esc 返回。切到第二版，可在工作区旁核对 **Visits**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mixpanel) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mixpanel) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L95) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## MongoDB · 嵌套文档浏览
 
 **Explore nested documents**
 
-Nested values are flattened · 展开后数组下标丢失
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![MongoDB · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png) | [![MongoDB · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![MongoDB · Nested values are flattened](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-before.png) | ![MongoDB · Expand item 1](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-ui.png) | ![MongoDB · items(1).city](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Expand item 1</summary>
 
-**Try · 试一试**　`Expand item 1` → `items[1].city`
+`Expand item 1` → `items[1].city`
 
-Show a collapsible field tree with type labels and a copyable path at the current node.
+Open **Collection** and press Esc to return. In the UX version, inspect **Key** alongside your work. Try **Focus** to hide the panel.
 
-浅色树形区显示字段类型，复制嵌套路径保留数组下标。
+打开 **Collection**，按 Esc 返回。切到第二版，可在工作区旁核对 **Key**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mongodb) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mongodb) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L107) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Netlify · 站点预览验收
 
 **Review a site preview**
 
-Preview tracks the newest build · 预览被新构建替换
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Netlify · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png) | [![Netlify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Netlify · Preview tracks the newest build](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-before.png) | ![Netlify · Finish newer build](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-ui.png) | ![Netlify · Build 42 ready](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Finish newer build</summary>
 
-**Try · 试一试**　`Finish newer build` → `Build 42 ready`
+`Finish newer build` → `Build 42 ready`
 
-Show a preview and its build status together. Open the selected preview in a separate tab with its version visible.
+Open **Build context** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
 
-白色预览区固定构建版本，出现新构建也不替换正在验收的页面。
+打开 **Build context**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-netlify) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-netlify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L120) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Oracle · 采购单据核对
 
 **Reconcile purchase records**
 
-Values are split across tabs · 不同单据需要来回切换
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Oracle · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design.png) | [![Oracle · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Oracle · Values are split across tabs](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-before.png) | ![Oracle · Inspect mismatch](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-ui.png) | ![Oracle · Receipt R-12](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Inspect mismatch</summary>
 
-**Try · 试一试**　`Inspect mismatch` → `Receipt R-12`
+`Inspect mismatch` → `Receipt R-12`
 
-Align order, receipt and invoice values. Expand a mismatch in place with its source document.
+Open **Source documents** and press Esc to return. In the UX version, inspect **Purchase order** alongside your work. Try **Focus** to hide the panel.
 
-暖灰分层并排核对订单、收货与发票，展开差异仍保留原值。
+打开 **Source documents**，按 Esc 返回。切到第二版，可在工作区旁核对 **Purchase order**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oracle) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oracle) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L133) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## PlanetScale · 数据库分支差异检查
 
 **Compare schema branches**
 
-No direction for a schema change · 缺少源分支和目标分支
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![PlanetScale · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design.png) | [![PlanetScale · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![PlanetScale · No direction for a schema change](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-before.png) | ![PlanetScale · Swap branches](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-ui.png) | ![PlanetScale · DROP COLUMN](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Swap branches</summary>
 
-**Try · 试一试**　`Swap branches` → `DROP COLUMN`
+`Swap branches` → `DROP COLUMN`
 
-Keep source and target pinned above a schema diff. Group changed columns under their table.
+Open **Schema notes** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
 
-等宽差异区固定源和目标，交换分支后对应列的增减方向翻转。
+打开 **Schema notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-planetscale) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-planetscale) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L148) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## PostHog · 会话回放定位
 
 **Link a replay to an event**
 
-An event opens outside playback · 查看事件脱离回放位置
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![PostHog · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design.png) | [![PostHog · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![PostHog · An event opens outside playback](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-before.png) | ![PostHog · Inspect error](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-ui.png) | ![PostHog · 00:42 paused](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Inspect error</summary>
 
-**Try · 试一试**　`Inspect error` → `00:42 paused`
+`Inspect error` → `00:42 paused`
 
-Keep illustration outside the replay. Link timeline markers to an event list with precise times.
+Open **Recording** and press Esc to return. In the UX version, inspect **Device** alongside your work. Try **Focus** to hide the panel.
 
-暖色边栏承载事件说明，定位错误后从原时间继续回放。
+打开 **Recording**，按 Esc 返回。切到第二版，可在工作区旁核对 **Device**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-posthog) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-posthog) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L156) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Prisma · 数据模型关系查看
 
 **Inspect model relations**
 
-Relations hide traversal history · 关联视图不保留上级对象
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Prisma · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design.png) | [![Prisma · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Prisma · Relations hide traversal history](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-before.png) | ![Prisma · Follow manager](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-ui.png) | ![Prisma · manager.manager](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Follow manager</summary>
 
-**Try · 试一试**　`Follow manager` → `manager.manager`
+`Follow manager` → `manager.manager`
 
-Show a selected model with its immediate relations. Follow a relation to the matching field and retain a breadcrumb.
+Open **Model fields** and press Esc to return. In the UX version, inspect **Identifier** alongside your work. Try **Focus** to hide the panel.
 
-白色卡片只展开相邻关系，自引用可逐级返回，避免无限展开。
+打开 **Model fields**，按 Esc 返回。切到第二版，可在工作区旁核对 **Identifier**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-prisma) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-prisma) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L165) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
 
 ## Sanity · 内容发布前预览
 
 **Preview editorial changes**
 
-Preview has no revision label · 预览未标注修订版本
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Sanity · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design.png) | [![Sanity · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Sanity · Preview has no revision label](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-before.png) | ![Sanity · Receive late preview](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-ui.png) | ![Sanity · Older response ignored](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Receive late preview</summary>
 
-**Try · 试一试**　`Receive late preview` → `Older response ignored`
+`Receive late preview` → `Older response ignored`
 
-Pair editable fields with a preview. Mark the revision rendered in the preview and indicate pending changes.
+Open **Document** and press Esc to return. In the UX version, inspect **Language** alongside your work. Try **Focus** to hide the panel.
 
-深色面板标注预览修订，迟到响应不得覆盖新内容。
+打开 **Document**，按 Esc 返回。切到第二版，可在工作区旁核对 **Language**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sanity) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sanity) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L175) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Sentry · 重复异常分诊
 
 **Prioritize recurring errors**
 
-Event count hides user impact · 事件数无法代表受影响人数
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Sentry · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png) | [![Sentry · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Sentry · Event count hides user impact](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-before.png) | ![Sentry · Sort by users](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-ui.png) | ![Sentry · Most users first](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Sort by users</summary>
 
-**Try · 试一试**　`Sort by users` → `Most users first`
+`Sort by users` → `Most users first`
 
-Use emphasis for the active error group. Keep affected users and event counts in separate columns with a sample stack below.
+Open **Tracking window** and press Esc to return. In the UX version, inspect **Period** alongside your work. Try **Focus** to hide the panel.
 
-紫色背景突出当前异常组，事件数和影响人数分列，排序保留堆栈归属。
+打开 **Tracking window**，按 Esc 返回。切到第二版，可在工作区旁核对 **Period**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sentry) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sentry) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L186) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Snowflake · 计算用量核对
 
 **Inspect compute usage**
 
-Usage total hides the spike · 汇总用量掩盖短期峰值
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Snowflake · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design.png) | [![Snowflake · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Snowflake · Usage total hides the spike](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-before.png) | ![Snowflake · Inspect spike](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-ui.png) | ![Snowflake · May 03](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Inspect spike</summary>
 
-**Try · 试一试**　`Inspect spike` → `May 03`
+`Inspect spike` → `May 03`
 
-Align usage intervals with warehouse names. Let a selected interval reveal contributing queries and units.
+Open **Metering** and press Esc to return. In the UX version, inspect **Warehouse** alongside your work. Try **Focus** to hide the panel.
 
-冷灰分区按时间对齐用量，跨日峰值展开时标明日期和时区。
+打开 **Metering**，按 Esc 返回。切到第二版，可在工作区旁核对 **Warehouse**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-snowflake) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-snowflake) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L208) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Supabase · 数据库单行编辑
 
 **Edit a database row**
 
-One save for the entire grid · 整表保存可能误改其他行
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Supabase · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design.png) | [![Supabase · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Supabase · One save for the entire grid](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-before.png) | ![Supabase · Reverse sort](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-ui.png) | ![Supabase · Descending](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Reverse sort</summary>
 
-**Try · 试一试**　`Reverse sort` → `Descending`
+`Reverse sort` → `Descending`
 
-Open a row editor with a pinned primary key and a diff of changed fields. Use one save action for that record.
+Open **Table schema** and press Esc to return. In the UX version, inspect **Primary key** alongside your work. Try **Focus** to hide the panel.
 
-绿色保存只作用于当前主键，表格重新排序不改变编辑对象。
+打开 **Table schema**，按 Esc 返回。切到第二版，可在工作区旁核对 **Primary key**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-supabase) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-supabase) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L216) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

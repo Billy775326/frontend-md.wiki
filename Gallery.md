@@ -2,9 +2,9 @@
 
 # Workflow gallery · 交互对照图库
 
-Choose a category, then a name. Each example shows a fictional problem, a proposed layout and the visible result of one action.
+Compare the two layouts in a category. Expand the instructions for a task, or select a screenshot for the original PNG.
 
-选分类，再点名称直达示例。每组三张图依次展示模拟反例、调整后的界面和一次操作的结果。按交互问题选型可查看上方的问题索引。
+按分类比较 DESIGN.md 和 DESIGN.md + UX.md 两版页面，点图片查看原图。展开「试一试」查看操作步骤，点「大图与验收」连续阅读完整案例。
 
 | Category | 分类 | Examples |
 | --- | --- | --- |
@@ -26,6 +26,10 @@ Choose a category, then a name. Each example shows a fictional problem, a propos
 - [monday.com · Update a status](https://github.com/Billy775326/frontend-md/wiki/Example-monday) — 频繁切换状态，就地修改并允许撤销
 - [SAP · Review a purchase](https://github.com/Billy775326/frontend-md/wiki/Example-sap) — 审批前先核对金额和权限
 
-All examples use simulated data. The first frames illustrate design risks. They do not document earlier product versions or establish usability gains.
+## Sources · 示例从哪里来？
 
-图中数据均为模拟。首图用于说明设计风险，不代表品牌历史界面。实际效果需要用户验证。
+Each page links to an upstream visual reference, the shared page data and the example interaction. Screenshots come from the local demo.
+
+上游 DESIGN.md 提供视觉参考。场景、交互提案和数据由本项目编写，截图来自本地演示。示例没有使用品牌历史截图、真实用户数据或 A/B 测试结果。
+
+[How examples are made · 制作方法](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/README.md)

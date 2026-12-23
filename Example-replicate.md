@@ -1,37 +1,51 @@
-[AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # Replicate · 推理结果复现
 
 **Reproduce an inference result**
 
-代码框绑定图片生成时的参数快照，更改种子后仍能复现旧结果。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/replicate/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L149) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L215)
 
-Live edits obscure saved inputs · 当前输入与生成参数混在一起
+## DESIGN.md
 
-![Replicate · Live edits obscure saved inputs](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-before.png)
+**Visual reference · 视觉参考**　Warm paper, monospaced code wells and square example images make parameters and outputs easy to pair.
 
-## 2. Layout · 界面设计
+The main task comes first. **Run details** follows below. 主任务在上，相关资料在页面下方。
 
-Warm paper, monospaced code wells and square example images make parameters and outputs easy to pair.
+[![Replicate · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design.png)
+
+## DESIGN.md + UX.md
+
+Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+
+[![Replicate · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#replicate`
+
+`Change seed to 92` → `Unsaved seed 92`
+
+Open **Run details** and press Esc to return. In the UX version, inspect **Source** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Run details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Source**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Bind each preview to a frozen input snapshot. Offer a copyable invocation for that snapshot and mark subsequent edits as pending.
 
-![Replicate · Change seed to 92](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Change seed to 92` → `Unsaved seed 92`
-
-![Replicate · Unsaved seed 92](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/replicate-ux.png)
-
-## Review · 设计评审
+代码框绑定图片生成时的参数快照，更改种子后仍能复现旧结果。
 
 **Trade-off · 取舍**　A live code block bound only to current controls can misrepresent an earlier result.
 
 **Check in your project · 项目验收**　Change the seed after generation. Copying the previous run still yields its original seed and version.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/replicate.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/replicate.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
+
+---
+
+[← Perplexity](https://github.com/Billy775326/frontend-md/wiki/Example-perplexity) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [Runway →](https://github.com/Billy775326/frontend-md/wiki/Example-runwayml)

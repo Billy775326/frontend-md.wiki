@@ -1,37 +1,51 @@
-[Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)
 
 # Expo · 测试构建分发
 
 **Distribute a test build**
 
-白底按平台分组，扫码和链接共用当前版本与渠道，切换后同步更新。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/expo/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L213) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/developer-tools.js#L22)
 
-No build or platform identity · 安装入口缺少平台和版本
+## DESIGN.md
 
-![Expo · No build or platform identity](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/expo-before.png)
+**Visual reference · 视觉参考**　Sky-blue gradients introduce a white surface with distinct ecosystem tiles.
 
-## 2. Layout · 界面设计
+The main task comes first. **Release notes** follows below. 主任务在上，相关资料在页面下方。
 
-Sky-blue gradients introduce a white surface with distinct ecosystem tiles.
+[![Expo · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/expo-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/expo-design.png)
+
+## DESIGN.md + UX.md
+
+Check conditions before acting. Show the result beside the same requirements. 先核对操作条件，执行后可回看相同条件。
+
+[![Expo · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/expo-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/expo-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#expo`
+
+`Android` → `Build A-28`
+
+Open **Release notes** and press Esc to return. In the UX version, inspect **Channel** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Release notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Channel**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Group builds by platform, with version and channel beside each install target. Offer a text link alongside any scan code.
 
-![Expo · Android](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/expo-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Android` → `Build A-28`
-
-![Expo · Build A-28](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/expo-ux.png)
-
-## Review · 设计评审
+白底按平台分组，扫码和链接共用当前版本与渠道，切换后同步更新。
 
 **Trade-off · 取舍**　One global install link hides platform differences.
 
 **Check in your project · 项目验收**　Switch platform and confirm both the code and link resolve to the newly labeled build.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/expo.md) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/expo.md) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture)
+
+---
+
+[← Cursor](https://github.com/Billy775326/frontend-md/wiki/Example-cursor) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools) · [GitHub →](https://github.com/Billy775326/frontend-md/wiki/Example-github)

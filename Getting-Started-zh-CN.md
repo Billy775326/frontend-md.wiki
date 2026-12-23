@@ -4,17 +4,15 @@
 
 [下载项目压缩包](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)并解压，用浏览器打开下面的 HTML 文件。两套示例都用模拟数据，可以离线操作。只想看效果也可以直接读下方图解。
 
-### 1. 切换讨论，检查草稿
+### 1. 同一份草稿，两种页面
 
-打开 `examples/gallery/index.html`，搜索 **Slack**。点“优化前”，看看能否判断消息会发到哪里。这一页是静态反例。
+打开 `examples/gallery/index.html`，搜索 **Slack**。在 **DESIGN.md** 版的 **Launch plan** 下把回复改成“核对日期”。点击 **DESIGN.md + UX.md**，再点“整页查看”。点图可查看原图。
 
-点“优化后”，回复框上方标明了接收人。把 **Launch plan** 的草稿改成 `核对日期`，切换到 **Sprint notes**，再回到 **Launch plan**。
-
-| Launch plan | Sprint notes |
+| DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
-| ![第一条讨论的回复框标明接收人为 Evan](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ui.png) | ![切换到 Mina 的讨论后显示另一份草稿](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ux.png) |
+| [![Slack · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png) | [![Slack · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png) |
 
-**检查结果**　Sprint notes 应显示 `Prototype reviewed`，回到 Launch plan 仍能看到“核对日期”。如果两边出现相同的修改，就要检查草稿是否错误地共用了一个变量。点“重置”恢复示例。[查看 Slack 的交互取舍](https://github.com/Billy775326/frontend-md/wiki/Example-slack)。
+**检查结果**　第一版按顺序展示讨论和回复。第二版在宽屏上并排显示频道、讨论和回复。切换到 **Sprint notes** 时应显示 `Prototype reviewed`。返回 **Launch plan**，确认“核对日期”仍在。点 **Focus** 收起频道资料，按 Esc 恢复。[查看完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
 
 ### 2. 模拟一次保存失败
 

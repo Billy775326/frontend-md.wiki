@@ -4,15 +4,15 @@
 
 Use this guide to decide where a control belongs, how it behaves and what to test. Each example pairs a visual reference with a task. You can browse the screenshots here or [try the controls offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started).
 
-### Should every row have an Edit button?
+### How does UX.md change the monitoring page?
 
-An operator needs to spot a running task. Compare the two layouts below. Which one lets you check progress and time without opening a record?
+Both versions open the same records. Find the running task and check the sampling plan. Select an image to open the original PNG.
 
-| Repeated actions | Aligned results |
+| DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
-| ![A duplicate Open link and three other actions fill each row](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-before.png) | ![The task name opens detail, leaving room for status and time](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-ui.png) |
+| [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png) | [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png) |
 
-In the [IBM example](https://github.com/Billy775326/frontend-md/wiki/Example-ibm), the task name opens the result. If the job changes, the control can move. [monday.com](https://github.com/Billy775326/frontend-md/wiki/Example-monday) keeps a frequent status change in the cell. [SAP](https://github.com/Billy775326/frontend-md/wiki/Example-sap) shows the amount and approval limit before a purchase decision.
+The first page collects plan details below the table. The second adds a row filter and places the plan alongside the results. Filter by `Orion`, inspect the task and return from the plan. Check the filter and task selection. [Compare the IBM pages](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
 
 ### Choose a starting point
 
@@ -25,4 +25,4 @@ In the [IBM example](https://github.com/Billy775326/frontend-md/wiki/Example-ibm
 | Check a complete workflow | [Recover a failed save and restore a removed task](https://github.com/Billy775326/frontend-md/wiki/UX) |
 | Apply this to my project | [Write the workflow and brief a coding agent](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) |
 
-The screenshots use simulated data. The first layout illustrates a possible design mistake. The [source notes](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md) explain the visual references and credits.
+The screenshots use simulated data. Both layouts are local implementations of the same visual reference. The [source notes](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md) explain the visual references and credits.

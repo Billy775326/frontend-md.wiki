@@ -1,37 +1,51 @@
-[Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive)
 
 # BMW M · 赛道圈速分析
 
 **Explore a circuit lap**
 
-深色赛道图与分段时间联动，选择区段同步定位视频。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/bmw-m/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1021) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/automotive.js#L14)
 
-Video has no sector markers · 视频缺少分段定位
+## DESIGN.md
 
-![BMW M · Video has no sector markers](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-m-before.png)
+**Visual reference · 视觉参考**　White uppercase type over dark motorsport photography highlights event identity.
 
-## 2. Layout · 界面设计
+The main task comes first. **Session** follows below. 主任务在上，相关资料在页面下方。
 
-White uppercase type over dark motorsport photography highlights event identity.
+[![BMW M · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-m-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-m-design.png)
+
+## DESIGN.md + UX.md
+
+Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+
+[![BMW M · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-m-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-m-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#bmw-m`
+
+`Sector 2` → `00:34 — 01:02`
+
+Open **Session** and press Esc to return. In the UX version, inspect **Circuit** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Session**，按 Esc 返回。切到第二版，可在工作区旁核对 **Circuit**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Keep a track outline beside split times. Selecting a sector seeks the recording and marks the corresponding segment.
 
-![BMW M · Sector 2](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-m-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Sector 2` → `00:34 — 01:02`
-
-![BMW M · 00:34 — 01:02](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/bmw-m-ux.png)
-
-## Review · 设计评审
+深色赛道图与分段时间联动，选择区段同步定位视频。
 
 **Trade-off · 取舍**　A looping highlight reel hides exact sector boundaries.
 
 **Check in your project · 项目验收**　Select sector two by keyboard and verify the timeline, track and split label agree.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw-m.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw-m.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
+
+---
+
+[← BMW](https://github.com/Billy775326/frontend-md/wiki/Example-bmw) · [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) · [Bugatti →](https://github.com/Billy775326/frontend-md/wiki/Example-bugatti)

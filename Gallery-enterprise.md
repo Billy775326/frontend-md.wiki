@@ -4,66 +4,82 @@
 
 <a name="examples"></a>
 
+<details>
+<summary>Browse 3 examples · 按任务选择示例（3）</summary>
+
 | Example · 示例 | Task · 任务 |
 | --- | --- |
 | [Deloitte](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) | Find an industry specialist · 行业顾问匹配 |
 | [McKinsey](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) | Inspect a research exhibit · 研究图表核验 |
 | [Palantir](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) | Investigate an operations exception · 运营异常研判 |
 
-The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+</details>
+
+Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+
+两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
 
 ## Deloitte · 行业顾问匹配
 
 **Find an industry specialist**
 
-Inquiry repeats earlier choices · 咨询表要求重填筛选条件
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Deloitte · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png) | [![Deloitte · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Deloitte · Inquiry repeats earlier choices](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-before.png) | ![Deloitte · Start inquiry](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-ui.png) | ![Deloitte · Inquiry draft](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Start inquiry</summary>
 
-**Try · 试一试**　`Start inquiry` → `Inquiry draft`
+`Start inquiry` → `Inquiry draft`
 
-Narrow by industry, service and region. Keep the chosen practice visible when opening an inquiry form.
+Open **Engagement** and press Esc to return. In the UX version, inspect **Industry** alongside your work. Try **Focus** to hide the panel.
 
-深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
+打开 **Engagement**，按 Esc 返回。切到第二版，可在工作区旁核对 **Industry**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L1) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## McKinsey · 研究图表核验
 
 **Inspect a research exhibit**
 
-Chart omits sample and period · 图表缺少样本与时间范围
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![McKinsey · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png) | [![McKinsey · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![McKinsey · Chart omits sample and period](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-before.png) | ![McKinsey · View exhibit data](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-ui.png) | ![McKinsey · Survey responses](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-ux.png) |
+<details>
+<summary>Try both pages · 试一试　View exhibit data</summary>
 
-**Try · 试一试**　`View exhibit data` → `Survey responses`
+`View exhibit data` → `Survey responses`
 
-Pair each exhibit with a numbered reference, method and source. Offer an accessible data view within the article.
+Open **Methodology** and press Esc to return. In the UX version, inspect **Window** alongside your work. Try **Focus** to hide the panel.
 
-轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
+打开 **Methodology**，按 Esc 返回。切到第二版，可在工作区旁核对 **Window**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L17) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Palantir · 运营异常研判
 
 **Investigate an operations exception**
 
-Equal counters hide the exception · 平铺数值没有指出异常对象
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Palantir · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design.png) | [![Palantir · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Palantir · Equal counters hide the exception](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-before.png) | ![Palantir · Assign to operations](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-ui.png) | ![Palantir · Owner · Operations](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Assign to operations</summary>
 
-**Try · 试一试**　`Assign to operations` → `Owner · Operations`
+`Assign to operations` → `Owner · Operations`
 
-Lead with a concise exception statement and link its evidence to a timeline. Show ownership before reassignment.
+Open **Shipment** and press Esc to return. In the UX version, inspect **Origin** alongside your work. Try **Focus** to hide the panel.
 
-标题直述异常，证据链接到时间线，转交后保留原案例与依据。
+打开 **Shipment**，按 Esc 返回。切到第二版，可在工作区旁核对 **Origin**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L33) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

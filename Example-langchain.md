@@ -1,37 +1,51 @@
-[AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # LangChain · 智能体执行追踪
 
 **Trace an agent run**
 
-深色节点图联动时间线，按调用标识定位重复步骤，保留父级上下文。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/langchain/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L85) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L110)
 
-Identical calls lack trace IDs · 同名调用缺少标识
+## DESIGN.md
 
-![LangChain · Identical calls lack trace IDs](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-before.png)
+**Visual reference · 视觉参考**　An ice-blue graph and timeline stand out on near-black surfaces. Mono labels carry technical identities.
 
-## 2. Layout · 界面设计
+The main task comes first. **Run details** follows below. 主任务在上，相关资料在页面下方。
 
-An ice-blue graph and timeline stand out on near-black surfaces. Mono labels carry technical identities.
+[![LangChain · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design.png)
+
+## DESIGN.md + UX.md
+
+Compare records and inspect the relevant detail together. Keep the selected item when returning. 把对照数据和详情放在同一视野，返回时保留选择。
+
+[![LangChain · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#langchain`
+
+`Search 02` → `span_b2`
+
+Open **Run details** and press Esc to return. In the UX version, inspect **Session** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Run details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Session**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Link graph nodes to timed steps. Selecting one step should reveal its input, output and parent span without replacing the trace.
 
-![LangChain · Search 02](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Search 02` → `span_b2`
-
-![LangChain · span_b2](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/langchain-ux.png)
-
-## Review · 设计评审
+深色节点图联动时间线，按调用标识定位重复步骤，保留父级上下文。
 
 **Trade-off · 取舍**　A graph alone makes repeated calls to the same tool difficult to distinguish.
 
 **Check in your project · 项目验收**　Select the second of three calls with identical names. Graph, time and details all identify the same span.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/langchain.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/langchain.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
+
+---
+
+[← Jobright](https://github.com/Billy775326/frontend-md/wiki/Example-jobright) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [Midjourney →](https://github.com/Billy775326/frontend-md/wiki/Example-midjourney)

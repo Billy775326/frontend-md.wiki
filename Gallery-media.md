@@ -4,6 +4,9 @@
 
 <a name="examples"></a>
 
+<details>
+<summary>Browse 19 examples · 按任务选择示例（19）</summary>
+
 | Example · 示例 | Task · 任务 |
 | --- | --- |
 | [1win](https://github.com/Billy775326/frontend-md/wiki/Example-1win) | Follow a live fixture board · 实时赛程跟踪 |
@@ -26,348 +29,409 @@
 | [Vodafone](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) | Check mobile plan allowances · 通信套餐余量核对 |
 | [WIRED](https://github.com/Billy775326/frontend-md/wiki/Example-wired) | Read a long feature · 长篇专题阅读 |
 
-The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+</details>
+
+Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+
+两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
 
 ## 1win · 实时赛程跟踪
 
 **Follow a live fixture board**
 
-Rotating scores hide the pinned game · 轮播切走正在看的比赛
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![1win · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design.png) | [![1win · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![1win · Rotating scores hide the pinned game](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-before.png) | ![1win · Refresh scores](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-ui.png) | ![1win · Orchard 2](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Refresh scores</summary>
 
-**Try · 试一试**　`Refresh scores` → `Orchard 2`
+`Refresh scores` → `Orchard 2`
 
-For a read-only score board, anchor the chosen match and pair live indicators with text and update time.
+Open **Matchday** and press Esc to return. In the UX version, inspect **Competition** alongside your work. Try **Focus** to hide the panel.
 
-深色密集赛程用文字配状态色，比分刷新后固定当前赛事与焦点。
+打开 **Matchday**，按 Esc 返回。切到第二版，可在工作区旁核对 **Competition**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-1win) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-1win) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L1) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 ## Al Jazeera · 突发事件跟进
 
 **Follow a developing story**
 
-Updates displace the reading position · 新消息挤走正在阅读的段落
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Al Jazeera · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design.png) | [![Al Jazeera · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Al Jazeera · Updates displace the reading position](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-before.png) | ![Al Jazeera · Show 3 updates](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-ui.png) | ![Al Jazeera · 10:45](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Show 3 updates</summary>
 
-**Try · 试一试**　`Show 3 updates` → `10:45`
+`Show 3 updates` → `10:45`
 
-Separate verified updates by timestamp. Offer a new-updates control above the current reading position.
+Open **Background** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
 
-橙色栏目条标出直播更新，阅读旧消息时先提示条数，主动加载后再插入。
+打开 **Background**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L16) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 ## Apple · 产品配置选择
 
 **Compare product configurations**
 
-The gallery hides configuration · 大图遮蔽已选配置
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Apple · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png) | [![Apple · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Apple · The gallery hides configuration](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-before.png) | ![Apple · 512 GB](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-ui.png) | ![Apple · 512 GB selected](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-ux.png) |
+<details>
+<summary>Try both pages · 试一试　512 GB</summary>
 
-**Try · 试一试**　`512 GB` → `512 GB selected`
+`512 GB` → `512 GB selected`
 
-Keep the current configuration in a concise bar. Align only changed specifications when comparing two variants.
+Open **Specifications** and press Esc to return. In the UX version, inspect **Display** alongside your work. Try **Focus** to hide the panel.
 
-交替明暗展台保留悬浮配置摘要，对比时优先显示差异规格。
+打开 **Specifications**，按 Esc 返回。切到第二版，可在工作区旁核对 **Display**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L26) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## DJI · 摄影设备选型
 
 **Match a camera to a shot**
 
-Photos omit capture settings · 样片缺少设备和拍摄参数
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![DJI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png) | [![DJI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![DJI · Photos omit capture settings](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-before.png) | ![DJI · Coast](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-ui.png) | ![DJI · 24 mm](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Coast</summary>
 
-**Try · 试一试**　`Coast` → `24 mm`
+`Coast` → `24 mm`
 
-Pair a sample shot with its capture settings and link to the matching hardware configuration.
+Open **Shoot notes** and press Esc to return. In the UX version, inspect **Summit** alongside your work. Try **Focus** to hide the panel.
 
-方形样片紧邻拍摄参数，切换场景后设备与镜头同步变化。
+打开 **Shoot notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Summit**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dji) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dji) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L38) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Ghost · 邮件简报审稿
 
 **Review a newsletter draft**
 
-Test and full delivery look alike · 测试和正式发送入口容易混淆
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Ghost · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design.png) | [![Ghost · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Ghost · Test and full delivery look alike](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-before.png) | ![Ghost · Send test](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-ui.png) | ![Ghost · Preview sent to editor](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Send test</summary>
 
-**Try · 试一试**　`Send test` → `Preview sent to editor`
+`Send test` → `Preview sent to editor`
 
-Keep the reading column clean. Place audience and test delivery in a separate review strip before sending.
+Open **Publication** and press Esc to return. In the UX version, inspect **Issue** alongside your work. Try **Focus** to hide the panel.
 
-正文与发送区分离，测试投递和全量发送显示不同受众与状态。
+打开 **Publication**，按 Esc 返回。切到第二版，可在工作区旁核对 **Issue**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L46) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## HP · 设备支持查询
 
 **Find support for a device**
 
-Different models share one list · 下载清单未区分机型
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![HP · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design.png) | [![HP · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![HP · Different models share one list](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-before.png) | ![HP · Studio 14](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-ui.png) | ![HP · Driver 14B](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Studio 14</summary>
 
-**Try · 试一试**　`Studio 14` → `Driver 14B`
+`Studio 14` → `Driver 14B`
 
-Accept a model name or identifier, then show the matched product and operating system above relevant resources.
+Open **Installation notes** and press Esc to return. In the UX version, inspect **System** alongside your work. Try **Focus** to hide the panel.
 
-蓝色查询入口先确认设备和系统，切换型号时清除旧下载项。
+打开 **Installation notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **System**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hp) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hp) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L57) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## IBM · 跨行比较监测批次
 
 **Compare monitoring runs**
 
-Duplicate links and competing row actions · 入口重复，低频操作挤占信息列
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png) | [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![IBM · Duplicate links and competing row actions](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-before.png) | ![IBM · Search visibility](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-ui.png) | ![IBM · Task #2](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Search visibility</summary>
 
-**Try · 试一试**　`Search visibility` → `Task #2`
+`Search visibility` → `Task #2`
 
-Use the task name as the single route to its result.
+Open **Monitoring plan** and press Esc to return. In the UX version, inspect **Scope** alongside your work. Try **Focus** to hide the panel.
 
-平面表格对齐批次与时间，任务名进入详情，避免重复入口挤占数据列。
+打开 **Monitoring plan**，按 Esc 返回。切到第二版，可在工作区旁核对 **Scope**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L71) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## NVIDIA · 性能基准对比
 
 **Compare benchmark results**
 
-No setup behind a result · 结果未注明测试配置
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![NVIDIA · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design.png) | [![NVIDIA · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![NVIDIA · No setup behind a result](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-before.png) | ![NVIDIA · Compare 4K](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-ui.png) | ![NVIDIA · Different resolutions](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Compare 4K</summary>
 
-**Try · 试一试**　`Compare 4K` → `Different resolutions`
+`Compare 4K` → `Different resolutions`
 
-Use aligned bars for a selected workload. Keep resolution, precision and test setup beside results.
+Open **Test setup** and press Esc to return. In the UX version, inspect **Workload** alongside your work. Try **Focus** to hide the panel.
 
-黑色标题下用白底对齐性能条，测试条件不同先标差异再比较。
+打开 **Test setup**，按 Esc 返回。切到第二版，可在工作区旁核对 **Workload**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L95) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## Oura · 每日趋势回顾
 
 **Review a daily trend**
 
-Missing readings look continuous · 连续图形隐藏缺测日期
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Oura · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design.png) | [![Oura · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Oura · Missing readings look continuous](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-before.png) | ![Oura · Remove Wednesday](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-ui.png) | ![Oura · Wednesday missing](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Remove Wednesday</summary>
 
-**Try · 试一试**　`Remove Wednesday` → `Wednesday missing`
+`Remove Wednesday` → `Wednesday missing`
 
-Link a short daily summary to its dated trend points. Show missing readings as gaps with an explanation.
+Open **Coverage** and press Esc to return. In the UX version, inspect **Week** alongside your work. Try **Focus** to hide the panel.
 
-大地色摘要联动日期，缺测保留断点并说明原因。
+打开 **Coverage**，按 Esc 返回。切到第二版，可在工作区旁核对 **Week**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L106) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Pinterest · 灵感素材收藏
 
 **Collect visual references**
 
-Hover is the only save path · 收藏只能依靠悬停
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Pinterest · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design.png) | [![Pinterest · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Pinterest · Hover is the only save path](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-before.png) | ![Pinterest · Save to Travel](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-ui.png) | ![Pinterest · Saved to Travel](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Save to Travel</summary>
 
-**Try · 试一试**　`Save to Travel` → `Saved to Travel`
+`Save to Travel` → `Saved to Travel`
 
-Keep a visible Save action with a board chooser. Restore the same item after preview even when nearby images load.
+Open **Board notes** and press Esc to return. In the UX version, inspect **Travel** alongside your work. Try **Focus** to hide the panel.
 
-瀑布流保留可聚焦收藏入口，预览返回按图片标识恢复位置。
+打开 **Board notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Travel**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L128) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
 
 ## PlayStation · 游戏版本内容核对
 
 **Check game edition contents**
 
-Editions lack a feature comparison · 不同版本缺少内容对照
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![PlayStation · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design.png) | [![PlayStation · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![PlayStation · Editions lack a feature comparison](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-before.png) | ![PlayStation · Previous console](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-ui.png) | ![PlayStation · Expansion unavailable](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Previous console</summary>
 
-**Try · 试一试**　`Previous console` → `Expansion unavailable`
+`Previous console` → `Expansion unavailable`
 
-Use one comparison chapter for platform, included content and upgrade conditions. Keep the chosen edition beside the next action.
+Open **Edition guide** and press Esc to return. In the UX version, inspect **Core** alongside your work. Try **Focus** to hide the panel.
 
-明暗章节间集中对齐平台和版本内容，切换平台解释不可用附加项。
+打开 **Edition guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Core**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L140) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## SpaceX · 任务时间线跟踪
 
 **Track a mission timeline**
 
-Status depends on video playback · 时间依赖视频播放
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![SpaceX · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design.png) | [![SpaceX · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![SpaceX · Status depends on video playback](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-before.png) | ![SpaceX · Delay 30 min](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-ui.png) | ![SpaceX · 14:30 UTC](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Delay 30 min</summary>
 
-**Try · 试一试**　`Delay 30 min` → `14:30 UTC`
+`Delay 30 min` → `14:30 UTC`
 
-Give the current milestone a text timeline below the media. Pair countdowns with an absolute time and zone.
+Open **Flight plan** and press Esc to return. In the UX version, inspect **Destination** alongside your work. Try **Focus** to hide the panel.
 
-黑色影像下保留独立时间线，暂停视频后仍可查看延期状态和时区。
+打开 **Flight plan**，按 Esc 返回。切到第二版，可在工作区旁核对 **Destination**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L152) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Spotify · 播放队列排序
 
 **Reorder a playback queue**
 
-Current track mixed with upcoming items · 播放中的曲目混在待播列表里
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Spotify · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png) | [![Spotify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Spotify · Current track mixed with upcoming items](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-before.png) | ![Spotify · Move Echo to next](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-ui.png) | ![Spotify · Next · Echo](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Move Echo to next</summary>
 
-**Try · 试一试**　`Move Echo to next` → `Next · Echo`
+`Move Echo to next` → `Next · Echo`
 
-Keep the current track and transport fixed while reordering upcoming tracks. Offer keyboard move actions.
+Open **Session** and press Esc to return. In the UX version, inspect **Playlist** alongside your work. Try **Focus** to hide the panel.
 
-深色队列固定当前播放栏，调整下一首不打断播放进度。
+打开 **Session**，按 Esc 返回。切到第二版，可在工作区旁核对 **Playlist**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L163) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 ## Suno · 生成歌曲多版本试听
 
 **Compare generated takes**
 
-Independent players obscure the playhead · 各版本进度相互独立
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Suno · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design.png) | [![Suno · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Suno · Independent players obscure the playhead](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-before.png) | ![Suno · Take B](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-ui.png) | ![Suno · Clamped to 00:24](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Take B</summary>
 
-**Try · 试一试**　`Take B` → `Clamped to 00:24`
+`Take B` → `Clamped to 00:24`
 
-Group takes by prompt. Synchronize a single playback position across candidates and keep the chosen take labeled.
+Open **Recording notes** and press Esc to return. In the UX version, inspect **Take A** alongside your work. Try **Focus** to hide the panel.
 
-深色试听区按提示词归组，切换短版本时校正进度并停止旧音频。
+打开 **Recording notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Take A**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-suno) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-suno) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L175) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## The Verge · 科技资讯速览
 
 **Scan a technology news feed**
 
-Every story competes for the lead · 所有资讯都使用头条层级
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![The Verge · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design.png) | [![The Verge · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![The Verge · Every story competes for the lead](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-before.png) | ![The Verge · Refresh lead](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-ui.png) | ![The Verge · New lead](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Refresh lead</summary>
 
-**Try · 试一试**　`Refresh lead` → `New lead`
+`Refresh lead` → `New lead`
 
-Separate the lead story from a compact chronological stream with explicit times and read state.
+Open **More stories** and press Esc to return. In the UX version, inspect **Photography** alongside your work. Try **Focus** to hide the panel.
 
-粗重标题突出头条，时间流紧凑排列，头条更新不打断旧文返回。
+打开 **More stories**，按 Esc 返回。切到第二版，可在工作区旁核对 **Photography**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L186) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Threads · 社交回复链阅读
 
 **Read a reply chain**
 
-Replies lack their parent · 回复被平铺，缺少父帖关系
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Threads · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design.png) | [![Threads · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Threads · Replies lack their parent](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-before.png) | ![Threads · Show earlier replies](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-ui.png) | ![Threads · Nora replied](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Show earlier replies</summary>
 
-**Try · 试一试**　`Show earlier replies` → `Nora replied`
+`Show earlier replies` → `Nora replied`
 
-Show the parent above a focused reply chain. Expand intervening replies on demand and preserve the reading anchor.
+Open **Conversation details** and press Esc to return. In the UX version, inspect **Original post** alongside your work. Try **Focus** to hide the panel.
 
-细线分隔回复，保留父帖，展开上方分支不改变当前阅读锚点。
+打开 **Conversation details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Original post**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-threads) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-threads) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L200) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
 
 ## Uber · 上车点确认
 
 **Confirm a pickup point**
 
-A map pin hides the entrance · 地图定位看不出具体入口
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Uber · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design.png) | [![Uber · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Uber · A map pin hides the entrance](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-before.png) | ![Uber · East entrance](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-ui.png) | ![Uber · Gate E](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-ux.png) |
+<details>
+<summary>Try both pages · 试一试　East entrance</summary>
 
-**Try · 试一试**　`East entrance` → `Gate E`
+`East entrance` → `Gate E`
 
-Keep the pickup label and address visible while the pin moves. Provide a searchable text alternative to dragging.
+Open **Location details** and press Esc to return. In the UX version, inspect **Address** alongside your work. Try **Focus** to hide the panel.
 
-黑白地址栏联动地图与入口，文字选择也能更换上车点。
+打开 **Location details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Address**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L211) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
 
 ## Vodafone · 通信套餐余量核对
 
 **Check mobile plan allowances**
 
-Units and renewal periods are mixed · 不同单位被合并成一个百分比
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Vodafone · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design.png) | [![Vodafone · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Vodafone · Units and renewal periods are mixed](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-before.png) | ![Vodafone · May cycle](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-ui.png) | ![Vodafone · Resets June 1](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-ux.png) |
+<details>
+<summary>Try both pages · 试一试　May cycle</summary>
 
-**Try · 试一试**　`May cycle` → `Resets June 1`
+`May cycle` → `Resets June 1`
 
-Use distinct labeled meters for data, minutes and roaming. Keep the reset date adjacent to each allowance.
+Open **Plan details** and press Esc to return. In the UX version, inspect **Data** alongside your work. Try **Focus** to hide the panel.
 
-白底分列流量、分钟与漫游额度，各自显示单位和重置日期。
+打开 **Plan details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Data**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L223) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## WIRED · 长篇专题阅读
 
 **Read a long feature**
 
-Figure opens away from the paragraph · 图表与引用段落分开
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![WIRED · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design.png) | [![WIRED · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![WIRED · Figure opens away from the paragraph](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-before.png) | ![WIRED · Open exhibit 3](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-ui.png) | ![WIRED · Exhibit 3 · Source values](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Open exhibit 3</summary>
 
-**Try · 试一试**　`Open exhibit 3` → `Exhibit 3 · Source values`
+`Open exhibit 3` → `Exhibit 3 · Source values`
 
-Use a readable body column with section anchors. Place extended captions beside figures with a route back into the argument.
+Open **Reporting notes** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
 
-黑白杂志标题配章节锚点，放大插图后回到引用段落。
+打开 **Reporting notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L235) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

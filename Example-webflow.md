@@ -1,37 +1,51 @@
-[Design & Creative Tools · 设计与创意工具](https://github.com/Billy775326/frontend-md/wiki/Gallery-creative) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Design & Creative Tools · 设计与创意工具](https://github.com/Billy775326/frontend-md/wiki/Gallery-creative)
 
 # Webflow · 站点发布检查
 
 **Check a site before publishing**
 
-深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/webflow/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L669) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L105)
 
-No explanation for a blocked action · 发布受阻却没有修正提示
+## DESIGN.md
 
-![Webflow · No explanation for a blocked action](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-before.png)
+**Visual reference · 视觉参考**　Dark framing contrasts with a white working area and a restrained spectral accent.
 
-## 2. Layout · 界面设计
+The main task comes first. **Release checklist** follows below. 主任务在上，相关资料在页面下方。
 
-Dark framing contrasts with a white working area and a restrained spectral accent.
+[![Webflow · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png)
+
+## DESIGN.md + UX.md
+
+Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+
+[![Webflow · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#webflow`
+
+`Fix missing title` → `2 blockers left`
+
+Open **Release checklist** and press Esc to return. In the UX version, inspect **Media** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Release checklist**，按 Esc 返回。切到第二版，可在工作区旁核对 **Media**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Keep the preview white and group outstanding issues in the surrounding frame. Link each issue to its exact element.
 
-![Webflow · Fix missing title](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Fix missing title` → `2 blockers left`
-
-![Webflow · 2 blockers left](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-ux.png)
-
-## Review · 设计评审
+深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
 
 **Trade-off · 取舍**　One unexplained disabled publish button hides the next useful action.
 
 **Check in your project · 项目验收**　Fix the second of three problems and verify the panel retains the other two and current page.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/webflow.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/webflow.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
+
+---
+
+[← Sketch](https://github.com/Billy775326/frontend-md/wiki/Example-sketch) · [Design & Creative Tools · 设计与创意工具](https://github.com/Billy775326/frontend-md/wiki/Gallery-creative)

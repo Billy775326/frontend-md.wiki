@@ -4,47 +4,60 @@
 
 <a name="examples"></a>
 
+<details>
+<summary>Browse 2 examples · 按任务选择示例（2）</summary>
+
 | Example · 示例 | Task · 任务 |
 | --- | --- |
 | [Dell (1996)](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) | Navigate an archival catalogue · 复古产品目录导航 |
 | [Nintendo.com (2001)](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001) | Browse a retro media library · 复古媒体库浏览 |
 
-The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+</details>
+
+Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+
+两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
 
 ## Dell (1996) · 复古产品目录导航
 
 **Navigate an archival catalogue**
 
-Image-only categories · 仅靠图片识别分类
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Dell (1996) · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design.png) | [![Dell (1996) · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Dell (1996) · Image-only categories](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-before.png) | ![Dell (1996) · Text index](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-ui.png) | ![Dell (1996) · Model D-440](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Text index</summary>
 
-**Try · 试一试**　`Text index` → `Model D-440`
+`Text index` → `Model D-440`
 
-Keep a text index and model identifiers inside the period styling. Stack categories in reading order when space is narrow.
+Open **Ordering guide** and press Esc to return. In the UX version, inspect **Desktop** alongside your work. Try **Focus** to hide the panel.
 
-复古色带配文本目录，关闭图片仍可按型号查找和键盘访问。
+打开 **Ordering guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Desktop**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L1) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
 
 ## Nintendo.com (2001) · 复古媒体库浏览
 
 **Browse a retro media library**
 
-Navigation depends on hover · 导航只能悬停触发
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Nintendo.com (2001) · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png) | [![Nintendo.com (2001) · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Nintendo.com (2001) · Navigation depends on hover](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-before.png) | ![Nintendo.com (2001) · Manuals](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-ui.png) | ![Nintendo.com (2001) · Guide 07](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Manuals</summary>
 
-**Try · 试一试**　`Manuals` → `Guide 07`
+`Manuals` → `Guide 07`
 
-Pair the illuminated section with a text label and visible focus. Offer direct links to categories without animation.
+Open **Library guide** and press Esc to return. In the UX version, inspect **Clips** alongside your work. Try **Focus** to hide the panel.
 
-金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
+打开 **Library guide**，按 Esc 返回。切到第二版，可在工作区旁核对 **Clips**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L14) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

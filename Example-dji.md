@@ -1,37 +1,51 @@
-[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)
 
 # DJI · 摄影设备选型
 
 **Match a camera to a shot**
 
-方形样片紧邻拍摄参数，切换场景后设备与镜头同步变化。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/dji/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L861) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L38)
 
-Photos omit capture settings · 样片缺少设备和拍摄参数
+## DESIGN.md
 
-![DJI · Photos omit capture settings](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-before.png)
+**Visual reference · 视觉参考**　Square photographic tiles with clear gutters separate hardware families while rounded actions invite inspection.
 
-## 2. Layout · 界面设计
+The main task comes first. **Shoot notes** follows below. 主任务在上，相关资料在页面下方。
 
-Square photographic tiles with clear gutters separate hardware families while rounded actions invite inspection.
+[![DJI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png)
+
+## DESIGN.md + UX.md
+
+Keep the working surface visible while inspecting a setting. Zoom in or collapse the inspector for more space. 在工作区旁核对设置，可放大画布或收起检查器，保留编辑状态。
+
+[![DJI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#dji`
+
+`Coast` → `24 mm`
+
+Open **Shoot notes** and press Esc to return. In the UX version, inspect **Summit** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Shoot notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Summit**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Pair a sample shot with its capture settings and link to the matching hardware configuration.
 
-![DJI · Coast](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`Coast` → `24 mm`
-
-![DJI · 24 mm](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-ux.png)
-
-## Review · 设计评审
+方形样片紧邻拍摄参数，切换场景后设备与镜头同步变化。
 
 **Trade-off · 取舍**　A gallery without settings makes visually similar examples hard to reproduce.
 
 **Check in your project · 项目验收**　Switch sample scenes and verify the device, lens and settings follow the selected image.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/dji.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/dji.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
+
+---
+
+[← Apple](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media) · [Ghost →](https://github.com/Billy775326/frontend-md/wiki/Example-ghost)

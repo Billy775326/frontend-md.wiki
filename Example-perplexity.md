@@ -1,37 +1,51 @@
-[AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # Perplexity · 回答引用核验
 
 **Check answer citations**
 
-细分隔线让正文优先，逐条主张绑定来源，收起证据后聚焦原引用。
+Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
 
-## 1. Before · 模拟反例
+[Visual source · 视觉来源](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/perplexity/DESIGN.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L141) · [Interaction · 交互代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L202)
 
-References lack claim anchors · 文末来源没有主张锚点
+## DESIGN.md
 
-![Perplexity · References lack claim anchors](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/perplexity-before.png)
+**Visual reference · 视觉参考**　Teal-black text, subtle translucent dividers and a quiet rail keep the answer in the foreground.
 
-## 2. Layout · 界面设计
+The main task comes first. **Reading list** follows below. 主任务在上，相关资料在页面下方。
 
-Teal-black text, subtle translucent dividers and a quiet rail keep the answer in the foreground.
+[![Perplexity · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/perplexity-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/perplexity-design.png)
+
+## DESIGN.md + UX.md
+
+Change the text size and keep the passage in view while checking references. 切换阅读字号，在正文旁查阅资料，保留阅读位置。
+
+[![Perplexity · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/perplexity-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/perplexity-design-ux.png)
+
+## Try both pages · 动手对照
+
+[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#perplexity`
+
+`[2] Leaf pigments` → `Source 02`
+
+Open **Reading list** and press Esc to return. In the UX version, inspect **Seasons** alongside your work. Try **Focus** to hide the panel.
+
+打开 **Reading list**，按 Esc 返回。切到第二版，可在工作区旁核对 **Seasons**，再点 **Focus** 收起资料区。
+
+## Review · 设计评审
 
 Tie each claim to a numbered source. Open evidence alongside the passage or in a returnable sheet on phones.
 
-![Perplexity · (2) Leaf pigments](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/perplexity-ui.png)
-
-## 3. Interaction · 操作结果
-
-**Try · 试一试**　`[2] Leaf pigments` → `Source 02`
-
-![Perplexity · Source 02](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/perplexity-ux.png)
-
-## Review · 设计评审
+细分隔线让正文优先，逐条主张绑定来源，收起证据后聚焦原引用。
 
 **Trade-off · 取舍**　A bibliography alone forces readers to reconstruct which source supports a claim.
 
 **Check in your project · 项目验收**　Open the second source of a claim and close it. Focus returns to that exact citation.
 
-The first image illustrates a fictional problem. The demo shows one interaction with sample data. 首图为模拟反例。请在自己的项目中另行验证完整验收条件。
+The example demonstrates one interaction. Usability requires separate testing. 以上是设计提案，尚未通过真实用户测试验证效果。
 
-[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/perplexity.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/perplexity.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
+
+---
+
+[← OpenCode AI](https://github.com/Billy775326/frontend-md/wiki/Example-opencode-ai) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [Replicate →](https://github.com/Billy775326/frontend-md/wiki/Example-replicate)

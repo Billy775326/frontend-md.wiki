@@ -4,17 +4,15 @@
 
 [Download the project ZIP](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) and extract it. Open the HTML files below in a browser. Both examples run locally with sample data. You can follow the screenshots here without installing anything.
 
-### 1. Switch conversations in the gallery
+### 1. One draft, two page layouts
 
-Open `examples/gallery/index.html` and search for **Slack**. Choose **Before**. Can you tell which conversation will receive the reply? This view is a static illustration.
+Open `examples/gallery/index.html` and search for **Slack**. Select **DESIGN.md**, replace the draft under **Launch plan** with `Check the date`, then switch to **DESIGN.md + UX.md**. Select **Full page**. Open either image to see it at full size.
 
-Choose **With UX.md**. The composer identifies its recipient. Replace the draft under **Launch plan** with `Check the date`. Select **Sprint notes**, then return to **Launch plan**.
-
-| Launch plan | Sprint notes |
+| DESIGN.md | DESIGN.md + UX.md |
 | --- | --- |
-| ![The first draft belongs to Evan’s thread](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ui.png) | ![Mina’s conversation has its own draft](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ux.png) |
+| [![Slack · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png) | [![Slack · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png) |
 
-**Check** — Sprint notes shows `Prototype reviewed`. Launch plan still has your edit. A message appearing in both conversations would reveal a draft shared across threads. **Reset** returns to the sample. [Read the design decision](https://github.com/Billy775326/frontend-md/wiki/Example-slack).
+**Check** — The first page stacks the discussion and reply. The second places the conversation alongside the channel context on wide screens. **Sprint notes** should show `Prototype reviewed`. Return to **Launch plan** and verify that your edit survives. Use **Focus** to hide the panel and Esc to restore it. [See the walkthrough](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
 
 ### 2. Recover a failed save
 

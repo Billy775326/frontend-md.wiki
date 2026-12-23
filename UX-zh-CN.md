@@ -8,7 +8,7 @@
 
 勾选页面底部的“模拟下一次保存失败”，点击“重命名”，输入 `移动端客服回答复核` 并保存。示例在写入前模拟一次明确失败。编辑框保持打开，错误提示紧邻字段，焦点回到输入框。
 
-![保存失败，重命名输入框保留移动端客服回答复核，并提示再次保存](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry-zh.png)
+[![保存失败，重命名输入框保留移动端客服回答复核，并提示再次保存](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry-zh.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry-zh.png)
 
 **再试一步**　按 Esc，在放弃修改的确认框里选择“取消”。刚刚输入的草稿应该还在。未做修改时退出，无需确认。
 
@@ -16,7 +16,7 @@
 
 再次点击“保存”。核对成功提示和详情区里的编号都是 **#3**，列表和详情都显示新名称。搜索仍匹配两条记录，键盘焦点回到修改后的任务。
 
-![保存成功提示和右侧详情都显示任务 3，左侧筛选列表仍有两条匹配记录](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved-zh.png)
+[![保存成功提示和右侧详情都显示任务 3，左侧筛选列表仍有两条匹配记录](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved-zh.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved-zh.png)
 
 **试试另一种情况**　如果把任务名改成 `客服回答复核`，当前筛选会隐藏这条任务。点击“清除搜索并查看已保存任务”找回它，确认编号仍是 #3。
 
@@ -24,13 +24,13 @@
 
 点击“移至回收站”，核对名称和可恢复期限。先“取消”一次，确认任务没有变化，再次操作并确认移除。
 
-![确认框显示具体任务名，并说明刷新前可以从回收站恢复](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm-zh.png)
+[![确认框显示具体任务名，并说明刷新前可以从回收站恢复](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm-zh.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm-zh.png)
 
 ## 4. 从回收站恢复原记录
 
 打开“回收站”，查看任务并选择“恢复”，再点“返回任务”。切换列表会清空搜索条件。找到修改后的任务，确认保留新名称、原编号 #3 和原有顺序。
 
-![回收站右侧显示原任务编号、重命名后的标题和恢复按钮](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash-zh.png)
+[![回收站右侧显示原任务编号、重命名后的标题和恢复按钮](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash-zh.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash-zh.png)
 
 ## 对应到 UX.md 的验收条件
 

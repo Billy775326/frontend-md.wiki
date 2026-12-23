@@ -4,6 +4,9 @@
 
 <a name="examples"></a>
 
+<details>
+<summary>Browse 13 examples · 按任务选择示例（13）</summary>
+
 | Example · 示例 | Task · 任务 |
 | --- | --- |
 | [Binance](https://github.com/Billy775326/frontend-md/wiki/Example-binance) | Monitor a market watchlist · 行情自选观察 |
@@ -20,240 +23,283 @@
 | [Stripe](https://github.com/Billy775326/frontend-md/wiki/Example-stripe) | Investigate webhook delivery · 事件投递排查 |
 | [Wise](https://github.com/Billy775326/frontend-md/wiki/Example-wise) | Review a transfer quote · 转账报价复核 |
 
-The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+</details>
+
+Both pages use the same visual reference and fictional data. Select a screenshot for its full size or expand the task instructions.
+
+两版使用相同的视觉参考与演示数据。点图查看原图，展开「试一试」查看操作步骤。
 
 ## Binance · 行情自选观察
 
 **Monitor a market watchlist**
 
-Price has no freshness indicator · 行情没有更新时间
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Binance · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/binance-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/binance-design.png) | [![Binance · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/binance-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/binance-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Binance · Price has no freshness indicator](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/binance-before.png) | ![Binance · Pause updates](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/binance-ui.png) | ![Binance · Delayed](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/binance-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Pause updates</summary>
 
-**Try · 试一试**　`Pause updates` → `Delayed`
+`Pause updates` → `Delayed`
 
-Use emphasis for the watched instrument and align timestamps with values. Mark delayed rows explicitly.
+Open **Feed settings** and press Esc to return. In the UX version, inspect **Currency** alongside your work. Try **Focus** to hide the panel.
 
-黑底用黄色定位关注项，数据延迟显示时间，更新不打乱当前行。
+打开 **Feed settings**，按 Esc 返回。切到第二版，可在工作区旁核对 **Currency**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-binance) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-binance) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L1) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
 
 ## Chase · 账户方案比较
 
 **Compare account options**
 
-Repeated calls obscure conditions · 申请按钮掩盖适用条件
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Chase · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-design.png) | [![Chase · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Chase · Repeated calls obscure conditions](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-before.png) | ![Chase · Everyday Plus](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-ui.png) | ![Chase · Plus selected](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/chase-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Everyday Plus</summary>
 
-**Try · 试一试**　`Everyday Plus` → `Plus selected`
+`Everyday Plus` → `Plus selected`
 
-Align conditions across options and place a single application step after selection.
+Open **Account terms** and press Esc to return. In the UX version, inspect **Currency** alongside your work. Try **Focus** to hide the panel.
 
-蓝色用于浏览，绿色申请入口跟随选择，提交前显示对应条件。
+打开 **Account terms**，按 Esc 返回。切到第二版，可在工作区旁核对 **Currency**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-chase) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-chase) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L16) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Coinbase · 资产变动核对
 
 **Review asset activity**
 
-Pending and settled are combined · 待入账金额混入余额
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Coinbase · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/coinbase-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/coinbase-design.png) | [![Coinbase · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/coinbase-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/coinbase-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Coinbase · Pending and settled are combined](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/coinbase-before.png) | ![Coinbase · Complete transfer](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/coinbase-ui.png) | ![Coinbase · Settled balance · 8](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/coinbase-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Complete transfer</summary>
 
-**Try · 试一试**　`Complete transfer` → `Settled balance · 8`
+`Complete transfer` → `Settled balance · 8`
 
-Group activity by asset with unit and timestamp attached to every amount. Open a read-only receipt from the reference.
+Open **Wallet details** and press Esc to return. In the UX version, inspect **Wallet** alongside your work. Try **Focus** to hide the panel.
 
-白底按资产分组，待处理与已完成分开，凭据随同一标识更新。
+打开 **Wallet details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Wallet**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-coinbase) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-coinbase) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L27) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Kraken · 阈值提醒设置
 
 **Set a threshold alert**
 
-Threshold direction is missing · 阈值缺少触发方向
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Kraken · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png) | [![Kraken · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Kraken · Threshold direction is missing](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-before.png) | ![Kraken · Below](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-ui.png) | ![Kraken · falls below](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Below</summary>
 
-**Try · 试一试**　`Below` → `falls below`
+`Below` → `falls below`
 
-Group instrument, direction and threshold into a readable condition. Preview the alert sentence before saving.
+Open **Alert details** and press Esc to return. In the UX version, inspect **Threshold** alongside your work. Try **Focus** to hide the panel.
 
-紫色突出当前条件，保存前用完整语句复核方向和阈值。
+打开 **Alert details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Threshold**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-kraken) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-kraken) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L42) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#user-content-examples)
 
 ## Mastercard · 卡片权益查询
 
 **Find a card benefit**
 
-Eligibility is hidden behind imagery · 权益页面缺少地区条件
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Mastercard · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-design.png) | [![Mastercard · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Mastercard · Eligibility is hidden behind imagery](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-before.png) | ![Mastercard · Region B](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-ui.png) | ![Mastercard · Unavailable in Region B](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mastercard-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Region B</summary>
 
-**Try · 试一试**　`Region B` → `Unavailable in Region B`
+`Region B` → `Unavailable in Region B`
 
-Let readers narrow benefits by region and card type. Keep eligibility and expiry beside the benefit name.
+Open **Trip details** and press Esc to return. In the UX version, inspect **Card** alongside your work. Try **Focus** to hide the panel.
 
-暖色分区突出权益，地区与卡种联动，适用条件和期限就近展示。
+打开 **Trip details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Card**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mastercard) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mastercard) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L53) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
 
 ## Mercury · 待处理发票审核
 
 **Review incoming invoices**
 
-Extracted text has no source beside it · 识别字段无法就近核对原件
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Mercury · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-design.png) | [![Mercury · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Mercury · Extracted text has no source beside it](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-before.png) | ![Mercury · Correct reference](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-ui.png) | ![Mercury · Reference matched](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mercury-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Correct reference</summary>
 
-**Try · 试一试**　`Correct reference` → `Reference matched`
+`Correct reference` → `Reference matched`
 
-Put the invoice beside extracted values, with a link from each field to its source line.
+Open **Invoice notes** and press Esc to return. In the UX version, inspect **Vendor** alongside your work. Try **Focus** to hide the panel.
 
-浅色区并排发票和识别结果，字段定位原文，更正时保留原件。
+打开 **Invoice notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Vendor**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mercury) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mercury) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L67) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## NerdWallet · 费用方案比较
 
 **Compare cost scenarios**
 
-Different periods share one comparison · 费用比较缺少统一周期
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![NerdWallet · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nerdwallet-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nerdwallet-design.png) | [![NerdWallet · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nerdwallet-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nerdwallet-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![NerdWallet · Different periods share one comparison](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nerdwallet-before.png) | ![NerdWallet · 12 months](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nerdwallet-ui.png) | ![NerdWallet · 12-month totals](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nerdwallet-ux.png) |
+<details>
+<summary>Try both pages · 试一试　12 months</summary>
 
-**Try · 试一试**　`12 months` → `12-month totals`
+`12 months` → `12-month totals`
 
-Share one set of assumptions across options and expose the cost breakdown under each total.
+Open **Assumptions** and press Esc to return. In the UX version, inspect **Price** alongside your work. Try **Focus** to hide the panel.
 
-薄荷色分区共享假设，调整周期后统一重算并展示明细。
+打开 **Assumptions**，按 Esc 返回。切到第二版，可在工作区旁核对 **Price**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nerdwallet) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nerdwallet) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L80) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
 
 ## PayPal · 收款请求核对
 
 **Check a payment request**
 
-Equal amounts lack identity · 相同金额缺少请求方
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![PayPal · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design.png) | [![PayPal · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![PayPal · Equal amounts lack identity](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-before.png) | ![PayPal · Request 92](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-ui.png) | ![PayPal · Rina Patel](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Request 92</summary>
 
-**Try · 试一试**　`Request 92` → `Rina Patel`
+`Request 92` → `Rina Patel`
 
-Keep requester identity, currency and purpose adjacent to the amount. Separate declining from continuing.
+Open **Request details** and press Esc to return. In the UX version, inspect **Currency** alongside your work. Try **Focus** to hide the panel.
 
-大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
+打开 **Request details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Currency**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-paypal) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-paypal) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L91) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Ramp · 缺失凭据补交
 
 **Resolve missing receipts**
 
-One uploader for unrelated expenses · 上传区域无法区分费用归属
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Ramp · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-design.png) | [![Ramp · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Ramp · One uploader for unrelated expenses](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-before.png) | ![Ramp · Retry hotel](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-ui.png) | ![Ramp · Hotel receipt attached](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ramp-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Retry hotel</summary>
 
-**Try · 试一试**　`Retry hotel` → `Hotel receipt attached`
+`Retry hotel` → `Hotel receipt attached`
 
-Filter expenses missing evidence and attach a receipt to the selected charge. Show upload progress within that record.
+Open **Trip report** and press Esc to return. In the UX version, inspect **Travel** alongside your work. Try **Focus** to hide the panel.
 
-亮色入口跟随当前费用，上传进度按记录显示，失败单独重试。
+打开 **Trip report**，按 Esc 返回。切到第二版，可在工作区旁核对 **Travel**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ramp) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ramp) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L103) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 ## Revolut · 多账户余额切换
 
 **Switch account balances**
 
-Color alone distinguishes accounts · 账户仅靠颜色区分
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Revolut · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-design.png) | [![Revolut · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Revolut · Color alone distinguishes accounts](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-before.png) | ![Revolut · Travel · EUR](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-ui.png) | ![Revolut · €820.00](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/revolut-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Travel · EUR</summary>
 
-**Try · 试一试**　`Travel · EUR` → `€820.00`
+`Travel · EUR` → `€820.00`
 
-Pair each colored selector with a currency code and account label. Update history and balance as one view.
+Open **Wallet notes** and press Esc to return. In the UX version, inspect **Daily** alongside your work. Try **Focus** to hide the panel.
 
-彩色账户选择器配名称和币种，快速切换时余额与流水保持同一归属。
+打开 **Wallet notes**，按 Esc 返回。切到第二版，可在工作区旁核对 **Daily**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-revolut) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-revolut) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L117) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
 
 ## Square · 明细收据生成
 
 **Issue an itemized receipt**
 
-Preview omits quantities · 收据预览缺少数量
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Square · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/squareup-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/squareup-design.png) | [![Square · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/squareup-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/squareup-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Square · Preview omits quantities](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/squareup-before.png) | ![Square · Add one coffee](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/squareup-ui.png) | ![Square · $11.00](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/squareup-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Add one coffee</summary>
 
-**Try · 试一试**　`Add one coffee` → `$11.00`
+`Add one coffee` → `$11.00`
 
-Keep quantity, adjustments and totals aligned. Offer print and digital delivery after preview.
+Open **Order details** and press Esc to return. In the UX version, inspect **Customer** alongside your work. Try **Focus** to hide the panel.
 
-衬线店名与明细分层，预览后选择打印或电子送达，数量修改同步更新。
+打开 **Order details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Customer**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L131) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
 
 ## Stripe · 事件投递排查
 
 **Investigate webhook delivery**
 
-Event retry includes healthy endpoints · 重试整个事件会重复投递
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Stripe · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design.png) | [![Stripe · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Stripe · Event retry includes healthy endpoints](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-before.png) | ![Stripe · Retry /billing](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-ui.png) | ![Stripe · Billing retry queued](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Retry /billing</summary>
 
-**Try · 试一试**　`Retry /billing` → `Billing retry queued`
+`Retry /billing` → `Billing retry queued`
 
-Group attempts under one event identifier. Show response status and endpoint beside a scoped retry control.
+Open **Event payload** and press Esc to return. In the UX version, inspect **Type** alongside your work. Try **Focus** to hide the panel.
 
-靛色重试入口绑定具体端点，成功目标不重复投递。
+打开 **Event payload**，按 Esc 返回。切到第二版，可在工作区旁核对 **Type**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-stripe) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-stripe) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L146) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#user-content-examples)
 
 ## Wise · 转账报价复核
 
 **Review a transfer quote**
 
-Rate alone hides the amount received · 只显示汇率看不到实收金额
+| DESIGN.md | DESIGN.md + UX.md |
+| --- | --- |
+| [![Wise · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-design.png) | [![Wise · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-design-ux.png) |
 
-| Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
-| --- | --- | --- |
-| ![Wise · Rate alone hides the amount received](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-before.png) | ![Wise · Refresh expired quote](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-ui.png) | ![Wise · €115.20](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wise-ux.png) |
+<details>
+<summary>Try both pages · 试一试　Refresh expired quote</summary>
 
-**Try · 试一试**　`Refresh expired quote` → `€115.20`
+`Refresh expired quote` → `€115.20`
 
-Show sending and receiving amounts together with labeled fees and expiry. Require review of changed terms.
+Open **Quote details** and press Esc to return. In the UX version, inspect **Route** alongside your work. Try **Focus** to hide the panel.
 
-粗体并列两端金额，过期保留输入，更新费用后重新核对。
+打开 **Quote details**，按 Esc 返回。切到第二版，可在工作区旁核对 **Route**，再点 **Focus** 收起资料区。
 
-[Full walkthrough · 查看大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wise) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+</details>
+
+[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wise) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L163) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
 
 [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
