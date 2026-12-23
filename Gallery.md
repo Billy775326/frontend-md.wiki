@@ -1,15 +1,13 @@
+[UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+
 # Workflow gallery · 交互对照图库
 
-Compare an illustrative counterexample with a proposed layout and the outcome of one action. Open any image at full size. These are local simulations. The first image is a reconstruction, not a screenshot of a brand’s earlier product.
+Choose a category, then a name. Each example shows a fictional problem, a proposed layout and the visible result of one action.
 
-每套三张图，依次为模拟反例、调整后的界面和操作结果。点击可放大。反例按任务重建，画面使用合成数据，未对原产品做效果测量。
-
-Choose a category below. To interact, [download and extract the repository](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) and open `examples/gallery/index.html`. Search by name or Chinese task. Reset restores the initial sample.
-
-选择下方分类查看。要动手操作，请[下载并解压仓库](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)，打开 `examples/gallery/index.html`，按名称或中文任务搜索，切换“优化前”和“优化后”，点击示例控件或“查看结果”。
+选分类，再点名称直达示例。每组三张图依次展示模拟反例、调整后的界面和一次操作的结果。按交互问题选型可查看上方的问题索引。
 
 | Category | 分类 | Examples |
-| --- | --- | ---: |
+| --- | --- | --- |
 | [AI & LLM Platforms](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) | [AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) | 23 |
 | [Developer Tools & IDEs](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools) | [开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools) | 18 |
 | [Backend, Database & DevOps](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure) | [后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure) | 18 |
@@ -21,3 +19,13 @@ Choose a category below. To interact, [download and extract the repository](http
 | [Enterprise & Consulting](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) | [企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) | 3 |
 | [Automotive](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) | [汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) | 7 |
 | [Retro Web](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro) | [复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro) | 2 |
+
+## One list, three decisions · 表格里该放什么操作？
+
+- [IBM · Compare runs](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#case-ibm) — 横向比较批次，给状态和时间留出空间
+- [monday.com · Update a status](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-monday) — 频繁切换状态，就地修改并允许撤销
+- [SAP · Review a purchase](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-sap) — 审批前先核对金额和权限
+
+All examples use simulated data. The first frames illustrate design risks. They do not document earlier product versions or establish usability gains.
+
+图中数据均为模拟。首图用于说明设计风险，不代表品牌历史界面。实际效果需要用户验证。

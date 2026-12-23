@@ -2,7 +2,7 @@
 
 # Follow a task through a failed save and recovery
 
-Use the [offline example](https://github.com/Billy775326/frontend-md/wiki). Choose **Linear · Review**, search for **Mobile** and select **Mobile support answers**. Remember its ID, **#3**. Leave the page open throughout. Reloading resets the sample data.
+Use the [offline example](https://github.com/Billy775326/frontend-md/wiki/Getting-Started). Choose **Linear · Review**, search for **Mobile** and select **Mobile support answers**. Remember its ID, **#3**. Leave the page open throughout. Reloading resets the sample data.
 
 ## 1. Preserve the draft
 

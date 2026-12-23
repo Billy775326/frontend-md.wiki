@@ -1,12 +1,37 @@
-[All 134 · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [Offline guide · 本地体验](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/README.md)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Productivity & SaaS · 生产力与 SaaS
 
-Each first frame is a reconstructed counterexample. Click an image to enlarge. 首图是用于说明问题的模拟反例，点击图片可放大。
+<a name="examples"></a>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [Arc](#case-arc) | Publish a product transition letter · 产品迁移公告 |
+| [Basecamp](#case-basecamp) | Collect project check-ins · 项目进度汇报 |
+| [Cal.com](#case-cal) | Reserve a meeting slot · 会议时段预约 |
+| [Gamma](#case-gamma) | Reorder presentation sections · 演示内容编排 |
+| [GitBook](#case-gitbook) | Navigate versioned documentation · 版本化文档查阅 |
+| [Intercom](#case-intercom) | Hand a case to support · 客服会话转接 |
+| [Linear](#case-linear-app) | Review successive monitoring plans · 连续审阅监测计划 |
+| [Loom](#case-loom) | Comment on a recording · 录屏时间点评论 |
+| [Mintlify](#case-mintlify) | Try an API example · 接口文档试用 |
+| [monday.com](#case-monday) | Update work status inline · 工作状态快速更新 |
+| [Notion](#case-notion) | Organize a shared outline · 共享文档大纲整理 |
+| [Resend](#case-resend) | Trace an email delivery · 邮件投递追踪 |
+| [SAP](#case-sap) | Approve a purchase request · 采购审批 |
+| [Slack](#case-slack) | Reply inside a channel thread · 频道内回复讨论串 |
+| [Todoist](#case-todoist) | Capture a task quickly · 快速记录待办 |
+| [Zapier](#case-zapier) | Test an automation step · 自动化步骤验证 |
+
+The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+
+<a name="case-arc"></a>
 
 ## Arc · 产品迁移公告
 
-[Publish a product transition letter](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/arc.md) · Deadlines hidden in a carousel · 迁移期限藏在轮播中
+**Publish a product transition letter**
+
+Deadlines hidden in a carousel · 迁移期限藏在轮播中
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -14,11 +39,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Jump to June` → `June 30`
 
+Place dated milestones in the reading path and a migration link beside the relevant deadline.
+
 署名信配时间轴，迁移入口紧邻生效日期，窄屏可直接定位。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/arc.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-basecamp"></a>
 
 ## Basecamp · 项目进度汇报
 
-[Collect project check-ins](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/basecamp.md) · The unanswered date is unclear · 汇报总数无法定位未答日期
+**Collect project check-ins**
+
+The unanswered date is unclear · 汇报总数无法定位未答日期
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -26,11 +59,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Reply to May 1` → `May 1 · Answered`
 
+Group reports by question and date. Highlight unanswered items and offer a reply in context.
+
 彩纸式分组按日期归档，黄色标记待答问题，补答旧问题不影响本期。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/basecamp.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+<a name="case-cal"></a>
 
 ## Cal.com · 会议时段预约
 
-[Reserve a meeting slot](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/cal.md) · Time without date or zone · 预约时刻缺少日期和时区
+**Reserve a meeting slot**
+
+Time without date or zone · 预约时刻缺少日期和时区
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -38,11 +79,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Tokyo` → `May 06`
 
+Keep date and time zone beside available slots. Confirm the full local date before booking.
+
 白底时段旁显示时区，跨日切换后确认页保留同一时刻。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/cal.md) · [13. Localization](https://github.com/Billy775326/frontend-md/blob/main/UX.md#13-localization) · [↑ Index · 目录](#examples)
+
+<a name="case-gamma"></a>
 
 ## Gamma · 演示内容编排
 
-[Reorder presentation sections](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/gamma.md) · Thumbnails lack section boundaries · 缩略图没有章节归属
+**Reorder presentation sections**
+
+Thumbnails lack section boundaries · 缩略图没有章节归属
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -50,11 +99,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Move section up` → `02 · Market`
 
+Provide an outline next to the slide preview. Move a section together with its child slides using keyboard controls.
+
 渐变章节配大纲和预览，键盘整体移动章节时保留子页顺序。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/gamma.md) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#examples)
+
+<a name="case-gitbook"></a>
 
 ## GitBook · 版本化文档查阅
 
-[Navigate versioned documentation](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/gitbook.md) · Version change loses the topic · 切换版本后丢失章节
+**Navigate versioned documentation**
+
+Version change loses the topic · 切换版本后丢失章节
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -62,11 +119,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Version 1` → `Unavailable in v1`
 
+Keep the documentation version beside the page title. Link to the equivalent section when it exists.
+
 白色阅读区固定版本，旧版缺少章节时说明并返回最近父级。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/gitbook.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-intercom"></a>
 
 ## Intercom · 客服会话转接
 
-[Hand a case to support](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/intercom.md) · Handoff hides what gets shared · 转接前看不到共享范围
+**Hand a case to support**
+
+Handoff hides what gets shared · 转接前看不到共享范围
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -74,11 +139,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Cancel transfer` → `Transfer canceled`
 
+Keep the transcript beside a short handoff summary. Show recipient and included messages before transfer.
+
 暖白对话区旁预览接收方与转交摘要，取消时分别保留内外草稿。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/intercom.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-linear-app"></a>
 
 ## Linear · 连续审阅监测计划
 
-[Review successive monitoring plans](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/linear.app.md) · Reading requires reopening detail · 逐条打开详情打断连续审阅
+**Review successive monitoring plans**
+
+Reading requires reopening detail · 逐条打开详情打断连续审阅
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -86,11 +159,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Mobile support answers` → `#3 · Complete`
 
+Keep the selected plan beside a compact task list.
+
 深灰列表配常驻详情，连续审阅时切换选中项，过滤后同步更新计划。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/linear.app.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-loom"></a>
 
 ## Loom · 录屏时间点评论
 
-[Comment on a recording](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/loom.md) · Comment has no playback anchor · 评论缺少播放时间锚点
+**Comment on a recording**
+
+Comment has no playback anchor · 评论缺少播放时间锚点
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -98,11 +179,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Seek to 01:10` → `Player · 01:10`
 
+Anchor comments to playback time. Pause when drafting and offer a link back to the exact frame.
+
 蓝色操作贴近视频，评论绑定起草时刻，拖动进度后时间锚点不漂移。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/loom.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-mintlify"></a>
 
 ## Mintlify · 接口文档试用
 
-[Try an API example](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/mintlify.md) · Playground loses custom parameters · 切换示例丢失自定义参数
+**Try an API example**
+
+Playground loses custom parameters · 切换示例丢失自定义参数
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -110,11 +199,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Python` → `client.list`
 
+Keep parameter definitions beside an editable example and response. Preserve inputs when changing code languages.
+
 密集文档并列参数与示例，切换语言时保留已填参数。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/mintlify.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-monday"></a>
 
 ## monday.com · 工作状态快速更新
 
-[Update work status inline](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/monday.md) · A routine update opens a full form · 高频状态更新需要打开整张表单
+**Update work status inline**
+
+A routine update opens a full form · 高频状态更新需要打开整张表单
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -122,11 +219,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Mark ready` → `Preview · Ready`
 
+Put a labeled status picker directly in the status cell. Announce the result and restore the old value on rejection.
+
 多色状态格直接切换并显示文字，保存失败只还原对应行。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/monday.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
+
+<a name="case-notion"></a>
 
 ## Notion · 共享文档大纲整理
 
-[Organize a shared outline](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/notion.md) · Every block carries a toolbar · 每个段落都重复工具栏
+**Organize a shared outline**
+
+Every block carries a toolbar · 每个段落都重复工具栏
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -134,11 +239,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Indent launch` → `Nested under planning`
 
+Keep editing actions local to the focused block. Show indentation and a destination preview for moves.
+
 文档块聚焦后显示操作，移动时预览层级，撤销保留整棵子树。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/notion.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
+
+<a name="case-resend"></a>
 
 ## Resend · 邮件投递追踪
 
-[Trace an email delivery](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/resend.md) · Resend includes delivered mail · 失败重发包含成功收件人
+**Trace an email delivery**
+
+Resend includes delivered mail · 失败重发包含成功收件人
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -146,11 +259,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Retry failed recipient` → `Attempt 2 queued`
 
+Show an ordered event trail under the message ID. Put a deliberate resend decision beside the recipient list.
+
 深色事件流按邮件标识归组，重发前仅列失败收件人。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/resend.md) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#examples)
+
+<a name="case-sap"></a>
 
 ## SAP · 采购审批
 
-[Approve a purchase request](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/sap.md) · Approval precedes context · 未见金额和权限就能点审批
+**Approve a purchase request**
+
+Approval precedes context · 未见金额和权限就能点审批
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -158,11 +279,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Review request` → `Outside your limit`
 
+Keep requester, amount and exceptions together. Enable the approval step only for an eligible reviewer.
+
 灰白审批区集中申请人、金额和例外，超出权限时解释限制。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/sap.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-slack"></a>
 
 ## Slack · 频道内回复讨论串
 
-[Reply inside a channel thread](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/slack.md) · Reply destination is ambiguous · 回复框未标明接收范围
+**Reply inside a channel thread**
+
+Reply destination is ambiguous · 回复框未标明接收范围
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -170,11 +299,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Sprint notes` → `Thread 2`
 
+Keep the parent message above the thread composer. Separate replying in the thread from explicitly sharing a reply to the channel.
+
 深紫区标明频道，回复框紧贴原消息，切换讨论串分别保留草稿，转发到频道需明确选择。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/slack.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-todoist"></a>
 
 ## Todoist · 快速记录待办
 
-[Capture a task quickly](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/todoist.md) · Metadata blocks quick capture · 填写附加信息打断记录
+**Capture a task quickly**
+
+Metadata blocks quick capture · 填写附加信息打断记录
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -182,11 +319,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Remove date` → `No due date`
 
+Focus the task name first. Offer date and project as optional chips, with a preview of interpreted dates.
+
 暖白底单一红色入口优先记录标题，移除识别出的日期不破坏原文。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/todoist.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
+
+<a name="case-zapier"></a>
 
 ## Zapier · 自动化步骤验证
 
-[Test an automation step](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/zapier.md) · No way to test a single step · 运行全部无法隔离单步影响
+**Test an automation step**
+
+No way to test a single step · 运行全部无法隔离单步影响
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -194,6 +339,10 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Change source field` → `Retest required`
 
+Show a sample input, mapping and test result in the selected step. Mark dependent previews stale after upstream edits.
+
 暖色步骤区展示输入、映射与结果，上游修改后标出待重测的下游步骤。
 
-[Back to all categories · 返回分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/zapier.md) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#examples)
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

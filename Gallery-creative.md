@@ -1,12 +1,29 @@
-[All 134 · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [Offline guide · 本地体验](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/README.md)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Design & Creative Tools · 设计与创意工具
 
-Each first frame is a reconstructed counterexample. Click an image to enlarge. 首图是用于说明问题的模拟反例，点击图片可放大。
+<a name="examples"></a>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [Airtable](#case-airtable) | Switch record views · 记录视图切换 |
+| [Clay](#case-clay) | Preview data enrichment · 数据补全预览 |
+| [Dribbble](#case-dribbble) | Shortlist design work · 设计作品初选 |
+| [Figma](#case-figma) | Review spatial annotations · 设计稿批注审阅 |
+| [Framer](#case-framer) | Preview layout at different widths · 页面断点预览 |
+| [Miro](#case-miro) | Facilitate a board vote · 白板投票主持 |
+| [Sketch](#case-sketch) | Compare symbol overrides · 组件覆盖值比较 |
+| [Webflow](#case-webflow) | Check a site before publishing · 站点发布检查 |
+
+The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+
+<a name="case-airtable"></a>
 
 ## Airtable · 记录视图切换
 
-[Switch record views](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/airtable.md) · View copies hide record identity · 各视图副本缺少统一记录标识
+**Switch record views**
+
+View copies hide record identity · 各视图副本缺少统一记录标识
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -14,11 +31,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Gallery` → `Gallery view`
 
+Use colored view selectors above a quiet grid. Keep one selected record when switching to a gallery.
+
 色块区分视图，表格和画廊共享记录，切换后保留修改与选中项。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/airtable.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-clay"></a>
 
 ## Clay · 数据补全预览
 
-[Preview data enrichment](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/clay.md) · Conflicting data gets overwritten · 冲突字段只能批量覆盖
+**Preview data enrichment**
+
+Conflicting data gets overwritten · 冲突字段只能批量覆盖
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -26,11 +51,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Keep original city` → `City preserved`
 
+Give each provider a distinct source card. Show proposed additions beside original values before applying them.
+
 彩色卡标记来源，原值与候选并排，只拒绝冲突字段。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/clay.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-dribbble"></a>
 
 ## Dribbble · 设计作品初选
 
-[Shortlist design work](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/dribbble.md) · Contact actions overwhelm the work · 联系表单挤占作品空间
+**Shortlist design work**
+
+Contact actions overwhelm the work · 联系表单挤占作品空间
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -38,11 +71,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Save Orbit` → `2 saved`
 
+Put a save toggle beside each work and reveal creator details on inspection. Preserve gallery position.
+
 白底画廊保留收藏入口，查看作者后回到原作品与选择。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/dribbble.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
+
+<a name="case-figma"></a>
 
 ## Figma · 设计稿批注审阅
 
-[Review spatial annotations](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/figma.md) · Detached comments have no anchor · 评论没有关联画布元素
+**Review spatial annotations**
+
+Detached comments have no anchor · 评论没有关联画布元素
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -50,11 +91,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Zoom to pin 3` → `200% · Heading`
 
+Anchor numbered comments to the selected element. Synchronize a side thread with the canvas marker.
+
 黑白框架突出彩色画布，批注绑定元素，缩放后仍能定位。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/figma.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-framer"></a>
 
 ## Framer · 页面断点预览
 
-[Preview layout at different widths](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/framer.md) · Only device presets are available · 只能选择预设设备
+**Preview layout at different widths**
+
+Only device presets are available · 只能选择预设设备
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -62,11 +111,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Set 624 px` → `624 px · Custom`
 
+Put width handles outside the artboard and pair them with an editable pixel value. Keep the active section centered.
+
 黑色画板外放宽度控制，可直接输入非预设宽度并核对标尺。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/framer.md) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#examples)
+
+<a name="case-miro"></a>
 
 ## Miro · 白板投票主持
 
-[Facilitate a board vote](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/miro.md) · Voting list loses board positions · 投票列表缺少白板位置
+**Facilitate a board vote**
+
+Voting list loses board positions · 投票列表缺少白板位置
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -74,11 +131,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Move idea B` → `now in slot 1`
 
+Pin a session strip with time and remaining votes. Put vote controls on eligible objects with keyboard alternatives.
+
 亮黄会话栏显示余票，投票绑定白板对象，移动后票数不变。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/miro.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-sketch"></a>
 
 ## Sketch · 组件覆盖值比较
 
-[Compare symbol overrides](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/sketch.md) · Reset affects all overrides · 重置文案也会清掉其他覆盖值
+**Compare symbol overrides**
+
+Reset affects all overrides · 重置文案也会清掉其他覆盖值
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -86,11 +151,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Reset label` → `Label restored`
 
+Pair the master and instance at equal scale. Reset individual overrides beside their values.
+
 灰底等比例并排展示母版与实例，单独重置文案时保留间距与图标。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/sketch.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-webflow"></a>
 
 ## Webflow · 站点发布检查
 
-[Check a site before publishing](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/webflow.md) · No explanation for a blocked action · 发布受阻却没有修正提示
+**Check a site before publishing**
+
+No explanation for a blocked action · 发布受阻却没有修正提示
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -98,6 +171,10 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Fix missing title` → `2 blockers left`
 
+Keep the preview white and group outstanding issues in the surrounding frame. Link each issue to its exact element.
+
 深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
 
-[Back to all categories · 返回分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/webflow.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

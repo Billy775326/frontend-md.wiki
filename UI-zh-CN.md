@@ -1,8 +1,8 @@
-[首页](https://github.com/Billy775326/frontend-md/wiki) · [English](https://github.com/Billy775326/frontend-md/wiki/UI) · [下一页 · UX 交互演示](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [134 套效果对照](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/UI) · [下一页 · UX 交互演示](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [134 套效果对照](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
 # 同一批数据，怎样选择布局？
 
-搜索**移动端**会得到两条任务，一条完成了 4 / 12，另一条完成了 8 / 8。判断哪条仍在运行，和连续核对两份监测计划，需要关注的信息不同。
+打开[监测示例](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)，搜索“移动端”会得到两条任务，一条完成了 4 / 12，另一条完成了 8 / 8。判断哪条仍在运行，和连续核对两份监测计划，需要关注的信息不同。
 
 ## 横向比较批次
 
@@ -28,4 +28,4 @@
 
 **动手验证**　按 Enter 打开详情，按 Esc 返回。检查筛选词和原任务焦点是否保留，再分别试试 760 和 761 像素宽度。
 
-[UI 流程原文](https://github.com/Billy775326/frontend-md/blob/main/docs/ui.md) · [视觉规范](https://github.com/Billy775326/frontend-md/blob/main/DESIGN.md) · [本地体验](https://github.com/Billy775326/frontend-md/wiki) · [继续看任务 #3 如何从失败中恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN)
+[UI 流程原文](https://github.com/Billy775326/frontend-md/blob/main/docs/ui.md) · [视觉规范](https://github.com/Billy775326/frontend-md/blob/main/DESIGN.md) · [本地体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) · [继续看任务 #3 如何从失败中恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN)

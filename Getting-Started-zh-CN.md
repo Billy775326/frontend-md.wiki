@@ -1,0 +1,44 @@
+[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [接入项目](#project)
+
+## 试用第一个示例
+
+[下载项目压缩包](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)并解压，用浏览器打开下面的 HTML 文件。两套示例都用模拟数据，可以离线操作。只想看效果也可以直接读下方图解。
+
+### 1. 切换讨论，检查草稿
+
+打开 `examples/gallery/index.html`，搜索 **Slack**。点“优化前”，看看能否判断消息会发到哪里。这一页是静态反例。
+
+点“优化后”，回复框上方标明了接收人。把 **Launch plan** 的草稿改成 `核对日期`，切换到 **Sprint notes**，再回到 **Launch plan**。
+
+| Launch plan | Sprint notes |
+| --- | --- |
+| ![第一条讨论的回复框标明接收人为 Evan](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ui.png) | ![切换到 Mina 的讨论后显示另一份草稿](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ux.png) |
+
+**检查结果**　Sprint notes 应显示 `Prototype reviewed`，回到 Launch plan 仍能看到“核对日期”。如果两边出现相同的修改，就要检查草稿是否错误地共用了一个变量。点“重置”恢复示例。[查看 Slack 的交互取舍](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-slack)。
+
+### 2. 模拟一次保存失败
+
+打开 `examples/queue/index.html`，在顶部切换到中文，选择 **Linear · 审阅**。搜索“移动端”，选中“移动端客服回答”，记下任务编号 **#3**。勾选“模拟下一次保存失败”，修改名称并保存。等出现失败提示后再保存一次。
+
+**检查结果**　失败时输入仍在，重试后列表和详情里的新名称一致，编号仍是 **#3**。刷新会重置示例。[跟着图解继续移除和恢复这条记录](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN)。
+
+<a name="project"></a>
+
+## 接入自己的项目
+
+先选一条真实业务流程。保留项目已有约定，只合并适用的部分。
+
+| 文件 | 需要写清的决定 |
+| --- | --- |
+| [DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/DESIGN.md) | 项目已有的布局、字体、色彩和控件有哪些？链接里是监测示例的视觉规范。 |
+| [UX.md](https://github.com/Billy775326/frontend-md/blob/main/docs/UX.zh-CN.md) | 成功、取消、失败后，输入、焦点和选中状态分别如何处理？ |
+| [docs/ui.md](https://github.com/Billy775326/frontend-md/blob/main/docs/ui.md) | 当前页面的每个动作作用于哪个对象，入口在哪里？可从[空白模板](https://github.com/Billy775326/frontend-md/blob/main/templates/ui.md)开始填。 |
+| [AGENTS.md](https://github.com/Billy775326/frontend-md/blob/main/templates/AGENTS.md) | 编程助手动手前读哪些文件，交付时提供哪些验证结果？ |
+
+以任务列表为例。新建放在列表上方，点任务名查看详情。低频的重命名和移除放在详情里。最后用[增删查改检查表](https://github.com/Billy775326/frontend-md/blob/main/docs/UX.zh-CN.md#附录--增删查改覆盖检查)核对是否遗漏操作。
+
+### 可以直接改写的开发请求
+
+> 阅读 DESIGN.md、UX.md 和 docs/ui.md。让操作员筛选任务，打开第二条匹配记录并重命名。模拟一次保存失败后重试，保留输入、筛选条件和记录编号。分别用键盘和窄屏验证，报告最终名称、编号、焦点位置和未验证的部分。
+
+接入真实服务时，还要单独验证权限和写入结果不明时的处理。这里的示例只模拟写入前已经明确的失败。

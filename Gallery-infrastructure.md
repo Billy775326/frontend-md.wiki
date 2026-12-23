@@ -1,12 +1,39 @@
-[All 134 · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [Offline guide · 本地体验](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/README.md)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Backend, Database & DevOps · 后端、数据库与运维
 
-Each first frame is a reconstructed counterexample. Click an image to enlarge. 首图是用于说明问题的模拟反例，点击图片可放大。
+<a name="examples"></a>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [Algolia](#case-algolia) | Tune search relevance · 搜索相关性调优 |
+| [CircleCI](#case-circleci) | Review flaky test history · 偶发测试失败分析 |
+| [ClickHouse](#case-clickhouse) | Inspect query performance · 查询性能排查 |
+| [Composio](#case-composio) | Connect an integration · 外部工具接入 |
+| [Databricks](#case-databricks) | Trace a dataset upstream · 数据血缘追溯 |
+| [Docker](#case-docker) | Select a container image · 容器镜像选择 |
+| [HashiCorp](#case-hashicorp) | Review infrastructure changes · 基础设施变更审核 |
+| [Mixpanel](#case-mixpanel) | Investigate funnel drop-off · 漏斗流失分析 |
+| [MongoDB](#case-mongodb) | Explore nested documents · 嵌套文档浏览 |
+| [Netlify](#case-netlify) | Review a site preview · 站点预览验收 |
+| [Oracle](#case-oracle) | Reconcile purchase records · 采购单据核对 |
+| [PlanetScale](#case-planetscale) | Compare schema branches · 数据库分支差异检查 |
+| [PostHog](#case-posthog) | Link a replay to an event · 会话回放定位 |
+| [Prisma](#case-prisma) | Inspect model relations · 数据模型关系查看 |
+| [Sanity](#case-sanity) | Preview editorial changes · 内容发布前预览 |
+| [Sentry](#case-sentry) | Prioritize recurring errors · 重复异常分诊 |
+| [Snowflake](#case-snowflake) | Inspect compute usage · 计算用量核对 |
+| [Supabase](#case-supabase) | Edit a database row · 数据库单行编辑 |
+
+The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+
+<a name="case-algolia"></a>
 
 ## Algolia · 搜索相关性调优
 
-[Tune search relevance](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/algolia.md) · A single ranking hides movement · 单一排序看不到排名变化
+**Tune search relevance**
+
+A single ranking hides movement · 单一排序看不到排名变化
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -14,11 +41,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Boost title` → `Moved up 2`
 
+Pin a query above paired rankings. Mark moved results with their old and new ranks.
+
 深色区固定查询，浅色双列对照排名，调权时保留原基线。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/algolia.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-circleci"></a>
 
 ## CircleCI · 偶发测试失败分析
 
-[Review flaky test history](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/circleci.md) · Only the last result survives · 只显示重试后的结果
+**Review flaky test history**
+
+Only the last result survives · 只显示重试后的结果
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -26,11 +61,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Run again` → `Attempt 2 passed`
 
+Line up attempts by commit and expose the selected failure output below.
+
 浅灰区排列历次结果，深蓝区看日志，重试通过保留失败记录。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/circleci.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+<a name="case-clickhouse"></a>
 
 ## ClickHouse · 查询性能排查
 
-[Inspect query performance](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/clickhouse.md) · Metric values lose their keys · 数值与查询标识分离
+**Inspect query performance**
+
+Metric values lose their keys · 数值与查询标识分离
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -38,11 +81,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Sort by rows` → `Largest scan first`
 
+Highlight one selected metric. Align execution time, scanned rows and query ID for comparison.
+
 亮黄突出当前指标，按扫描量排序后仍用查询标识关联详情。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/clickhouse.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-composio"></a>
 
 ## Composio · 外部工具接入
 
-[Connect an integration](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/composio.md) · No account or scope review · 授权前看不到账号与范围
+**Connect an integration**
+
+No account or scope review · 授权前看不到账号与范围
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -50,11 +101,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Cancel authorization` → `Disconnected`
 
+Show the destination account and requested capabilities before connection. Keep a test action beside the confirmed account.
+
 深色面板先列目标账号与权限，蓝色连接操作取消后保持未连接。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/composio.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-databricks"></a>
 
 ## Databricks · 数据血缘追溯
 
-[Trace a dataset upstream](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/databricks.md) · Lineage has no path back · 血缘关系没有返回路径
+**Trace a dataset upstream**
+
+Lineage has no path back · 血缘关系没有返回路径
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -62,11 +121,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Trace upstream` → `orders_raw`
 
+Keep the selected dataset in a fixed header and let people step through upstream jobs with a path back.
+
 暖灰分区固定数据集，等宽路径逐层追溯，返回时保留版本。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/databricks.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-docker"></a>
 
 ## Docker · 容器镜像选择
 
-[Select a container image](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/docker.md) · Command ignores platform · 复制命令没有目标架构
+**Select a container image**
+
+Command ignores platform · 复制命令没有目标架构
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -74,11 +141,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`ARM64` → `sha256:1f9d`
 
+Pair platform and tag selectors with a command preview containing the resolved digest.
+
 深色命令区联动平台和标签，切换架构后核对复制的摘要。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/docker.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
+
+<a name="case-hashicorp"></a>
 
 ## HashiCorp · 基础设施变更审核
 
-[Review infrastructure changes](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/hashicorp.md) · Counts conceal affected resources · 总数掩盖移除对象
+**Review infrastructure changes**
+
+Counts conceal affected resources · 总数掩盖移除对象
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -86,11 +161,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Removals only` → `1 of 3 changes`
 
+Show environment and affected resources above the plan. Use text and symbols for additions and removals.
+
 产品色标识工具，文字区分增减，筛选删除项仍能看到整体变更量。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/hashicorp.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-mixpanel"></a>
 
 ## Mixpanel · 漏斗流失分析
 
-[Investigate funnel drop-off](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/mixpanel.md) · Percentage without population · 百分比缺少人数与口径
+**Investigate funnel drop-off**
+
+Percentage without population · 百分比缺少人数与口径
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -98,11 +181,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Returning` → `96 / 120`
 
+Put cohort controls over aligned funnel steps. Selecting a drop reveals its denominator and time window.
+
 浅色刻度对齐漏斗步骤，切换人群后同步核对分母与时间窗。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/mixpanel.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+<a name="case-mongodb"></a>
 
 ## MongoDB · 嵌套文档浏览
 
-[Explore nested documents](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/mongodb.md) · Nested values are flattened · 展开后数组下标丢失
+**Explore nested documents**
+
+Nested values are flattened · 展开后数组下标丢失
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -110,11 +201,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Expand item 1` → `items[1].city`
 
+Show a collapsible field tree with type labels and a copyable path at the current node.
+
 浅色树形区显示字段类型，复制嵌套路径保留数组下标。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/mongodb.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-netlify"></a>
 
 ## Netlify · 站点预览验收
 
-[Review a site preview](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/netlify.md) · Preview tracks the newest build · 预览被新构建替换
+**Review a site preview**
+
+Preview tracks the newest build · 预览被新构建替换
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -122,11 +221,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Finish newer build` → `Build 42 ready`
 
+Show a preview and its build status together. Open the selected preview in a separate tab with its version visible.
+
 白色预览区固定构建版本，出现新构建也不替换正在验收的页面。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/netlify.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-oracle"></a>
 
 ## Oracle · 采购单据核对
 
-[Reconcile purchase records](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/oracle.md) · Values are split across tabs · 不同单据需要来回切换
+**Reconcile purchase records**
+
+Values are split across tabs · 不同单据需要来回切换
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -134,11 +241,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Inspect mismatch` → `Receipt R-12`
 
+Align order, receipt and invoice values. Expand a mismatch in place with its source document.
+
 暖灰分层并排核对订单、收货与发票，展开差异仍保留原值。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/oracle.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-planetscale"></a>
 
 ## PlanetScale · 数据库分支差异检查
 
-[Compare schema branches](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/planetscale.md) · No direction for a schema change · 缺少源分支和目标分支
+**Compare schema branches**
+
+No direction for a schema change · 缺少源分支和目标分支
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -146,11 +261,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Swap branches` → `DROP COLUMN`
 
+Keep source and target pinned above a schema diff. Group changed columns under their table.
+
 等宽差异区固定源和目标，交换分支后对应列的增减方向翻转。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/planetscale.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-posthog"></a>
 
 ## PostHog · 会话回放定位
 
-[Link a replay to an event](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/posthog.md) · An event opens outside playback · 查看事件脱离回放位置
+**Link a replay to an event**
+
+An event opens outside playback · 查看事件脱离回放位置
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -158,11 +281,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Inspect error` → `00:42 paused`
 
+Keep illustration outside the replay. Link timeline markers to an event list with precise times.
+
 暖色边栏承载事件说明，定位错误后从原时间继续回放。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/posthog.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-prisma"></a>
 
 ## Prisma · 数据模型关系查看
 
-[Inspect model relations](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/prisma.md) · Relations hide traversal history · 关联视图不保留上级对象
+**Inspect model relations**
+
+Relations hide traversal history · 关联视图不保留上级对象
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -170,11 +301,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Follow manager` → `manager.manager`
 
+Show a selected model with its immediate relations. Follow a relation to the matching field and retain a breadcrumb.
+
 白色卡片只展开相邻关系，自引用可逐级返回，避免无限展开。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/prisma.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-sanity"></a>
 
 ## Sanity · 内容发布前预览
 
-[Preview editorial changes](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/sanity.md) · Preview has no revision label · 预览未标注修订版本
+**Preview editorial changes**
+
+Preview has no revision label · 预览未标注修订版本
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -182,11 +321,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Receive late preview` → `Older response ignored`
 
+Pair editable fields with a preview. Mark the revision rendered in the preview and indicate pending changes.
+
 深色面板标注预览修订，迟到响应不得覆盖新内容。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/sanity.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+<a name="case-sentry"></a>
 
 ## Sentry · 重复异常分诊
 
-[Prioritize recurring errors](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/sentry.md) · Event count hides user impact · 事件数无法代表受影响人数
+**Prioritize recurring errors**
+
+Event count hides user impact · 事件数无法代表受影响人数
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -194,11 +341,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Sort by users` → `Most users first`
 
+Use emphasis for the active error group. Keep affected users and event counts in separate columns with a sample stack below.
+
 紫色背景突出当前异常组，事件数和影响人数分列，排序保留堆栈归属。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/sentry.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-snowflake"></a>
 
 ## Snowflake · 计算用量核对
 
-[Inspect compute usage](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/snowflake.md) · Usage total hides the spike · 汇总用量掩盖短期峰值
+**Inspect compute usage**
+
+Usage total hides the spike · 汇总用量掩盖短期峰值
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -206,11 +361,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Inspect spike` → `May 03`
 
+Align usage intervals with warehouse names. Let a selected interval reveal contributing queries and units.
+
 冷灰分区按时间对齐用量，跨日峰值展开时标明日期和时区。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/snowflake.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-supabase"></a>
 
 ## Supabase · 数据库单行编辑
 
-[Edit a database row](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/supabase.md) · One save for the entire grid · 整表保存可能误改其他行
+**Edit a database row**
+
+One save for the entire grid · 整表保存可能误改其他行
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -218,6 +381,10 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Reverse sort` → `Descending`
 
+Open a row editor with a pinned primary key and a diff of changed fields. Use one save action for that record.
+
 绿色保存只作用于当前主键，表格重新排序不改变编辑对象。
 
-[Back to all categories · 返回分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/supabase.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

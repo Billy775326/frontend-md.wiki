@@ -1,12 +1,44 @@
-[All 134 · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [Offline guide · 本地体验](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/README.md)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # AI & LLM Platforms · AI 与大模型平台
 
-Each first frame is a reconstructed counterexample. Click an image to enlarge. 首图是用于说明问题的模拟反例，点击图片可放大。
+<a name="examples"></a>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [Anthropic](#case-anthropic) | Review a research brief · 研究简报审阅 |
+| [Character.AI](#case-character) | Try a conversation persona · 角色试聊 |
+| [Claude](#case-claude) | Revise a long draft · 长文协作修改 |
+| [Cohere](#case-cohere) | Compare retrieval experiments · 检索实验对比 |
+| [DeepSeek](#case-deepseek) | Submit a first question · 首次提问 |
+| [ElevenLabs](#case-elevenlabs) | Audition a voice sample · 声音试听选型 |
+| [Gemini](#case-gemini) | Compose with attachments · 带附件提问 |
+| [Hugging Face](#case-huggingface) | Select a model repository · 模型仓库选型 |
+| [Jobright](#case-jobright) | Triage job matches · 职位匹配初筛 |
+| [LangChain](#case-langchain) | Trace an agent run · 智能体执行追踪 |
+| [Midjourney](#case-midjourney) | Compare image variations · 生成图变体评选 |
+| [Minimax](#case-minimax) | Choose a generation modality · 多模态模型选型 |
+| [Mistral AI](#case-mistral-ai) | Choose a model deployment path · 模型部署路径选择 |
+| [Ollama](#case-ollama) | Verify a local installation · 本地安装验证 |
+| [OpenAI](#case-openai) | Browse a publication archive · 研究发布归档 |
+| [OpenCode AI](#case-opencode-ai) | Compare terminal commands · 终端命令查阅 |
+| [Perplexity](#case-perplexity) | Check answer citations · 回答引用核验 |
+| [Replicate](#case-replicate) | Reproduce an inference result · 推理结果复现 |
+| [Runway](#case-runwayml) | Trim a video shot · 视频片段裁切 |
+| [Together AI](#case-together-ai) | Estimate inference capacity · 推理资源估算 |
+| [v0](#case-v0) | Iterate on a generated screen · 生成页面迭代 |
+| [VoltAgent](#case-voltagent) | Inspect agent events · 智能体事件排查 |
+| [xAI](#case-x-ai) | Read model release notes · 模型版本变更阅读 |
+
+The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+
+<a name="case-anthropic"></a>
 
 ## Anthropic · 研究简报审阅
 
-[Review a research brief](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/anthropic.md) · Evidence detached from the claim · 引用与结论分离
+**Review a research brief**
+
+Evidence detached from the claim · 引用与结论分离
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -14,11 +46,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Evidence [3]` → `Appendix C`
 
+Let reviewers jump from a finding to its evidence in the same reading column. Return to the cited sentence.
+
 象牙色长文靠粗体引句定位结论，引用跳转后回到原句，避免卡片切断论证。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/anthropic.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-character"></a>
 
 ## Character.AI · 角色试聊
 
-[Try a conversation persona](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/character.md) · Registration blocks the sample · 注册遮住试聊内容
+**Try a conversation persona**
+
+Registration blocks the sample · 注册遮住试聊内容
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -26,11 +66,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Keep conversation` → `Sign in to keep this chat`
 
+Give a sample exchange the foreground. Offer a clearly labeled sign-in step when a visitor chooses to keep a conversation.
+
 浅灰底突出试聊内容，保存时再引导登录，关闭后保留所选角色和对话。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/character.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
+
+<a name="case-claude"></a>
 
 ## Claude · 长文协作修改
 
-[Revise a long draft](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/claude.md) · Repeated decisions interrupt reading · 段段都要处理操作
+**Revise a long draft**
+
+Repeated decisions interrupt reading · 段段都要处理操作
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -38,11 +86,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Accept revision` → `Revision accepted`
 
+Keep prose in a single column and reveal a before-and-after view for a selected passage. Reserve coral for accepting the revision.
+
 暖白正文保留阅读节奏，选中段落再比较修改，珊瑚色只强调采纳。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/claude.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-cohere"></a>
 
 ## Cohere · 检索实验对比
 
-[Compare retrieval experiments](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/cohere.md) · The dataset is missing · 分数缺少数据集范围
+**Compare retrieval experiments**
+
+The dataset is missing · 分数缺少数据集范围
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -50,11 +106,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Support tickets` → `Run B unavailable`
 
+Use one band to identify the dataset, then align model scores underneath. Select two runs to inspect mismatched results.
+
 深绿分区标明数据集，表格按同一尺度对齐分数，切换数据集后清除失效对比。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/cohere.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-deepseek"></a>
 
 ## DeepSeek · 首次提问
 
-[Submit a first question](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/deepseek.md) · Shortcuts push the prompt down · 入口过多挤压提问区
+**Submit a first question**
+
+Shortcuts push the prompt down · 入口过多挤压提问区
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -62,11 +126,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Send question` → `Offline`
 
+Expose one editable prompt and a visible Send action. Keep a failed question in place with a retry explanation.
+
 浅蓝背景突出单一输入框，中文选词不触发发送，失败保留问题。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/deepseek.md) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts) · [↑ Index · 目录](#examples)
+
+<a name="case-elevenlabs"></a>
 
 ## ElevenLabs · 声音试听选型
 
-[Audition a voice sample](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/elevenlabs.md) · Two players compete · 两路音频同时播放
+**Audition a voice sample**
+
+Two players compete · 两路音频同时播放
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -74,11 +146,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`June` → `June · 00:08`
 
+Keep the same sample sentence and timestamp when switching voices. Put play, pause and duration next to the waveform.
+
 浅色波形卡承载播放和进度，切换音色时沿用同一试读句，避免多段声音重叠。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/elevenlabs.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
+
+<a name="case-gemini"></a>
 
 ## Gemini · 带附件提问
 
-[Compose with attachments](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/gemini.md) · Files are hidden away from the question · 附件失败原因藏在侧栏
+**Compose with attachments**
+
+Files are hidden away from the question · 附件失败原因藏在侧栏
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -86,11 +166,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Remove chart.png` → `Ready to send`
 
+Keep file chips and individual upload progress attached to the prompt. Explain which pending file blocks sending.
+
 悬浮输入区就近显示附件进度，单个上传失败时保留其余文件和问题。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/gemini.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+<a name="case-huggingface"></a>
 
 ## Hugging Face · 模型仓库选型
 
-[Select a model repository](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/huggingface.md) · Same short name, no owner · 同名模型未显示归属
+**Select a model repository**
+
+Same short name, no owner · 同名模型未显示归属
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -98,11 +186,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`field/atlas` → `field/atlas@b22`
 
+Keep namespace, license, task and revision visible together. Pin the revision beside the copy action.
+
 等宽仓库名连同所有者和版本展示，复制时保留完整标识，防止同名误选。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/huggingface.md) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#examples)
+
+<a name="case-jobright"></a>
 
 ## Jobright · 职位匹配初筛
 
-[Triage job matches](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/jobright.md) · Scores hide the reason · 只有分数看不出匹配原因
+**Triage job matches**
+
+Scores hide the reason · 只有分数看不出匹配原因
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -110,11 +206,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Dismiss` → `1 job hidden`
 
+Group jobs by review state and show a short reason for each match. Place Save alongside the job and offer recovery after dismissal.
+
 薄荷色分组区分待看和已看，职位旁列出匹配依据，撤销忽略后回原位。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/jobright.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
+
+<a name="case-langchain"></a>
 
 ## LangChain · 智能体执行追踪
 
-[Trace an agent run](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/langchain.md) · Identical calls lack trace IDs · 同名调用缺少标识
+**Trace an agent run**
+
+Identical calls lack trace IDs · 同名调用缺少标识
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -122,11 +226,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Search 02` → `span_b2`
 
+Link graph nodes to timed steps. Selecting one step should reveal its input, output and parent span without replacing the trace.
+
 深色节点图联动时间线，按调用标识定位重复步骤，保留父级上下文。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/langchain.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-midjourney"></a>
 
 ## Midjourney · 生成图变体评选
 
-[Compare image variations](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/midjourney.md) · The candidate replaces the reference · 切换候选后参考图消失
+**Compare image variations**
+
+The candidate replaces the reference · 切换候选后参考图消失
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -134,11 +246,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Candidate B` → `Seed 78`
 
+Use the quiet workspace for a contact sheet. Pin one reference and synchronize zoom between it and the candidate.
+
 浅色工作区固定参考图并同步缩放，选图时收起高对比品牌装饰。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/midjourney.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-minimax"></a>
 
 ## Minimax · 多模态模型选型
 
-[Choose a generation modality](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/minimax.md) · Each slide hides the other limit · 轮播需要记住上一项限制
+**Choose a generation modality**
+
+Each slide hides the other limit · 轮播需要记住上一项限制
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -146,11 +266,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Require 12 seconds` → `Limit exceeded`
 
+Start with output type, then align duration, input limits and supported formats for eligible models. Carry the selection into a trial.
+
 渐变卡区分输出类型，进入同类后按时长和格式对齐比较，解释不兼容项。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/minimax.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-mistral-ai"></a>
 
 ## Mistral AI · 模型部署路径选择
 
-[Choose a model deployment path](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/mistral.ai.md) · Requirements appear after selection · 选择前看不到部署条件
+**Choose a model deployment path**
+
+Requirements appear after selection · 选择前看不到部署条件
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -158,11 +286,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Self-managed` → `Local prerequisites`
 
+Use the warm section for a choice between hosted access and self-managed deployment. Reveal the relevant prerequisites and one next step.
+
 日落色负责引入，浅色区说明托管和自部署前提，切换路径时更新准备清单。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/mistral.ai.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
+
+<a name="case-ollama"></a>
 
 ## Ollama · 本地安装验证
 
-[Verify a local installation](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/ollama.md) · Download has no verification step · 下载后没有验证步骤
+**Verify a local installation**
+
+Download has no verification step · 下载后没有验证步骤
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -170,11 +306,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Linux` → `Linux package`
 
+Place a platform selector above a copyable command and expected output. Keep installation and verification as distinct steps.
+
 极简安装页将平台选择、复制命令和验证输出连在一起，区分已复制与已安装。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/ollama.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+<a name="case-openai"></a>
 
 ## OpenAI · 研究发布归档
 
-[Browse a publication archive](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/openai.md) · Images replace dates and types · 大图缺少日期与类型
+**Browse a publication archive**
+
+Images replace dates and types · 大图缺少日期与类型
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -182,11 +326,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Reports only` → `1 report`
 
+Feature one release, then offer a dated index filtered by subject and content type. Keep the active year when returning from an article.
+
 大图突出重点发布，其余按日期归档，从文章返回时恢复年份与筛选。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/openai.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-opencode-ai"></a>
 
 ## OpenCode AI · 终端命令查阅
 
-[Compare terminal commands](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/opencode.ai.md) · Copy includes output and prompt · 复制范围包含提示符和输出
+**Compare terminal commands**
+
+Copy includes output and prompt · 复制范围包含提示符和输出
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -194,11 +346,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Show command only` → `Ready to copy`
 
+Align flags with descriptions. Expand examples under each command and copy only executable text.
+
 等宽手册按参数对齐，展开终端示例后只复制命令，排除提示符和输出。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/opencode.ai.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-perplexity"></a>
 
 ## Perplexity · 回答引用核验
 
-[Check answer citations](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/perplexity.md) · References lack claim anchors · 文末来源没有主张锚点
+**Check answer citations**
+
+References lack claim anchors · 文末来源没有主张锚点
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -206,11 +366,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`[2] Leaf pigments` → `Source 02`
 
+Tie each claim to a numbered source. Open evidence alongside the passage or in a returnable sheet on phones.
+
 细分隔线让正文优先，逐条主张绑定来源，收起证据后聚焦原引用。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/perplexity.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-replicate"></a>
 
 ## Replicate · 推理结果复现
 
-[Reproduce an inference result](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/replicate.md) · Live edits obscure saved inputs · 当前输入与生成参数混在一起
+**Reproduce an inference result**
+
+Live edits obscure saved inputs · 当前输入与生成参数混在一起
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -218,11 +386,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Change seed to 92` → `Unsaved seed 92`
 
+Bind each preview to a frozen input snapshot. Offer a copyable invocation for that snapshot and mark subsequent edits as pending.
+
 代码框绑定图片生成时的参数快照，更改种子后仍能复现旧结果。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/replicate.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+<a name="case-runwayml"></a>
 
 ## Runway · 视频片段裁切
 
-[Trim a video shot](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/runwayml.md) · Tools displace the shot · 工具栏占据取景空间
+**Trim a video shot**
+
+Tools displace the shot · 工具栏占据取景空间
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -230,11 +406,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Trim to selection` → `Clip duration · 6 s`
 
+Place in and out handles directly under the preview. Expose timecode fields for precise keyboard edits and a bounded playback loop.
+
 暗色画面下方放入出点与时间码，键盘可精调，回放限定在选段内。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/runwayml.md) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#examples)
+
+<a name="case-together-ai"></a>
 
 ## Together AI · 推理资源估算
 
-[Estimate inference capacity](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/together.ai.md) · Estimate has no workload context · 吞吐量缺少负载假设
+**Estimate inference capacity**
+
+Estimate has no workload context · 吞吐量缺少负载假设
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -242,11 +426,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Double concurrency` → `16 workers`
 
+Move workload assumptions and estimated throughput into the same light panel. Label units and preserve a baseline for comparison.
+
 深色区介绍能力，浅色区并排显示负载假设和估算值，保留基线与单位。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/together.ai.md) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#examples)
+
+<a name="case-v0"></a>
 
 ## v0 · 生成页面迭代
 
-[Iterate on a generated screen](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/v0.md) · Failed generation replaces the preview · 生成失败覆盖旧预览
+**Iterate on a generated screen**
+
+Failed generation replaces the preview · 生成失败覆盖旧预览
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -254,11 +446,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Restore v1` → `v1 restored`
 
+Keep a preview beside the request. Give each generation its own revision and let a user restore one without losing later drafts.
+
 白色分栏并列需求和预览，生成失败保留已完成版本，恢复旧稿无需覆盖新稿。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/v0.md) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery) · [↑ Index · 目录](#examples)
+
+<a name="case-voltagent"></a>
 
 ## VoltAgent · 智能体事件排查
 
-[Inspect agent events](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/voltagent.md) · Live updates displace the failure · 实时滚动挤走错误行
+**Inspect agent events**
+
+Live updates displace the failure · 实时滚动挤走错误行
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -266,11 +466,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Pause and inspect` → `3 newer events`
 
+Reserve green for the selected trace cursor. Pair each event with an explicit outcome and pause following the live tail during inspection.
+
 深色日志用亮绿定位当前事件，查看旧失败时暂停跟随并提示新增数量。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/voltagent.md) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#examples)
+
+<a name="case-x-ai"></a>
 
 ## xAI · 模型版本变更阅读
 
-[Read model release notes](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/x.ai.md) · Release pages have no comparison path · 版本介绍缺少切换入口
+**Read model release notes**
+
+Release pages have no comparison path · 版本介绍缺少切换入口
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -278,6 +486,10 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`v2.1` → `March 18`
 
+Use a version selector above a compact change summary. Put compatibility notes beside the affected feature and link to the prior version.
+
 深色页面用描边选项切换版本，兼容性说明紧跟变化项，便于核对迁移影响。
 
-[Back to all categories · 返回分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/x.ai.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

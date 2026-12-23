@@ -1,0 +1,44 @@
+[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) · [Use in a project](#project)
+
+## Try your first example
+
+[Download the project ZIP](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) and extract it. Open the HTML files below in a browser. Both examples run locally with sample data. You can follow the screenshots here without installing anything.
+
+### 1. Switch conversations in the gallery
+
+Open `examples/gallery/index.html` and search for **Slack**. Choose **Before**. Can you tell which conversation will receive the reply? This view is a static illustration.
+
+Choose **With UX.md**. The composer identifies its recipient. Replace the draft under **Launch plan** with `Check the date`. Select **Sprint notes**, then return to **Launch plan**.
+
+| Launch plan | Sprint notes |
+| --- | --- |
+| ![The first draft belongs to Evan’s thread](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ui.png) | ![Mina’s conversation has its own draft](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-ux.png) |
+
+**Check** — Sprint notes shows `Prototype reviewed`. Launch plan still has your edit. A message appearing in both conversations would reveal a draft shared across threads. **Reset** returns to the sample. [Read the design decision](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-slack).
+
+### 2. Recover a failed save
+
+Open `examples/queue/index.html`. Choose **Linear · Review**, search for **Mobile** and select **Mobile support answers**. Note the task ID **#3**. Enable **Simulate one failed save**, rename the task and save it twice, waiting for the first error before retrying.
+
+**Check** — The failure keeps the edited name. After retrying, the list and detail agree and the ID is still **#3**. Reloading resets the example. [Follow the screenshots through removal and recovery](https://github.com/Billy775326/frontend-md/wiki/UX).
+
+<a name="project"></a>
+
+## Use in a project
+
+Start with one workflow. Keep your existing project instructions and merge only the rules that apply.
+
+| File | Decision to record |
+| --- | --- |
+| [DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/DESIGN.md) | Which layout, typography, colors and controls already belong to this product? The link shows the monitoring example. |
+| [UX.md](https://github.com/Billy775326/frontend-md/blob/main/UX.md) | What happens to input, focus and selection on success, cancellation and failure? |
+| [docs/ui.md](https://github.com/Billy775326/frontend-md/blob/main/docs/ui.md) | Which object does each action affect and where does it live on this page? Start with the [worksheet](https://github.com/Billy775326/frontend-md/blob/main/templates/ui.md). |
+| [AGENTS.md](https://github.com/Billy775326/frontend-md/blob/main/templates/AGENTS.md) | Which files should the coding agent read and what evidence should it return? |
+
+For a task list, put creation above the collection. Make the name open the record. Offer rename and removal in detail when those actions are infrequent. Check them against the [CRUD appendix](https://github.com/Billy775326/frontend-md/blob/main/UX.md#appendix--crud-coverage-review).
+
+### A request you can adapt
+
+> Read DESIGN.md, UX.md and docs/ui.md. Let an operator filter the task list, open the second match and rename it. Simulate one failed save and retry. Keep the draft, query and record ID. Use the keyboard and a narrow screen. Report the final name, ID and focus position, along with any untested behavior.
+
+For a real service, verify permission checks and ambiguous write outcomes separately. The local example simulates a known failure before the write.

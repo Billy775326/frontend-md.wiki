@@ -1,15 +1,21 @@
-**[frontend-md](https://github.com/Billy775326/frontend-md/wiki)**
+**[frontend-md](https://github.com/Billy775326/frontend-md/wiki) · [中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN)**
 
-- [Compare 134 examples](https://github.com/Billy775326/frontend-md/wiki/Gallery)
-- [UI · Layouts](https://github.com/Billy775326/frontend-md/wiki/UI)
-- [UX · Recovery](https://github.com/Billy775326/frontend-md/wiki/UX)
-- [134 profiles](https://github.com/Billy775326/frontend-md/blob/main/profiles/README.md)
+[Getting started](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [快速入门](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
-**简体中文**
+**Examples · 查找示例**
 
-- [134 套优化前后对照](https://github.com/Billy775326/frontend-md/wiki/Gallery)
-- [UI · 布局预览](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN)
-- [UX · 交互流程](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN)
-- [134 套方案](https://github.com/Billy775326/frontend-md/blob/main/docs/catalog.zh-CN.md)
+- [16 UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+- [134 examples · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+- [Table actions · 表格操作](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#case-ibm)
+- [Thread drafts · 讨论串草稿](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-slack)
 
-[Download example with source](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)
+**Walkthrough · 完整流程**
+
+1. [Layouts](https://github.com/Billy775326/frontend-md/wiki/UI) · [布局对比](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN)
+2. [Recovery](https://github.com/Billy775326/frontend-md/wiki/UX) · [失败恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN)
+
+**Project · 项目接入**
+
+- [Guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started#project) · [接入指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#project)
+- [UX.md](https://github.com/Billy775326/frontend-md/blob/main/UX.md) · [中文规范](https://github.com/Billy775326/frontend-md/blob/main/docs/UX.zh-CN.md)
+- [Download ZIP · 下载示例](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)

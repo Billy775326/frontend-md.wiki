@@ -2,7 +2,7 @@
 
 # Comparing results and reviewing plans
 
-Search for **Mobile**. Two tasks match. One has completed 4 of 12 samples, the other 8 of 8. Which layout makes the next decision easier?
+Open [the monitoring example](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) and search for **Mobile**. Two tasks match. One has completed 4 of 12 samples, the other 8 of 8. Which layout makes the next decision easier?
 
 ## Compare the runs
 
@@ -28,4 +28,4 @@ At 760 CSS pixels or less, the review layout opens the selected task in a dialog
 
 **Try it** — Open detail with Enter and press Escape. The filter and invoking task remain available. Inspect both sides of the breakpoint at 760 and 761 pixels.
 
-[UI workflow](https://github.com/Billy775326/frontend-md/blob/main/docs/ui.md) · [Visual tokens](https://github.com/Billy775326/frontend-md/blob/main/DESIGN.md) · [Run the example](https://github.com/Billy775326/frontend-md/wiki) · [Follow task #3 through a failed save](https://github.com/Billy775326/frontend-md/wiki/UX)
+[UI workflow](https://github.com/Billy775326/frontend-md/blob/main/docs/ui.md) · [Visual tokens](https://github.com/Billy775326/frontend-md/blob/main/DESIGN.md) · [Run the example](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [Follow task #3 through a failed save](https://github.com/Billy775326/frontend-md/wiki/UX)

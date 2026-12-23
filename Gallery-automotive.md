@@ -1,12 +1,28 @@
-[All 134 · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [Offline guide · 本地体验](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/README.md)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Automotive · 汽车
 
-Each first frame is a reconstructed counterexample. Click an image to enlarge. 首图是用于说明问题的模拟反例，点击图片可放大。
+<a name="examples"></a>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [BMW](#case-bmw) | Compare vehicle trims · 车型配置级别对比 |
+| [BMW M](#case-bmw-m) | Explore a circuit lap · 赛道圈速分析 |
+| [Bugatti](#case-bugatti) | Inspect craftsmanship details · 工艺细节鉴赏 |
+| [Ferrari](#case-ferrari) | Browse racing heritage · 赛事历史浏览 |
+| [Lamborghini](#case-lamborghini) | Preview exterior finishes · 车身涂装预览 |
+| [Renault](#case-renault) | Build a compatible option set · 选装组合配置 |
+| [Tesla](#case-tesla) | Resume a vehicle configuration · 车辆配置续选 |
+
+The first frame illustrates a fictional problem. Open any image to enlarge it. 首图是模拟反例，点击图片可放大。
+
+<a name="case-bmw"></a>
 
 ## BMW · 车型配置级别对比
 
-[Compare vehicle trims](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw.md) · Trim data sits on separate pages · 配置需要跨页记忆
+**Compare vehicle trims**
+
+Trim data sits on separate pages · 配置需要跨页记忆
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -14,11 +30,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Differences only` → `1 difference`
 
+Pin two trims over aligned features and switch to differences only. Preserve the chosen engine variant.
+
 浅色目录固定两款配置，切换只看差异不重置动力选择。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-bmw-m"></a>
 
 ## BMW M · 赛道圈速分析
 
-[Explore a circuit lap](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw-m.md) · Video has no sector markers · 视频缺少分段定位
+**Explore a circuit lap**
+
+Video has no sector markers · 视频缺少分段定位
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -26,11 +50,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Sector 2` → `00:34 — 01:02`
 
+Keep a track outline beside split times. Selecting a sector seeks the recording and marks the corresponding segment.
+
 深色赛道图与分段时间联动，选择区段同步定位视频。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw-m.md) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#examples)
+
+<a name="case-bugatti"></a>
 
 ## Bugatti · 工艺细节鉴赏
 
-[Inspect craftsmanship details](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bugatti.md) · Labels compete with the finish · 常驻说明抢占外观视野
+**Inspect craftsmanship details**
+
+Labels compete with the finish · 常驻说明抢占外观视野
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -38,11 +70,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Inspect wheel` → `Detail 01`
 
+Offer a small numbered detail index and full-resolution inspection with a return to the same view.
+
 黑底大图配编号索引，放大工艺细节后回到原角度和标记。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bugatti.md) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#examples)
+
+<a name="case-ferrari"></a>
 
 ## Ferrari · 赛事历史浏览
 
-[Browse racing heritage](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/ferrari.md) · No direct access to a season · 连续放映缺少年份入口
+**Browse racing heritage**
+
+No direct access to a season · 连续放映缺少年份入口
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -50,11 +90,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`1984 season` → `Monza · 1984`
 
+Use a season index to enter a story. Keep race dates and linked vehicle notes beside each chapter.
+
 深色影像与浅色史料交替，按赛季定位，无需播放也能读到赛事记录。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/ferrari.md) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#examples)
+
+<a name="case-lamborghini"></a>
 
 ## Lamborghini · 车身涂装预览
 
-[Preview exterior finishes](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/lamborghini.md) · Changing perspective obscures the finish · 比较涂装时视角不一致
+**Preview exterior finishes**
+
+Changing perspective obscures the finish · 比较涂装时视角不一致
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -62,11 +110,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Glacier blue` → `Blue selected`
 
+Keep viewing angle and lighting fixed while swapping labeled finishes. Offer a text list alongside swatches.
+
 暗色展台切换涂装时固定光照与视角，色板旁保留名称。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/lamborghini.md) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#examples)
+
+<a name="case-renault"></a>
 
 ## Renault · 选装组合配置
 
-[Build a compatible option set](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/renault.md) · Option replacement has no warning · 套件替换没有冲突提示
+**Build a compatible option set**
+
+Option replacement has no warning · 套件替换没有冲突提示
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -74,11 +130,19 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Choose touring` → `Replace sport wheels?`
 
+Show dependencies next to each package and preview any displaced options before accepting a change.
+
 黄色标记已选套件，冲突先预览替换范围，取消后保留原组合。
+
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/renault.md) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#examples)
+
+<a name="case-tesla"></a>
 
 ## Tesla · 车辆配置续选
 
-[Resume a vehicle configuration](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/tesla.md) · Corrections require restarting · 修改配置需要重新开始
+**Resume a vehicle configuration**
+
+Corrections require restarting · 修改配置需要重新开始
 
 | Before · 模拟反例 | UI · 调整后 | UX · 操作结果 |
 | --- | --- | --- |
@@ -86,6 +150,10 @@ Each first frame is a reconstructed counterexample. Click an image to enlarge. �
 
 **Try · 试一试**　`Edit finish` → `Finish options`
 
+Anchor a compact summary beside the next step. Provide direct links back to earlier choices without restarting.
+
 全屏展台固定简短摘要，回到首步修改后保留兼容的后续选择。
 
-[Back to all categories · 返回分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+[Design notes · 方案](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/tesla.md) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#examples)
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

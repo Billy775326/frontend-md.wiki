@@ -1,33 +1,28 @@
-Welcome to the frontend-md wiki!
+[简体中文](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [Getting started](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [UX questions](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [All 134 examples](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
-## [Compare 134 examples · 134 套优化前后对照](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+## Designing a screen with frontend-md
 
-Each example follows one task through three frames. Compare a fictional counterexample, a layout guided by UX.md and the visible result of an action. Try the controls offline by extracting the [project ZIP](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) and opening `examples/gallery/index.html`.
+Use this guide to decide where a control belongs, how it behaves and what to test. Each example pairs a visual reference with a task. You can browse the screenshots here or [try the controls offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started).
 
-从 [11 个分类](https://github.com/Billy775326/frontend-md/wiki/Gallery)选择方案。三张图展示同一任务的模拟反例、应用 UX.md 后的布局和操作结果。下载仓库并解压，打开 `examples/gallery/index.html` 即可离线操作。搜索 Slack，尝试在两条讨论之间切换，检查草稿是否留在原来的讨论里。
+### Should every row have an Edit button?
 
-## Monitoring walkthrough · 监测任务详解
+An operator needs to spot a running task. Compare the two layouts below. Which one lets you check progress and time without opening a record?
 
-Two monitoring layouts use the same five sample tasks. Compare what stays visible, then follow one record through a failed save, retry and restore.
-
-同一批监测任务，分别用表格和常驻详情展示。先看布局如何影响操作，再跟着任务 #3 体验保存失败、重试和恢复。
-
-| Preview | English | 简体中文 |
-| --- | --- | --- |
-| UI | [Compare layouts and mobile detail](https://github.com/Billy775326/frontend-md/wiki/UI) | [表格、常驻详情与手机布局](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) |
-| UX | [Recover a draft and restore a task](https://github.com/Billy775326/frontend-md/wiki/UX) | [草稿保留、重试和回收站恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) |
-| Catalog | [134 design proposals](https://github.com/Billy775326/frontend-md/blob/main/profiles/README.md) | [按任务浏览 134 套方案](https://github.com/Billy775326/frontend-md/blob/main/docs/catalog.zh-CN.md) |
-
-| Compare · 跨行对比 | Review · 连续审阅 |
+| Repeated actions | Aligned results |
 | --- | --- |
-| [![Two filtered rows with aligned run counts](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/compare.png)](https://github.com/Billy775326/frontend-md/wiki/UI) | [![同一列表中选中任务后常驻显示监测计划](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/review-zh.png)](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) |
+| ![A duplicate Open link and three other actions fill each row](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-before.png) | ![The task name opens detail, leaving room for status and time](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-ui.png) |
 
-## Try it locally · 本地体验
+In the [IBM example](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#case-ibm), the task name opens the result. If the job changes, the control can move. [monday.com](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-monday) keeps a frequent status change in the cell. [SAP](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#case-sap) shows the amount and approval limit before a purchase decision.
 
-[Download the project ZIP](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) and extract it. Open `examples/queue/index.html` in your browser. Switch language and layout in the header. The demo runs offline. Reloading resets the sample data.
+### Choose a starting point
 
-[下载项目压缩包](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)并解压，用浏览器打开 `examples/queue/index.html`，在顶部切换语言和布局。示例可离线运行，刷新会重置模拟数据。
+| I want to… | Start here |
+| --- | --- |
+| Try a first example | [Switch conversations without losing a draft](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) |
+| Solve an interaction problem | [Find a case by UX question](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) |
+| Explore a visual reference | [Browse 11 categories](https://github.com/Billy775326/frontend-md/wiki/Gallery) |
+| Compare two layouts on the same data | [Table, inspector and mobile view](https://github.com/Billy775326/frontend-md/wiki/UI) |
+| Check a complete workflow | [Recover a failed save and restore a removed task](https://github.com/Billy775326/frontend-md/wiki/UX) |
+| Apply this to my project | [Write the workflow and brief a coding agent](https://github.com/Billy775326/frontend-md/wiki/Getting-Started#project) |
 
-The Wiki contains screenshots from the running example. The [source](https://github.com/Billy775326/frontend-md/tree/main/examples/queue) and [checks](https://github.com/Billy775326/frontend-md/blob/main/tests/previews.mjs) are available in the main repository.
-
-[Project](https://github.com/Billy775326/frontend-md) · [MIT license](https://github.com/Billy775326/frontend-md/blob/main/LICENSE) · [Credits and notices](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md)
+The screenshots use simulated data. The first layout illustrates a possible design mistake. The [source notes](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md) explain the visual references and credits.
