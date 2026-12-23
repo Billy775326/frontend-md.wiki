@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Design & Creative Tools · 设计与创意工具](https://github.com/Billy775326/frontend-md/wiki/Gallery-creative)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Design & Creative Tools · 设计与创意工具](https://github.com/Billy775326/frontend-md/wiki/Gallery-creative)
 
 # Webflow · 站点发布检查
 
-**Check a site before publishing**
+**Check a site before publishing**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　正在写图片说明时先解决标题问题。回来说明还剩哪些发布障碍，图注是否还在。
+> **给参与者的任务**　正在写图片说明时先解决标题问题。回来说明还剩哪些发布障碍，图注是否还在。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-webflow"></a>
 
-**User journey · 用户旅程**　A publisher needs to fix the title while keeping separate caption and footer problems visible.
+**Same action · 同一步操作**　`Fix missing title` → `2 blockers left`
 
-**体验目标**　深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png" width="49%" align="top" alt="Webflow · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png" width="49%" align="top" alt="Webflow · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Fix missing title**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png" width="100%" align="top" alt="Webflow · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png" width="100%" align="top" alt="Webflow · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-webflow)
+
+</details>
+
+Let the caption blocker open its exact field in context. Retain the caption draft when fixing the independent title issue. 从缺失说明定位到图片文本框，修复页面标题时不丢还未提交的说明。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -35,15 +51,13 @@ Open house
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/webflow/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L105)
-
-[![Webflow · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/webflow/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L105)
 
 **Visual reference · 视觉参考**　Dark framing contrasts with a white working area and a restrained spectral accent.
 
 ## DESIGN.md + UX.md
 
-Let the caption blocker open its exact field in context. Retain the caption draft when fixing the independent title issue. 从缺失说明定位到图片文本框，修复页面标题时不丢还未提交的说明。
+**体验目标**　深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
 
 **Same action · 同一步操作**　`Fix missing title` → `2 blockers left`
 
@@ -64,11 +78,13 @@ Inspect image 01
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/webflow/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L105)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/webflow/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L105)
 
-[![Webflow · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A publisher needs to fix the title while keeping separate caption and footer problems visible.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#webflow`
 
@@ -102,6 +118,8 @@ Draft · Caption still pending
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Keep the preview white and group outstanding issues in the surrounding frame. Link each issue to its exact element.
@@ -116,6 +134,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/creative/webflow.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L669) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
+[↑ Compare · 返回对照图](#user-content-example-webflow)
+
 ---
 
-[← Sketch](https://github.com/Billy775326/frontend-md/wiki/Example-sketch) · [Design & Creative Tools · 设计与创意工具](https://github.com/Billy775326/frontend-md/wiki/Gallery-creative)
+[← Sketch](https://github.com/Billy775326/frontend-md/wiki/Example-sketch) · [Design & Creative Tools · 设计与创意工具](https://github.com/Billy775326/frontend-md/wiki/Gallery-creative#user-content-example-webflow)

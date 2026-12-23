@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity)
 
 # Cal.com · 会议时段预约
 
-**Reserve a meeting slot**
+**Reserve a meeting slot**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　伦敦的同事把会议定在晚上。东京同事应该在哪一天几点加入？请证明是同一场预约。
+> **给参与者的任务**　伦敦的同事把会议定在晚上。东京同事应该在哪一天几点加入？请证明是同一场预约。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-cal"></a>
 
-**User journey · 用户旅程**　A coordinator in London scheduling with Tokyo needs to communicate the correct date across midnight.
+**Same action · 同一步操作**　`Tokyo` → `May 06`
 
-**体验目标**　白底时段旁显示时区，跨日切换后确认页保留同一时刻。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design.png" width="49%" align="top" alt="Cal.com · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design-ux.png" width="49%" align="top" alt="Cal.com · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Tokyo**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design.png" width="100%" align="top" alt="Cal.com · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design-ux.png" width="100%" align="top" alt="Cal.com · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-cal)
+
+</details>
+
+Review the same appointment in both cities together. Mark the date rollover explicitly so changing display zones cannot reschedule the meeting. 把两地日期并排复核，标明东京已是次日，切换时区不改预约时刻。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ The reservation instant stays fixed.
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/cal/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L27)
-
-[![Cal.com · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/cal/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/productivity.js#L27)
 
 **Visual reference · 视觉参考**　White space, rounded controls and one black action suit a sequential selection.
 
 ## DESIGN.md + UX.md
 
-Review the same appointment in both cities together. Mark the date rollover explicitly so changing display zones cannot reschedule the meeting. 把两地日期并排复核，标明东京已是次日，切换时区不改预约时刻。
+**体验目标**　白底时段旁显示时区，跨日切换后确认页保留同一时刻。
 
 **Same action · 同一步操作**　`Tokyo` → `May 06`
 
@@ -66,11 +80,13 @@ Check both dates
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/cal/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L27)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/cal/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/cal-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/productivity.js#L27)
 
-[![Cal.com · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/cal-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A coordinator in London scheduling with Tokyo needs to communicate the correct date across midnight.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#cal`
 
@@ -106,6 +122,8 @@ Tokyo | Next day · 07:30
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Keep date and time zone beside available slots. Confirm the full local date before booking.
@@ -120,6 +138,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/cal.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L501) · [13. Localization](https://github.com/Billy775326/frontend-md/blob/main/UX.md#13-localization)
 
+[↑ Compare · 返回对照图](#user-content-example-cal)
+
 ---
 
-[← Basecamp](https://github.com/Billy775326/frontend-md/wiki/Example-basecamp) · [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity) · [Gamma →](https://github.com/Billy775326/frontend-md/wiki/Example-gamma)
+[← Basecamp](https://github.com/Billy775326/frontend-md/wiki/Example-basecamp) · [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#user-content-example-cal) · [Gamma →](https://github.com/Billy775326/frontend-md/wiki/Example-gamma)

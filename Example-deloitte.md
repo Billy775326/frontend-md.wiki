@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Enterprise & Consulting · 企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Enterprise & Consulting · 企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise)
 
 # Deloitte · 行业顾问匹配
 
-**Find an industry specialist**
+**Find an industry specialist**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　北部能源客户想咨询运营业务。开始填表再返回，哪些条件决定它会转给谁？
+> **给参与者的任务**　北部能源客户想咨询运营业务。开始填表再返回，哪些条件决定它会转给谁？
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-deloitte"></a>
 
-**User journey · 用户旅程**　An energy client wants to route an inquiry to the right regional team without re-entering the service.
+**Same action · 同一步操作**　`Start inquiry` → `Inquiry draft`
 
-**体验目标**　深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png" width="49%" align="top" alt="Deloitte · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png" width="49%" align="top" alt="Deloitte · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Start inquiry**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png" width="100%" align="top" alt="Deloitte · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png" width="100%" align="top" alt="Deloitte · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-deloitte)
+
+</details>
+
+Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft. 咨询草稿中可回看行业、地区和服务的分派路径，不覆盖已填主题。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ Back to matches
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/deloitte/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L1)
-
-[![Deloitte · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/deloitte/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L1)
 
 **Visual reference · 视觉参考**　Charcoal navigation, image overlays and a restrained sans ladder separate service areas.
 
 ## DESIGN.md + UX.md
 
-Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft. 咨询草稿中可回看行业、地区和服务的分派路径，不覆盖已填主题。
+**体验目标**　深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
 
 **Same action · 同一步操作**　`Start inquiry` → `Inquiry draft`
 
@@ -66,11 +80,13 @@ Back to matches
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L1)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L1)
 
-[![Deloitte · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　An energy client wants to route an inquiry to the right regional team without re-entering the service.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#deloitte`
 
@@ -105,6 +121,8 @@ Start inquiry
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Narrow by industry, service and region. Keep the chosen practice visible when opening an inquiry form.
@@ -119,6 +137,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/enterprise/deloitte.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L989) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
+[↑ Compare · 返回对照图](#user-content-example-deloitte)
+
 ---
 
-[Enterprise & Consulting · 企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) · [McKinsey →](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey)
+[Enterprise & Consulting · 企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise#user-content-example-deloitte) · [McKinsey →](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey)

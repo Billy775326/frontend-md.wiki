@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # OpenAI · 研究发布归档
 
-**Browse a publication archive**
+**Browse a publication archive**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　从去年的报告中找一篇水资源文章，读完回到同一批报告。你还需要重新找年份吗？
+> **给参与者的任务**　从去年的报告中找一篇水资源文章，读完回到同一批报告。你还需要重新找年份吗？
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-openai"></a>
 
-**User journey · 用户旅程**　A returning policy reader wants to open a water report without losing the year and format they used to find it.
+**Same action · 同一步操作**　`Reports only` → `1 report`
 
-**体验目标**　大图突出重点发布，其余按日期归档，从文章返回时恢复年份与筛选。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design.png" width="49%" align="top" alt="OpenAI · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design-ux.png" width="49%" align="top" alt="OpenAI · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Reports only**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design.png" width="100%" align="top" alt="OpenAI · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design-ux.png" width="100%" align="top" alt="OpenAI · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-openai)
+
+</details>
+
+Let the feature open in reading order without losing the archive query. Returning from the report should restore year and format. 在归档页打开报告摘要，返回时保留年份和格式筛选。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ Report · April 2025
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/openai-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/openai/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L146)
-
-[![OpenAI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/openai/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/openai-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L146)
 
 **Visual reference · 视觉参考**　Large imagery punctuates monochrome editorial pages. Pale utility surfaces keep secondary choices quiet.
 
 ## DESIGN.md + UX.md
 
-Let the feature open in reading order without losing the archive query. Returning from the report should restore year and format. 在归档页打开报告摘要，返回时保留年份和格式筛选。
+**体验目标**　大图突出重点发布，其余按日期归档，从文章返回时恢复年份与筛选。
 
 **Same action · 同一步操作**　`Reports only` → `1 report`
 
@@ -64,11 +78,13 @@ Read Water and cities
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/openai-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/openai/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L227)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/openai/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/openai-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L227)
 
-[![OpenAI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/openai-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A returning policy reader wants to open a water report without losing the year and format they used to find it.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#openai`
 
@@ -99,6 +115,8 @@ Report · Methods and data appendix
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Feature one release, then offer a dated index filtered by subject and content type. Keep the active year when returning from an article.
@@ -113,6 +131,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/openai.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L125) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 
+[↑ Compare · 返回对照图](#user-content-example-openai)
+
 ---
 
-[← Ollama](https://github.com/Billy775326/frontend-md/wiki/Example-ollama) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [OpenCode AI →](https://github.com/Billy775326/frontend-md/wiki/Example-opencode-ai)
+[← Ollama](https://github.com/Billy775326/frontend-md/wiki/Example-ollama) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-openai) · [OpenCode AI →](https://github.com/Billy775326/frontend-md/wiki/Example-opencode-ai)

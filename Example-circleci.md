@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure)
 
 # CircleCI · 偶发测试失败分析
 
-**Review flaky test history**
+**Review flaky test history**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　这次测试通过是否能证明开发者刚刚修过代码？请对照两次尝试给出理由。
+> **给参与者的任务**　这次测试通过是否能证明开发者刚刚修过代码？请对照两次尝试给出理由。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-circleci"></a>
 
-**User journey · 用户旅程**　A CI maintainer needs to decide whether a passing retry erased evidence of a flaky checkout test.
+**Same action · 同一步操作**　`Run again` → `Attempt 2 passed`
 
-**体验目标**　浅灰区排列历次结果，深蓝区看日志，重试通过保留失败记录。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png" width="49%" align="top" alt="CircleCI · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png" width="49%" align="top" alt="CircleCI · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Run again**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png" width="100%" align="top" alt="CircleCI · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png" width="100%" align="top" alt="CircleCI · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-circleci)
+
+</details>
+
+Pin the failed test output to the commit. Keep the timeout available after a passing rerun for comparison. 把首轮失败输出钉在提交号下，重跑成功后仍能核对超时原因。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -37,15 +53,13 @@ View first attempt
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/circleci-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/circleci/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L17)
-
-[![CircleCI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/circleci/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/circleci-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L17)
 
 **Visual reference · 视觉参考**　Light gray bands and deep navy panels create a natural boundary between summary and diagnostics.
 
 ## DESIGN.md + UX.md
 
-Pin the failed test output to the commit. Keep the timeout available after a passing rerun for comparison. 把首轮失败输出钉在提交号下，重跑成功后仍能核对超时原因。
+**体验目标**　浅灰区排列历次结果，深蓝区看日志，重试通过保留失败记录。
 
 **Same action · 同一步操作**　`Run again` → `Attempt 2 passed`
 
@@ -68,11 +82,13 @@ Pin first log
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/circleci-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/circleci/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L17)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/circleci/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/circleci-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L17)
 
-[![CircleCI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A CI maintainer needs to decide whether a passing retry erased evidence of a flaky checkout test.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#circleci`
 
@@ -106,6 +122,8 @@ checkout.spec · Timeout waiting for order summary
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Line up attempts by commit and expose the selected failure output below.
@@ -120,6 +138,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/circleci.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L349) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
+[↑ Compare · 返回对照图](#user-content-example-circleci)
+
 ---
 
-[← Algolia](https://github.com/Billy775326/frontend-md/wiki/Example-algolia) · [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure) · [ClickHouse →](https://github.com/Billy775326/frontend-md/wiki/Example-clickhouse)
+[← Algolia](https://github.com/Billy775326/frontend-md/wiki/Example-algolia) · [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure#user-content-example-circleci) · [ClickHouse →](https://github.com/Billy775326/frontend-md/wiki/Example-clickhouse)

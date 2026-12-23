@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)
 
 # Saint Laurent · 服装细节查看
 
-**Inspect garment details**
+**Inspect garment details**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　近看夹克的织纹，再返回整套造型。请指出刚才查看的颜色与尺码。
+> **给参与者的任务**　近看夹克的织纹，再返回整套造型。请指出刚才查看的颜色与尺码。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-ysl"></a>
 
-**User journey · 用户旅程**　A shopper wants to inspect the fabric of a saved jacket without losing size or finish.
+**Same action · 同一步操作**　`Inspect weave` → `Linen detail`
 
-**体验目标**　方正留白让服装图优先，放大控件避开细节，关闭后保留尺码配色。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design.png" width="49%" align="top" alt="Saint Laurent · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design-ux.png" width="49%" align="top" alt="Saint Laurent · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Inspect weave**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design.png" width="100%" align="top" alt="Saint Laurent · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design-ux.png" width="100%" align="top" alt="Saint Laurent · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-ysl)
+
+</details>
+
+Keep a minimal fitting note below the image. Carry color and size into the fabric inspection without covering the weave. 把试穿记录放在照片外，切换织物细节时保留色号和尺码。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -35,15 +51,13 @@ Back to jacket
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ysl/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L49)
-
-[![Saint Laurent · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ysl/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L49)
 
 **Visual reference · 视觉参考**　Small uppercase labels and square framing leave the photographs almost uninterrupted.
 
 ## DESIGN.md + UX.md
 
-Keep a minimal fitting note below the image. Carry color and size into the fabric inspection without covering the weave. 把试穿记录放在照片外，切换织物细节时保留色号和尺码。
+**体验目标**　方正留白让服装图优先，放大控件避开细节，关闭后保留尺码配色。
 
 **Same action · 同一步操作**　`Inspect weave` → `Linen detail`
 
@@ -67,11 +81,13 @@ Remember this look
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/ysl/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L109)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/ysl/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ysl-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/commerce.js#L109)
 
-[![Saint Laurent · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ysl-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A shopper wants to inspect the fabric of a saved jacket without losing size or finish.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ysl`
 
@@ -104,6 +120,8 @@ Look 08 saved · Espresso / 40
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Put zoom and material information outside the garment image. Retain the chosen size while examining alternate views.
@@ -118,6 +136,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/ysl.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L813) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
+[↑ Compare · 返回对照图](#user-content-example-ysl)
+
 ---
 
-[← Nike](https://github.com/Billy775326/frontend-md/wiki/Example-nike) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce) · [Shopify →](https://github.com/Billy775326/frontend-md/wiki/Example-shopify)
+[← Nike](https://github.com/Billy775326/frontend-md/wiki/Example-nike) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce#user-content-example-ysl) · [Shopify →](https://github.com/Billy775326/frontend-md/wiki/Example-shopify)

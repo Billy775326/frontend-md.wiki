@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # VoltAgent · 智能体事件排查
 
-**Inspect agent events**
+**Inspect agent events**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　你正在读一次超时，后面还有日志到达。读完怎样追上最新事件，期间漏了几条？
+> **给参与者的任务**　你正在读一次超时，后面还有日志到达。读完怎样追上最新事件，期间漏了几条？
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-voltagent"></a>
 
-**User journey · 用户旅程**　An on-call engineer needs to read one timeout while the event stream continues.
+**Same action · 同一步操作**　`Pause and inspect` → `3 newer events`
 
-**体验目标**　深色日志用亮绿定位当前事件，查看旧失败时暂停跟随并提示新增数量。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design.png" width="49%" align="top" alt="VoltAgent · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design-ux.png" width="49%" align="top" alt="VoltAgent · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Pause and inspect**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design.png" width="100%" align="top" alt="VoltAgent · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design-ux.png" width="100%" align="top" alt="VoltAgent · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-voltagent)
+
+</details>
+
+Isolate the failure line without consuming buffered events. Preserve the pause state and show the newer count while the filter is active. 单独查失败行时保留暂停位置和新事件计数，恢复跟随后仍可切回完整日志。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -35,15 +51,13 @@ Both images show the result of **Pause and inspect**. 两版在同一步截图�
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/voltagent-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/voltagent/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L235)
-
-[![VoltAgent · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/voltagent/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/voltagent-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L235)
 
 **Visual reference · 视觉参考**　An electric-green accent on near-black surfaces and editor mockups support concentrated log reading.
 
 ## DESIGN.md + UX.md
 
-Isolate the failure line without consuming buffered events. Preserve the pause state and show the newer count while the filter is active. 单独查失败行时保留暂停位置和新事件计数，恢复跟随后仍可切回完整日志。
+**体验目标**　深色日志用亮绿定位当前事件，查看旧失败时暂停跟随并提示新增数量。
 
 **Same action · 同一步操作**　`Pause and inspect` → `3 newer events`
 
@@ -68,11 +82,13 @@ Importer · All levels
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/voltagent-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/voltagent/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L358)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/voltagent/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/voltagent-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L358)
 
-[![VoltAgent · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/voltagent-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　An on-call engineer needs to read one timeout while the event stream continues.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#voltagent`
 
@@ -103,6 +119,8 @@ Pause and inspect
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Reserve green for the selected trace cursor. Pair each event with an explicit outcome and pause following the live tail during inspection.
@@ -117,6 +135,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/voltagent.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L181) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work)
 
+[↑ Compare · 返回对照图](#user-content-example-voltagent)
+
 ---
 
-[← v0](https://github.com/Billy775326/frontend-md/wiki/Example-v0) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [xAI →](https://github.com/Billy775326/frontend-md/wiki/Example-x-ai)
+[← v0](https://github.com/Billy775326/frontend-md/wiki/Example-v0) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-voltagent) · [xAI →](https://github.com/Billy775326/frontend-md/wiki/Example-x-ai)

@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # Jobright · 职位匹配初筛
 
-**Triage job matches**
+**Triage job matches**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　有个混合办公的职位想再考虑一下。找回它并指出作品集中哪项经验能证明匹配。
+> **给参与者的任务**　有个混合办公的职位想再考虑一下。找回它并指出作品集中哪项经验能证明匹配。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-jobright"></a>
 
-**User journey · 用户旅程**　A candidate screening hybrid roles wants to reconsider a dismissal after checking evidence from a portfolio.
+**Same action · 同一步操作**　`Dismiss` → `1 job hidden`
 
-**体验目标**　薄荷色分组区分待看和已看，职位旁列出匹配依据，撤销忽略后回原位。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design.png" width="49%" align="top" alt="Jobright · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design-ux.png" width="49%" align="top" alt="Jobright · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Dismiss**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design.png" width="100%" align="top" alt="Jobright · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design-ux.png" width="100%" align="top" alt="Jobright · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-jobright)
+
+</details>
+
+Show which portfolio evidence supports each recommendation. Hiding a role must remove its explanation and undo must restore the original rank. 按职位展开匹配证据，忽略后同步移除该条依据，撤销时按原排序恢复。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ Paper Studio · Experience with accessible components
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jobright-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/jobright/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L65)
-
-[![Jobright · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/jobright/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jobright-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L65)
 
 **Visual reference · 视觉参考**　Mint bands create clear groups while condensed display type gives titles prominence over supporting criteria.
 
 ## DESIGN.md + UX.md
 
-Show which portfolio evidence supports each recommendation. Hiding a role must remove its explanation and undo must restore the original rank. 按职位展开匹配证据，忽略后同步移除该条依据，撤销时按原排序恢复。
+**体验目标**　薄荷色分组区分待看和已看，职位旁列出匹配依据，撤销忽略后回原位。
 
 **Same action · 同一步操作**　`Dismiss` → `1 job hidden`
 
@@ -65,11 +79,13 @@ Paper Studio · Experience with accessible components
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jobright-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/jobright/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L117)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/jobright/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/jobright-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L117)
 
-[![Jobright · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/jobright-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A candidate screening hybrid roles wants to reconsider a dismissal after checking evidence from a portfolio.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#jobright`
 
@@ -107,6 +123,8 @@ Design engineer | Accessible forms
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Group jobs by review state and show a short reason for each match. Place Save alongside the job and offer recovery after dismissal.
@@ -121,6 +139,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/jobright.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L77) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load)
 
+[↑ Compare · 返回对照图](#user-content-example-jobright)
+
 ---
 
-[← Hugging Face](https://github.com/Billy775326/frontend-md/wiki/Example-huggingface) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [LangChain →](https://github.com/Billy775326/frontend-md/wiki/Example-langchain)
+[← Hugging Face](https://github.com/Billy775326/frontend-md/wiki/Example-huggingface) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-jobright) · [LangChain →](https://github.com/Billy775326/frontend-md/wiki/Example-langchain)

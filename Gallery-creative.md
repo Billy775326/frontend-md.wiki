@@ -1,11 +1,13 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Design & Creative Tools · 设计与创意工具
 
 <a name="examples"></a>
 
+[Airtable](#user-content-example-airtable) · [Clay](#user-content-example-clay) · [Dribbble](#user-content-example-dribbble) · [Figma](#user-content-example-figma) · [Framer](#user-content-example-framer) · [Miro](#user-content-example-miro) · [Sketch](#user-content-example-sketch) · [Webflow](#user-content-example-webflow)
+
 <details>
-<summary>Browse 8 examples · 按任务选择示例（8）</summary>
+<summary>All 8 walkthroughs · 按任务打开完整案例（8）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -24,32 +26,38 @@ Keep the artwork in view. Give each edit a clear target, a preview and a way to 
 
 把画布留给作品，明确每次修改对象，让用户能预览和恢复。
 
-Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
+Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
 
-两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
+<a name="example-airtable"></a>
 
 ## Airtable · 记录视图切换
 
-**Switch record views**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/airtable/UX.md)
+**Switch record views**　·　`Gallery` → `Gallery view`
 
-**User journey · 用户旅程**　An editor moves between a grid and gallery while approving a single asset.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design.png" width="49%" align="top" alt="Airtable · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design-ux.png" width="49%" align="top" alt="Airtable · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　色块区分视图，表格和画廊共享记录，切换后保留修改与选中项。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design.png)
 
-Both images show the result of **Gallery**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design.png" width="100%" align="top" alt="Airtable · DESIGN.md"></picture>
 
-Edit the stage on record 31 itself. Both the row and the illustrated card must show that edit, even after switching views.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design-ux.png)
 
-**Base example · 基础示例**　`Gallery` → `Gallery view`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airtable-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design-ux.png" width="100%" align="top" alt="Airtable · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Gallery` → `Gallery view`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/airtable-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-airtable)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Airtable · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design.png) | [![Airtable · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airtable-design-ux.png) |
+</details>
+
+Edit the stage on record 31 itself. Both the row and the illustrated card must show that edit, even after switching views. 直接改第 31 条的阶段，表格与画廊共享同一记录，切换后能撤回。
 
 <details>
 <summary>Try both pages · 试一试　Gallery</summary>
+
+An editor moves between a grid and gallery while approving a single asset.
+
+色块区分视图，表格和画廊共享记录，切换后保留修改与选中项。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Publication notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -59,34 +67,46 @@ Edit the stage on record 31 itself. Both the row and the illustrated card must s
 
 **UX.md**　`Approve Orbit` → `Approved`　·　Undo / 返回　`Undo approval`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L1)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L1)
+
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-airtable) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L1) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-airtable) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/airtable/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-clay"></a>
 
 ## Clay · 数据补全预览
 
-**Preview data enrichment**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/clay/UX.md)
+**Preview data enrichment**　·　`Keep original city` → `City preserved`
 
-**User journey · 用户旅程**　A data steward wants to retain a trusted city while accepting new company information.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design.png" width="49%" align="top" alt="Clay · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design-ux.png" width="49%" align="top" alt="Clay · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　彩色卡标记来源，原值与候选并排，只拒绝冲突字段。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design.png)
 
-Both images show the result of **Keep original city**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design.png" width="100%" align="top" alt="Clay · DESIGN.md"></picture>
 
-Separate missing values from conflicts before applying supplier data. Focus on the conflicting city without discarding the new headcount.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design-ux.png)
 
-**Base example · 基础示例**　`Keep original city` → `City preserved`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/clay-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design-ux.png" width="100%" align="top" alt="Clay · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Keep original city` → `City preserved`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/clay-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-clay)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Clay · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design.png) | [![Clay · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clay-design-ux.png) |
+</details>
+
+Separate missing values from conflicts before applying supplier data. Focus on the conflicting city without discarding the new headcount. 用冲突筛选只看两个不同的城市，保留原城市后仍可核对补齐的人数。
 
 <details>
 <summary>Try both pages · 试一试　Keep original city</summary>
+
+A data steward wants to retain a trusted city while accepting new company information.
+
+彩色卡标记来源，原值与候选并排，只拒绝冲突字段。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Merge policy**，按 Esc 返回，核对操作结果是否保留。
 
@@ -96,34 +116,46 @@ Separate missing values from conflicts before applying supplier data. Focus on t
 
 **UX.md**　`Conflicts only` → `1 conflict`　·　Undo / 返回　`All fields`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L20)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L12)
+
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-clay) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L20) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-clay) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/clay/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-dribbble"></a>
 
 ## Dribbble · 设计作品初选
 
-**Shortlist design work**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/dribbble/UX.md)
+**Shortlist design work**　·　`Save Orbit` → `2 saved`
 
-**User journey · 用户旅程**　A curator building a shortlist wants to check the author without losing a second saved design.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design.png" width="49%" align="top" alt="Dribbble · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design-ux.png" width="49%" align="top" alt="Dribbble · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　白底画廊保留收藏入口，查看作者后回到原作品与选择。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design.png)
 
-Both images show the result of **Save Orbit**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design.png" width="100%" align="top" alt="Dribbble · DESIGN.md"></picture>
 
-Let the artist credit open from the work without losing the shortlist. Keep the saved count in view during the detour.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design-ux.png)
 
-**Base example · 基础示例**　`Save Orbit` → `2 saved`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dribbble-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design-ux.png" width="100%" align="top" alt="Dribbble · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Save Orbit` → `2 saved`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dribbble-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-dribbble)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Dribbble · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design.png) | [![Dribbble · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dribbble-design-ux.png) |
+</details>
+
+Let the artist credit open from the work without losing the shortlist. Keep the saved count in view during the detour. 从作品署名进入作者视图，返回时保留搜索和收藏数量。
 
 <details>
 <summary>Try both pages · 试一试　Save Orbit</summary>
+
+A curator building a shortlist wants to check the author without losing a second saved design.
+
+白底画廊保留收藏入口，查看作者后回到原作品与选择。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Collection brief**，按 Esc 返回，核对操作结果是否保留。
 
@@ -133,34 +165,46 @@ Let the artist credit open from the work without losing the shortlist. Keep the 
 
 **UX.md**　`View Arun` → `Arun · Identity portfolio`　·　Undo / 返回　`Back to results`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L36)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L26)
+
+[15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dribbble) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L36) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-dribbble) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/dribbble/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-figma"></a>
 
 ## Figma · 设计稿批注审阅
 
-**Review spatial annotations**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/figma/UX.md)
+**Review spatial annotations**　·　`Zoom to pin 3` → `200% · Heading`
 
-**User journey · 用户旅程**　A collaborator needs to resolve one comment on a heading at high zoom and find it again.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design.png" width="49%" align="top" alt="Figma · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design-ux.png" width="49%" align="top" alt="Figma · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　黑白框架突出彩色画布，批注绑定元素，缩放后仍能定位。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design.png)
 
-Both images show the result of **Zoom to pin 3**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design.png" width="100%" align="top" alt="Figma · DESIGN.md"></picture>
 
-Bind resolution to pin 03 on the heading layer. Carry the state into close-up and allow reopening the discussion from the same pin.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design-ux.png)
 
-**Base example · 基础示例**　`Zoom to pin 3` → `200% · Heading`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/figma-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design-ux.png" width="100%" align="top" alt="Figma · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Zoom to pin 3` → `200% · Heading`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/figma-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-figma)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Figma · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design.png) | [![Figma · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/figma-design-ux.png) |
+</details>
+
+Bind resolution to pin 03 on the heading layer. Carry the state into close-up and allow reopening the discussion from the same pin. 把解决状态绑定到标题图层的 03 号批注，缩放后仍可重开该条讨论。
 
 <details>
 <summary>Try both pages · 试一试　Zoom to pin 3</summary>
+
+A collaborator needs to resolve one comment on a heading at high zoom and find it again.
+
+黑白框架突出彩色画布，批注绑定元素，缩放后仍能定位。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Layers**，按 Esc 返回，核对操作结果是否保留。
 
@@ -170,34 +214,46 @@ Bind resolution to pin 03 on the heading layer. Carry the state into close-up an
 
 **UX.md**　`Resolve pin 03` → `03 ✓`　·　Undo / 返回　`Reopen pin 03`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L47)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L42)
+
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-figma) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L47) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-figma) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/figma/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-framer"></a>
 
 ## Framer · 页面断点预览
 
-**Preview layout at different widths**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/framer/UX.md)
+**Preview layout at different widths**　·　`Set 624 px` → `624 px · Custom`
 
-**User journey · 用户旅程**　A designer investigating an intermediate layout needs a reference width and the difference in pixels.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design.png" width="49%" align="top" alt="Framer · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design-ux.png" width="49%" align="top" alt="Framer · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　黑色画板外放宽度控制，可直接输入非预设宽度并核对标尺。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design.png)
 
-Both images show the result of **Set 624 px**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design.png" width="100%" align="top" alt="Framer · DESIGN.md"></picture>
 
-Measure the actual specimen against its requested width. Keep the ruler outside the artboard so it does not change the measurement.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design-ux.png)
 
-**Base example · 基础示例**　`Set 624 px` → `624 px · Custom`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/framer-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design-ux.png" width="100%" align="top" alt="Framer · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Set 624 px` → `624 px · Custom`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/framer-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-framer)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Framer · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design.png) | [![Framer · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/framer-design-ux.png) |
+</details>
+
+Measure the actual specimen against its requested width. Keep the ruler outside the artboard so it does not change the measurement. 把标尺放在画板外，对照 800 像素设计宽度，切到非预设值时更新差额。
 
 <details>
 <summary>Try both pages · 试一试　Set 624 px</summary>
+
+A designer investigating an intermediate layout needs a reference width and the difference in pixels.
+
+黑色画板外放宽度控制，可直接输入非预设宽度并核对标尺。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Viewport notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -207,34 +263,46 @@ Measure the actual specimen against its requested width. Keep the ruler outside 
 
 **UX.md**　`Compare to desktop` → `100% of desktop`　·　Undo / 返回　`Hide ruler`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L63)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L56)
+
+[12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-framer) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L63) · [12. Responsive layouts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#12-responsive-layouts) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-framer) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/framer/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-miro"></a>
 
 ## Miro · 白板投票主持
 
-**Facilitate a board vote**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/miro/UX.md)
+**Facilitate a board vote**　·　`Move idea B` → `now in slot 1`
 
-**User journey · 用户旅程**　A workshop host needs a vote to follow an idea even after cards trade places.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design.png" width="49%" align="top" alt="Miro · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design-ux.png" width="49%" align="top" alt="Miro · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　亮黄会话栏显示余票，投票绑定白板对象，移动后票数不变。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design.png)
 
-Both images show the result of **Move idea B**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design.png" width="100%" align="top" alt="Miro · DESIGN.md"></picture>
 
-Tie each ballot to the idea ID. Moving B changes only its slot, while undoing the vote returns exactly one credit.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design-ux.png)
 
-**Base example · 基础示例**　`Move idea B` → `now in slot 1`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/miro-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design-ux.png" width="100%" align="top" alt="Miro · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Move idea B` → `now in slot 1`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/miro-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-miro)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Miro · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design.png) | [![Miro · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/miro-design-ux.png) |
+</details>
+
+Tie each ballot to the idea ID. Moving B changes only its slot, while undoing the vote returns exactly one credit. 投票绑定想法 B，移动位置不丢票，撤票时返还一次额度。
 
 <details>
 <summary>Try both pages · 试一试　Move idea B</summary>
+
+A workshop host needs a vote to follow an idea even after cards trade places.
+
+亮黄会话栏显示余票，投票绑定白板对象，移动后票数不变。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Facilitator notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -244,34 +312,46 @@ Tie each ballot to the idea ID. Moving B changes only its slot, while undoing th
 
 **UX.md**　`Vote for B` → `B · 5 votes`　·　Undo / 返回　`Withdraw vote`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L74)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L72)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-miro) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L74) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-miro) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/miro/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-sketch"></a>
 
 ## Sketch · 组件覆盖值比较
 
-**Compare symbol overrides**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/sketch/UX.md)
+**Compare symbol overrides**　·　`Reset label` → `Label restored`
 
-**User journey · 用户旅程**　A component designer needs to reset copy while preserving an intentional icon override.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design.png" width="49%" align="top" alt="Sketch · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design-ux.png" width="49%" align="top" alt="Sketch · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　灰底等比例并排展示母版与实例，单独重置文案时保留间距与图标。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design.png)
 
-Both images show the result of **Reset label**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design.png" width="100%" align="top" alt="Sketch · DESIGN.md"></picture>
 
-Offer independent resets for text and spacing with a live override count. The instance icon must survive either order of reset.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design-ux.png)
 
-**Base example · 基础示例**　`Reset label` → `Label restored`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sketch-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design-ux.png" width="100%" align="top" alt="Sketch · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Reset label` → `Label restored`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sketch-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-sketch)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Sketch · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design.png) | [![Sketch · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sketch-design-ux.png) |
+</details>
+
+Offer independent resets for text and spacing with a live override count. The instance icon must survive either order of reset. 文字与间距可以分别还原，联动剩余覆盖数，两项都还原后仍保留星形图标。
 
 <details>
 <summary>Try both pages · 试一试　Reset label</summary>
+
+A component designer needs to reset copy while preserving an intentional icon override.
+
+灰底等比例并排展示母版与实例，单独重置文案时保留间距与图标。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Override settings**，按 Esc 返回，核对操作结果是否保留。
 
@@ -281,34 +361,46 @@ Offer independent resets for text and spacing with a live override count. The in
 
 **UX.md**　`Reset padding` → `2 overrides`　·　Undo / 返回　`Restore padding`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L92)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L86)
+
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sketch) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L92) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-sketch) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/sketch/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-webflow"></a>
 
 ## Webflow · 站点发布检查
 
-**Check a site before publishing**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/webflow/UX.md)
+**Check a site before publishing**　·　`Fix missing title` → `2 blockers left`
 
-**User journey · 用户旅程**　A publisher needs to fix the title while keeping separate caption and footer problems visible.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png" width="49%" align="top" alt="Webflow · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png" width="49%" align="top" alt="Webflow · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png)
 
-Both images show the result of **Fix missing title**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png" width="100%" align="top" alt="Webflow · DESIGN.md"></picture>
 
-Let the caption blocker open its exact field in context. Retain the caption draft when fixing the independent title issue.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)
 
-**Base example · 基础示例**　`Fix missing title` → `2 blockers left`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png" width="100%" align="top" alt="Webflow · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Fix missing title` → `2 blockers left`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/webflow-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-webflow)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Webflow · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design.png) | [![Webflow · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/webflow-design-ux.png) |
+</details>
+
+Let the caption blocker open its exact field in context. Retain the caption draft when fixing the independent title issue. 从缺失说明定位到图片文本框，修复页面标题时不丢还未提交的说明。
 
 <details>
 <summary>Try both pages · 试一试　Fix missing title</summary>
+
+A publisher needs to fix the title while keeping separate caption and footer problems visible.
+
+深色边栏列出阻塞项，点击定位白色预览中的元素，修复后保留其他问题。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Release checklist**，按 Esc 返回，核对操作结果是否保留。
 
@@ -318,10 +410,14 @@ Let the caption blocker open its exact field in context. Retain the caption draf
 
 **UX.md**　`Inspect image 01` → `Caption for image 01`　·　Undo / 返回　`Close image field`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L105)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/creative.js#L105)
+
+[08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-webflow) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/creative.js#L105) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-webflow) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/webflow/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

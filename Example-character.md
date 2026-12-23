@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # Character.AI · 角色试聊
 
-**Try a conversation persona**
+**Try a conversation persona**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　想在京都找个歇脚喝茶的地方，又暂时不想注册。问到建议后离开保存流程，还能接着聊吗？
+> **给参与者的任务**　想在京都找个歇脚喝茶的地方，又暂时不想注册。问到建议后离开保存流程，还能接着聊吗？
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-character"></a>
 
-**User journey · 用户旅程**　A curious visitor wants a local tea recommendation before deciding whether the conversation merits an account.
+**Same action · 同一步操作**　`Keep conversation` → `Sign in to keep this chat`
 
-**体验目标**　浅灰底突出试聊内容，保存时再引导登录，关闭后保留所选角色和对话。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design.png" width="49%" align="top" alt="Character.AI · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design-ux.png" width="49%" align="top" alt="Character.AI · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Keep conversation**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design.png" width="100%" align="top" alt="Character.AI · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design-ux.png" width="100%" align="top" alt="Character.AI · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-character)
+
+</details>
+
+Let visitors steer a sample conversation before committing. Put the optional follow-up under the reply and keep it attached to its own topic through sign-in. 用话题胶囊切换试聊，把追问留在当前对话。取消保存后，继续刚才的话题。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -41,15 +57,13 @@ Evening routes
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/character/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/workspace.js#L45)
-
-[![Character.AI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/character/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/workspace.js#L45)
 
 **Visual reference · 视觉参考**　A pale zinc shell recedes behind a white sign-up card and one near-black pill.
 
 ## DESIGN.md + UX.md
 
-Let visitors steer a sample conversation before committing. Put the optional follow-up under the reply and keep it attached to its own topic through sign-in. 用话题胶囊切换试聊，把追问留在当前对话。取消保存后，继续刚才的话题。
+**体验目标**　浅灰底突出试聊内容，保存时再引导登录，关闭后保留所选角色和对话。
 
 **Same action · 同一步操作**　`Keep conversation` → `Sign in to keep this chat`
 
@@ -74,11 +88,13 @@ Guest session · Closing this prompt keeps the conversation on this page.
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/character/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/character/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
 
-[![Character.AI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/character-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A curious visitor wants a local tea recommendation before deciding whether the conversation merits an account.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#character`
 
@@ -117,6 +133,8 @@ Sign in to save · Free to explore
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Give a sample exchange the foreground. Offer a clearly labeled sign-in step when a visitor chooses to keep a conversation.
@@ -131,6 +149,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/character.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L21) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load)
 
+[↑ Compare · 返回对照图](#user-content-example-character)
+
 ---
 
-[← Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [Claude →](https://github.com/Billy775326/frontend-md/wiki/Example-claude)
+[← Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-character) · [Claude →](https://github.com/Billy775326/frontend-md/wiki/Example-claude)

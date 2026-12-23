@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive)
 
 # Ferrari · 赛事历史浏览
 
-**Browse racing heritage**
+**Browse racing heritage**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　不播放影片，找出 1984 年蒙扎的档案，再对比前一年同场地的记录。
+> **给参与者的任务**　不播放影片，找出 1984 年蒙扎的档案，再对比前一年同场地的记录。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-ferrari"></a>
 
-**User journey · 用户旅程**　A racing historian wants to read the correct Monza record with video turned off.
+**Same action · 同一步操作**　`1984 season` → `Monza · 1984`
 
-**体验目标**　深色影像与浅色史料交替，按赛季定位，无需播放也能读到赛事记录。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design.png" width="49%" align="top" alt="Ferrari · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design-ux.png" width="49%" align="top" alt="Ferrari · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **1984 season**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design.png" width="100%" align="top" alt="Ferrari · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design-ux.png" width="100%" align="top" alt="Ferrari · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-ferrari)
+
+</details>
+
+Let readers replace film with a chronological text index. Follow the selected season without starting playback. 可直接切到赛季文字索引，换年份时标出当季记录，全程不自动播放。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ Archive 84 · Chassis notes and pit log
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ferrari/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/automotive.js#L36)
-
-[![Ferrari · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/ferrari/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/automotive.js#L36)
 
 **Visual reference · 视觉参考**　Cinematic dark sequences alternate with bright editorial passages.
 
 ## DESIGN.md + UX.md
 
-Let readers replace film with a chronological text index. Follow the selected season without starting playback. 可直接切到赛季文字索引，换年份时标出当季记录，全程不自动播放。
+**体验目标**　深色影像与浅色史料交替，按赛季定位，无需播放也能读到赛事记录。
 
 **Same action · 同一步操作**　`1984 season` → `Monza · 1984`
 
@@ -67,11 +81,13 @@ Text archive
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/ferrari/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L50)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/ferrari/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ferrari-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/automotive.js#L50)
 
-[![Ferrari · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ferrari-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A racing historian wants to read the correct Monza record with video turned off.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ferrari`
 
@@ -104,6 +120,8 @@ Monza · 1984 | Chassis notes and pit log
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Use a season index to enter a story. Keep race dates and linked vehicle notes beside each chapter.
@@ -118,6 +136,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/ferrari.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1037) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 
+[↑ Compare · 返回对照图](#user-content-example-ferrari)
+
 ---
 
-[← Bugatti](https://github.com/Billy775326/frontend-md/wiki/Example-bugatti) · [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) · [Lamborghini →](https://github.com/Billy775326/frontend-md/wiki/Example-lamborghini)
+[← Bugatti](https://github.com/Billy775326/frontend-md/wiki/Example-bugatti) · [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive#user-content-example-ferrari) · [Lamborghini →](https://github.com/Billy775326/frontend-md/wiki/Example-lamborghini)

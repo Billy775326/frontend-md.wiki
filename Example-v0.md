@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
 
 # v0 · 生成页面迭代
 
-**Iterate on a generated screen**
+**Iterate on a generated screen**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　最新生成失败，客户想先看旧版再回到最近的可用版本。还有哪些工作可以找回？
+> **给参与者的任务**　最新生成失败，客户想先看旧版再回到最近的可用版本。还有哪些工作可以找回？
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-v0"></a>
 
-**User journey · 用户旅程**　A product owner needs to recover an earlier working preview without treating a failed build as the current version.
+**Same action · 同一步操作**　`Restore v1` → `v1 restored`
 
-**体验目标**　白色分栏并列需求和预览，生成失败保留已完成版本，恢复旧稿无需覆盖新稿。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design.png" width="49%" align="top" alt="v0 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png" width="49%" align="top" alt="v0 · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Restore v1**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design.png" width="100%" align="top" alt="v0 · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png" width="100%" align="top" alt="v0 · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-v0)
+
+</details>
+
+Preview the restore target beside the working build. A failed build stays in history and previewing v1 never overwrites v2. 恢复前并排看目标版本和当前可用版本。失败构建留在历史里，预览不改工作版本。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ v1 restored · v2 retained
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/v0/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L220)
-
-[![v0 · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/v0/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L220)
 
 **Visual reference · 视觉参考**　A single prompt and fine-edged white panels give the draft and its output separate frames.
 
 ## DESIGN.md + UX.md
 
-Preview the restore target beside the working build. A failed build stays in history and previewing v1 never overwrites v2. 恢复前并排看目标版本和当前可用版本。失败构建留在历史里，预览不改工作版本。
+**体验目标**　白色分栏并列需求和预览，生成失败保留已完成版本，恢复旧稿无需覆盖新稿。
 
 **Same action · 同一步操作**　`Restore v1` → `v1 restored`
 
@@ -67,11 +81,13 @@ v1 restored · v2 retained
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/v0/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L335)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/v0/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/v0-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L335)
 
-[![v0 · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/v0-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A product owner needs to recover an earlier working preview without treating a failed build as the current version.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#v0`
 
@@ -105,6 +121,8 @@ Restore v1
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Keep a preview beside the request. Give each generation its own revision and let a user restore one without losing later drafts.
@@ -119,6 +137,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/v0.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L173) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery)
 
+[↑ Compare · 返回对照图](#user-content-example-v0)
+
 ---
 
-[← Together AI](https://github.com/Billy775326/frontend-md/wiki/Example-together-ai) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai) · [VoltAgent →](https://github.com/Billy775326/frontend-md/wiki/Example-voltagent)
+[← Together AI](https://github.com/Billy775326/frontend-md/wiki/Example-together-ai) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-v0) · [VoltAgent →](https://github.com/Billy775326/frontend-md/wiki/Example-voltagent)

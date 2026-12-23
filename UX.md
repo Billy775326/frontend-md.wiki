@@ -8,7 +8,15 @@ Use the [offline example](https://github.com/Billy775326/frontend-md/wiki/Gettin
 
 Check **Simulate one failed save** in the footer. Choose **Rename**, type `Mobile support review` and press **Save**. The example simulates a confirmed failure before a write. It keeps the editor open, explains what to do and returns focus to the field.
 
-[![Failed save with the edited title intact and the error next to the field](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry.png)
+<details>
+<summary>Select the thumbnail to expand or collapse<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry.png" width="65%" alt="Failed save with the edited title intact and the error next to the field"></picture></summary>
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry.png" width="100%" alt="Failed save with the edited title intact and the error next to the field"></picture>
+
+[Open PNG](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/retry.png)
+
+</details>
 
 **Check the boundary** — Press Escape and cancel the discard confirmation. The editor should still contain your draft. An unchanged form can close without this prompt.
 
@@ -16,7 +24,15 @@ Check **Simulate one failed save** in the footer. Choose **Rename**, type `Mobil
 
 Save again. Look for the same ID in the confirmation and inspector. The name changes in both the list and detail. Both filtered matches remain visible, and keyboard focus returns to the renamed task.
 
-[![Confirmation and selected record both identify task 3 with the new name](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved.png)
+<details>
+<summary>Select the thumbnail to expand or collapse<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved.png" width="65%" alt="Confirmation and selected record both identify task 3 with the new name"></picture></summary>
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved.png" width="100%" alt="Confirmation and selected record both identify task 3 with the new name"></picture>
+
+[Open PNG](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/saved.png)
+
+</details>
 
 **Try a variation** — Rename it to `Support review` so the current filter excludes it. Use the offered action to clear the search and find the saved task. The saved record must keep ID #3.
 
@@ -24,13 +40,29 @@ Save again. Look for the same ID in the confirmation and inspector. The name cha
 
 Choose **Move to trash** for the renamed task. Read its name and the recovery limit. Cancel once, check the item is unchanged, then repeat and confirm.
 
-[![Confirmation names the task and says it can be restored until reload](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm.png)
+<details>
+<summary>Select the thumbnail to expand or collapse<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm.png" width="65%" alt="Confirmation names the task and says it can be restored until reload"></picture></summary>
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm.png" width="100%" alt="Confirmation names the task and says it can be restored until reload"></picture>
+
+[Open PNG](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/confirm.png)
+
+</details>
 
 ## 4. Restore the original record
 
 Open **Trash** and inspect the task. Choose **Restore** and **Back to tasks**. Look for the edited title and ID #3 in the original list. Switching collections clears the search.
 
-[![Trash shows the renamed task with a Restore action in its inspector](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash.png)
+<details>
+<summary>Select the thumbnail to expand or collapse<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash.png" width="65%" alt="Trash shows the renamed task with a Restore action in its inspector"></picture></summary>
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash.png" width="100%" alt="Trash shows the renamed task with a Restore action in its inspector"></picture>
+
+[Open PNG](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/previews/trash.png)
+
+</details>
 
 ## What to verify in a product
 

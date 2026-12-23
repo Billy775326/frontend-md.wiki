@@ -1,11 +1,13 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Backend, Database & DevOps · 后端、数据库与运维
 
 <a name="examples"></a>
 
+[Algolia](#user-content-example-algolia) · [CircleCI](#user-content-example-circleci) · [ClickHouse](#user-content-example-clickhouse) · [Composio](#user-content-example-composio) · [Databricks](#user-content-example-databricks) · [Docker](#user-content-example-docker) · [HashiCorp](#user-content-example-hashicorp) · [Mixpanel](#user-content-example-mixpanel) · [MongoDB](#user-content-example-mongodb) · [Netlify](#user-content-example-netlify) · [Oracle](#user-content-example-oracle) · [PlanetScale](#user-content-example-planetscale) · [PostHog](#user-content-example-posthog) · [Prisma](#user-content-example-prisma) · [Sanity](#user-content-example-sanity) · [Sentry](#user-content-example-sentry) · [Snowflake](#user-content-example-snowflake) · [Supabase](#user-content-example-supabase)
+
 <details>
-<summary>Browse 18 examples · 按任务选择示例（18）</summary>
+<summary>All 18 walkthroughs · 按任务打开完整案例（18）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -34,32 +36,38 @@ Preserve resource identity as telemetry changes. Distinguish a requested operati
 
 数据刷新时保持资源身份，分清已请求、执行中和已确认。
 
-Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
+Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
 
-两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
+<a name="example-algolia"></a>
 
 ## Algolia · 搜索相关性调优
 
-**Tune search relevance**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/algolia/UX.md)
+**Tune search relevance**　·　`Boost title` → `Moved up 2`
 
-**User journey · 用户旅程**　A merchandiser needs to know who loses visibility when a title boost promotes one product.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design.png" width="49%" align="top" alt="Algolia · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design-ux.png" width="49%" align="top" alt="Algolia · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色区固定查询，浅色双列对照排名，调权时保留原基线。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design.png)
 
-Both images show the result of **Boost title**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design.png" width="100%" align="top" alt="Algolia · DESIGN.md"></picture>
 
-Keep the original ranks fixed and expose directional changes for all hits. A boost should reveal displaced products as well as the winner.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design-ux.png)
 
-**Base example · 基础示例**　`Boost title` → `Moved up 2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/algolia-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design-ux.png" width="100%" align="top" alt="Algolia · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Boost title` → `Moved up 2`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/algolia-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-algolia)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Algolia · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design.png) | [![Algolia · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/algolia-design-ux.png) |
+</details>
+
+Keep the original ranks fixed and expose directional changes for all hits. A boost should reveal displaced products as well as the winner. 按原排名对齐每项变化，调权后同时看出提升项和被挤下去的结果。
 
 <details>
 <summary>Try both pages · 试一试　Boost title</summary>
+
+A merchandiser needs to know who loses visibility when a title boost promotes one product.
+
+深色区固定查询，浅色双列对照排名，调权时保留原基线。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Query settings**，按 Esc 返回，核对操作结果是否保留。
 
@@ -69,34 +77,46 @@ Keep the original ranks fixed and expose directional changes for all hits. A boo
 
 **UX.md**　`Show movement` → `No rank changes`　·　Undo / 返回　`Hide movement`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L1)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L1)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-algolia) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L1) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-algolia) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/algolia/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-circleci"></a>
 
 ## CircleCI · 偶发测试失败分析
 
-**Review flaky test history**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/circleci/UX.md)
+**Review flaky test history**　·　`Run again` → `Attempt 2 passed`
 
-**User journey · 用户旅程**　A CI maintainer needs to decide whether a passing retry erased evidence of a flaky checkout test.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png" width="49%" align="top" alt="CircleCI · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png" width="49%" align="top" alt="CircleCI · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　浅灰区排列历次结果，深蓝区看日志，重试通过保留失败记录。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png)
 
-Both images show the result of **Run again**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png" width="100%" align="top" alt="CircleCI · DESIGN.md"></picture>
 
-Pin the failed test output to the commit. Keep the timeout available after a passing rerun for comparison.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png)
 
-**Base example · 基础示例**　`Run again` → `Attempt 2 passed`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/circleci-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png" width="100%" align="top" alt="CircleCI · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Run again` → `Attempt 2 passed`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/circleci-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-circleci)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![CircleCI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design.png) | [![CircleCI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/circleci-design-ux.png) |
+</details>
+
+Pin the failed test output to the commit. Keep the timeout available after a passing rerun for comparison. 把首轮失败输出钉在提交号下，重跑成功后仍能核对超时原因。
 
 <details>
 <summary>Try both pages · 试一试　Run again</summary>
+
+A CI maintainer needs to decide whether a passing retry erased evidence of a flaky checkout test.
+
+浅灰区排列历次结果，深蓝区看日志，重试通过保留失败记录。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Test context**，按 Esc 返回，核对操作结果是否保留。
 
@@ -106,34 +126,46 @@ Pin the failed test output to the commit. Keep the timeout available after a pas
 
 **UX.md**　`Pin first log` → `20dc · Attempt 1`　·　Undo / 返回　`Unpin log`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L17)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L17)
+
+[08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-circleci) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L17) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-circleci) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/circleci/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-clickhouse"></a>
 
 ## ClickHouse · 查询性能排查
 
-**Inspect query performance**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/clickhouse/UX.md)
+**Inspect query performance**　·　`Sort by rows` → `Largest scan first`
 
-**User journey · 用户旅程**　A query analyst needs to separate elapsed time from scan volume without switching the query under inspection.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design.png" width="49%" align="top" alt="ClickHouse · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design-ux.png" width="49%" align="top" alt="ClickHouse · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　亮黄突出当前指标，按扫描量排序后仍用查询标识关联详情。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design.png)
 
-Both images show the result of **Sort by rows**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design.png" width="100%" align="top" alt="ClickHouse · DESIGN.md"></picture>
 
-Compare the largest scan with the longest duration by query ID. A pinned query must remain the reference when the sort changes.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design-ux.png)
 
-**Base example · 基础示例**　`Sort by rows` → `Largest scan first`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/clickhouse-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design-ux.png" width="100%" align="top" alt="ClickHouse · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Sort by rows` → `Largest scan first`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/clickhouse-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-clickhouse)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![ClickHouse · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design.png) | [![ClickHouse · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/clickhouse-design-ux.png) |
+</details>
+
+Compare the largest scan with the longest duration by query ID. A pinned query must remain the reference when the sort changes. 固定 q71，排序变化时按 ID 比较扫描量与耗时，避免把新首行当成原查询。
 
 <details>
 <summary>Try both pages · 试一试　Sort by rows</summary>
+
+A query analyst needs to separate elapsed time from scan volume without switching the query under inspection.
+
+亮黄突出当前指标，按扫描量排序后仍用查询标识关联详情。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Query window**，按 Esc 返回，核对操作结果是否保留。
 
@@ -143,34 +175,46 @@ Compare the largest scan with the longest duration by query ID. A pinned query m
 
 **UX.md**　`Compare with q93` → `67 M more rows`　·　Undo / 返回　`Close query comparison`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L27)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L32)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-clickhouse) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L27) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-clickhouse) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/clickhouse/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-composio"></a>
 
 ## Composio · 外部工具接入
 
-**Connect an integration**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/composio/UX.md)
+**Connect an integration**　·　`Cancel authorization` → `Disconnected`
 
-**User journey · 用户旅程**　A workspace owner wants to back out of a calendar authorization without granting even partial access.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design.png" width="49%" align="top" alt="Composio · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png" width="49%" align="top" alt="Composio · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色面板先列目标账号与权限，蓝色连接操作取消后保持未连接。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design.png)
 
-Both images show the result of **Cancel authorization**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design.png" width="100%" align="top" alt="Composio · DESIGN.md"></picture>
 
-Translate requested access into a read and write summary beside the target account. After cancellation show that neither permission was granted.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png)
 
-**Base example · 基础示例**　`Cancel authorization` → `Disconnected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/composio-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png" width="100%" align="top" alt="Composio · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Cancel authorization` → `Disconnected`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/composio-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-composio)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Composio · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design.png) | [![Composio · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/composio-design-ux.png) |
+</details>
+
+Translate requested access into a read and write summary beside the target account. After cancellation show that neither permission was granted. 按读写分解本次授权，取消后显示未授予任何权限，防止把申请当成已连接。
 
 <details>
 <summary>Try both pages · 试一试　Cancel authorization</summary>
+
+A workspace owner wants to back out of a calendar authorization without granting even partial access.
+
+深色面板先列目标账号与权限，蓝色连接操作取消后保持未连接。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Access details**，按 Esc 返回，核对操作结果是否保留。
 
@@ -180,34 +224,46 @@ Translate requested access into a read and write summary beside the target accou
 
 **UX.md**　`Review permission scope` → `Read requested`　·　Undo / 返回　`Hide scope`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L49)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L47)
+
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-composio) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L49) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-composio) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/composio/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-databricks"></a>
 
 ## Databricks · 数据血缘追溯
 
-**Trace a dataset upstream**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/databricks/UX.md)
+**Trace a dataset upstream**　·　`Trace upstream` → `orders_raw`
 
-**User journey · 用户旅程**　A steward investigating a sales discrepancy needs the exact raw ancestor of a cleaned table.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design.png" width="49%" align="top" alt="Databricks · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design-ux.png" width="49%" align="top" alt="Databricks · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　暖灰分区固定数据集，等宽路径逐层追溯，返回时保留版本。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design.png)
 
-Both images show the result of **Trace upstream**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design.png" width="100%" align="top" alt="Databricks · DESIGN.md"></picture>
 
-Turn the lineage path into a versioned job trace. Preserve the original dataset revision as earlier ancestors come into view.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design-ux.png)
 
-**Base example · 基础示例**　`Trace upstream` → `orders_raw`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/databricks-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design-ux.png" width="100%" align="top" alt="Databricks · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Trace upstream` → `orders_raw`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/databricks-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-databricks)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Databricks · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design.png) | [![Databricks · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/databricks-design-ux.png) |
+</details>
+
+Turn the lineage path into a versioned job trace. Preserve the original dataset revision as earlier ancestors come into view. 沿血缘逐层查任务，固定目标数据版本，返回上一层时收起更早的链路。
 
 <details>
 <summary>Try both pages · 试一试　Trace upstream</summary>
+
+A steward investigating a sales discrepancy needs the exact raw ancestor of a cleaned table.
+
+暖灰分区固定数据集，等宽路径逐层追溯，返回时保留版本。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Data catalogue**，按 Esc 返回，核对操作结果是否保留。
 
@@ -217,34 +273,46 @@ Turn the lineage path into a versioned job trace. Preserve the original dataset 
 
 **UX.md**　`Show job path` → `28 → sales_daily`　·　Undo / 返回　`Hide job path`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L62)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L67)
+
+[02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-databricks) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L62) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-databricks) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/databricks/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-docker"></a>
 
 ## Docker · 容器镜像选择
 
-**Select a container image**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/docker/UX.md)
+**Select a container image**　·　`ARM64` → `sha256:1f9d`
 
-**User journey · 用户旅程**　A developer pulling a sample image for an ARM laptop needs its matching immutable digest.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design.png" width="49%" align="top" alt="Docker · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design-ux.png" width="49%" align="top" alt="Docker · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色命令区联动平台和标签，切换架构后核对复制的摘要。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design.png)
 
-Both images show the result of **ARM64**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design.png" width="100%" align="top" alt="Docker · DESIGN.md"></picture>
 
-Inspect the architecture and digest as one pull target. Flag abbreviated digests as previews so the sample cannot be mistaken for a runnable command.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design-ux.png)
 
-**Base example · 基础示例**　`ARM64` → `sha256:1f9d`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/docker-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design-ux.png" width="100%" align="top" alt="Docker · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`ARM64` → `sha256:1f9d`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/docker-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-docker)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Docker · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design.png) | [![Docker · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/docker-design-ux.png) |
+</details>
+
+Inspect the architecture and digest as one pull target. Flag abbreviated digests as previews so the sample cannot be mistaken for a runnable command. 架构和摘要成对核对，切换平台后更新两者，截断摘要只用于预览。
 
 <details>
 <summary>Try both pages · 试一试　ARM64</summary>
+
+A developer pulling a sample image for an ARM laptop needs its matching immutable digest.
+
+深色命令区联动平台和标签，切换架构后核对复制的摘要。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Image details**，按 Esc 返回，核对操作结果是否保留。
 
@@ -254,34 +322,46 @@ Inspect the architecture and digest as one pull target. Flag abbreviated digests
 
 **UX.md**　`Inspect target` → `amd64 · 7c23`　·　Undo / 返回　`Close target`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L73)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L85)
+
+[03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-docker) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L73) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-docker) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/docker/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-hashicorp"></a>
 
 ## HashiCorp · 基础设施变更审核
 
-**Review infrastructure changes**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/hashicorp/UX.md)
+**Review infrastructure changes**　·　`Removals only` → `1 of 3 changes`
 
-**User journey · 用户旅程**　An operator needs to isolate destructive plan entries while retaining the total scope of a staging change.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design.png" width="49%" align="top" alt="HashiCorp · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png" width="49%" align="top" alt="HashiCorp · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　产品色标识工具，文字区分增减，筛选删除项仍能看到整体变更量。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design.png)
 
-Both images show the result of **Removals only**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design.png" width="100%" align="top" alt="HashiCorp · DESIGN.md"></picture>
 
-Keep the destructive resource name in a dedicated review line. Summarize the whole plan separately from the active filter.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png)
 
-**Base example · 基础示例**　`Removals only` → `1 of 3 changes`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/hashicorp-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png" width="100%" align="top" alt="HashiCorp · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Removals only` → `1 of 3 changes`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/hashicorp-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-hashicorp)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![HashiCorp · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design.png) | [![HashiCorp · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hashicorp-design-ux.png) |
+</details>
+
+Keep the destructive resource name in a dedicated review line. Summarize the whole plan separately from the active filter. 单独核对将删除的资源，筛选仅删除项时依然可见整体增改删数量。
 
 <details>
 <summary>Try both pages · 试一试　Removals only</summary>
+
+An operator needs to isolate destructive plan entries while retaining the total scope of a staging change.
+
+产品色标识工具，文字区分增减，筛选删除项仍能看到整体变更量。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Workspace**，按 Esc 返回，核对操作结果是否保留。
 
@@ -291,34 +371,46 @@ Keep the destructive resource name in a dedicated review line. Summarize the who
 
 **UX.md**　`Review removal` → `1 add · 1 edit · 1 delete`　·　Undo / 返回　`Close removal review`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L87)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L100)
+
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hashicorp) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L87) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-hashicorp) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/hashicorp/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-mixpanel"></a>
 
 ## Mixpanel · 漏斗流失分析
 
-**Investigate funnel drop-off**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/mixpanel/UX.md)
+**Investigate funnel drop-off**　·　`Returning` → `96 / 120`
 
-**User journey · 用户旅程**　A growth analyst needs to compare abandonment across cohorts of unequal sizes.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design.png" width="49%" align="top" alt="Mixpanel · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design-ux.png" width="49%" align="top" alt="Mixpanel · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　浅色刻度对齐漏斗步骤，切换人群后同步核对分母与时间窗。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design.png)
 
-Both images show the result of **Returning**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design.png" width="100%" align="top" alt="Mixpanel · DESIGN.md"></picture>
 
-Show loss at each transition alongside overall conversion. Recalculate drop-offs from the selected cohort within the same seven days.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design-ux.png)
 
-**Base example · 基础示例**　`Returning` → `96 / 120`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mixpanel-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design-ux.png" width="100%" align="top" alt="Mixpanel · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Returning` → `96 / 120`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mixpanel-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-mixpanel)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Mixpanel · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design.png) | [![Mixpanel · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mixpanel-design-ux.png) |
+</details>
+
+Show loss at each transition alongside overall conversion. Recalculate drop-offs from the selected cohort within the same seven days. 按漏斗相邻步骤计算流失人数，切换访客群后分母和流失值一起变化。
 
 <details>
 <summary>Try both pages · 试一试　Returning</summary>
+
+A growth analyst needs to compare abandonment across cohorts of unequal sizes.
+
+浅色刻度对齐漏斗步骤，切换人群后同步核对分母与时间窗。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Funnel definition**，按 Esc 返回，核对操作结果是否保留。
 
@@ -328,34 +420,46 @@ Show loss at each transition alongside overall conversion. Recalculate drop-offs
 
 **UX.md**　`Show drop-offs` → `240 before start`　·　Undo / 返回　`Hide drop-offs`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L95)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L115)
+
+[08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mixpanel) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L95) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-mixpanel) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/mixpanel/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-mongodb"></a>
 
 ## MongoDB · 嵌套文档浏览
 
-**Explore nested documents**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/mongodb/UX.md)
+**Explore nested documents**　·　`Expand item 1` → `items[1].city`
 
-**User journey · 用户旅程**　A developer needs to identify the second shipping item without accidentally addressing the first object.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png" width="49%" align="top" alt="MongoDB · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png" width="49%" align="top" alt="MongoDB · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　浅色树形区显示字段类型，复制嵌套路径保留数组下标。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png)
 
-Both images show the result of **Expand item 1**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png" width="100%" align="top" alt="MongoDB · DESIGN.md"></picture>
 
-Switch the field path between dot syntax and JSON Pointer. Preserve the selected array position when descending into city.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png)
 
-**Base example · 基础示例**　`Expand item 1` → `items[1].city`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mongodb-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png" width="100%" align="top" alt="MongoDB · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Expand item 1` → `items[1].city`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mongodb-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-mongodb)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![MongoDB · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design.png) | [![MongoDB · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mongodb-design-ux.png) |
+</details>
+
+Switch the field path between dot syntax and JSON Pointer. Preserve the selected array position when descending into city. 在点路径与 JSON Pointer 间切换，展开数组对象后保留下标与字段名。
 
 <details>
 <summary>Try both pages · 试一试　Expand item 1</summary>
+
+A developer needs to identify the second shipping item without accidentally addressing the first object.
+
+浅色树形区显示字段类型，复制嵌套路径保留数组下标。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Collection**，按 Esc 返回，核对操作结果是否保留。
 
@@ -365,34 +469,46 @@ Switch the field path between dot syntax and JSON Pointer. Preserve the selected
 
 **UX.md**　`Use JSON Pointer` → `/items/1`　·　Undo / 返回　`Use dot path`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L107)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L134)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mongodb) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L107) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-mongodb) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/mongodb/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-netlify"></a>
 
 ## Netlify · 站点预览验收
 
-**Review a site preview**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/netlify/UX.md)
+**Review a site preview**　·　`Finish newer build` → `Build 42 ready`
 
-**User journey · 用户旅程**　A reviewer writing feedback must keep the preview attached to the build originally inspected.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png" width="49%" align="top" alt="Netlify · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png" width="49%" align="top" alt="Netlify · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　白色预览区固定构建版本，出现新构建也不替换正在验收的页面。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png)
 
-Both images show the result of **Finish newer build**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png" width="100%" align="top" alt="Netlify · DESIGN.md"></picture>
 
-Record review notes against build 41. A newer build may announce readiness but must never inherit a draft for the older preview.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)
 
-**Base example · 基础示例**　`Finish newer build` → `Build 42 ready`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/netlify-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png" width="100%" align="top" alt="Netlify · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Finish newer build` → `Build 42 ready`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/netlify-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-netlify)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Netlify · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design.png) | [![Netlify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/netlify-design-ux.png) |
+</details>
+
+Record review notes against build 41. A newer build may announce readiness but must never inherit a draft for the older preview. 验收意见绑定固定的构建 41，新构建就绪时不迁移草稿。
 
 <details>
 <summary>Try both pages · 试一试　Finish newer build</summary>
+
+A reviewer writing feedback must keep the preview attached to the build originally inspected.
+
+白色预览区固定构建版本，出现新构建也不替换正在验收的页面。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Build context**，按 Esc 返回，核对操作结果是否保留。
 
@@ -402,34 +518,46 @@ Record review notes against build 41. A newer build may announce readiness but m
 
 **UX.md**　`Annotate build 41` → `Review for #41`　·　Undo / 返回　`Hide review note`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L120)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L148)
+
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-netlify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L120) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-netlify) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/netlify/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-oracle"></a>
 
 ## Oracle · 采购单据核对
 
-**Reconcile purchase records**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/oracle/UX.md)
+**Reconcile purchase records**　·　`Inspect mismatch` → `Receipt R-12`
 
-**User journey · 用户旅程**　An accounts clerk wants to reconcile a cable invoice with the quantity actually received.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design.png" width="49%" align="top" alt="Oracle · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design-ux.png" width="49%" align="top" alt="Oracle · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　暖灰分层并排核对订单、收货与发票，展开差异仍保留原值。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design.png)
 
-Both images show the result of **Inspect mismatch**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design.png" width="100%" align="top" alt="Oracle · DESIGN.md"></picture>
 
-Restrict reconciliation to rows with unequal quantities. Show the outstanding unit count beside each exception before inspecting its receipt.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design-ux.png)
 
-**Base example · 基础示例**　`Inspect mismatch` → `Receipt R-12`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/oracle-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design-ux.png" width="100%" align="top" alt="Oracle · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Inspect mismatch` → `Receipt R-12`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/oracle-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-oracle)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Oracle · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design.png) | [![Oracle · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oracle-design-ux.png) |
+</details>
+
+Restrict reconciliation to rows with unequal quantities. Show the outstanding unit count beside each exception before inspecting its receipt. 只列出数量不一致的货品，带上差额再核对收货单，退出后恢复原清单。
 
 <details>
 <summary>Try both pages · 试一试　Inspect mismatch</summary>
+
+An accounts clerk wants to reconcile a cable invoice with the quantity actually received.
+
+暖灰分层并排核对订单、收货与发票，展开差异仍保留原值。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Source documents**，按 Esc 返回，核对操作结果是否保留。
 
@@ -439,34 +567,46 @@ Restrict reconciliation to rows with unequal quantities. Show the outstanding un
 
 **UX.md**　`Only exceptions` → `4 cables outstanding`　·　Undo / 返回　`All items`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L133)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L159)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oracle) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L133) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-oracle) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/oracle/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-planetscale"></a>
 
 ## PlanetScale · 数据库分支差异检查
 
-**Compare schema branches**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/planetscale/UX.md)
+**Compare schema branches**　·　`Swap branches` → `DROP COLUMN`
 
-**User journey · 用户旅程**　A schema reviewer needs to catch a change that becomes destructive when branch direction reverses.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design.png" width="49%" align="top" alt="PlanetScale · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design-ux.png" width="49%" align="top" alt="PlanetScale · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　等宽差异区固定源和目标，交换分支后对应列的增减方向翻转。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design.png)
 
-Both images show the result of **Swap branches**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design.png" width="100%" align="top" alt="PlanetScale · DESIGN.md"></picture>
 
-Keep an explicit before and after schema beside the diff. Reversing branches must also reverse which side would lose values.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design-ux.png)
 
-**Base example · 基础示例**　`Swap branches` → `DROP COLUMN`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/planetscale-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design-ux.png" width="100%" align="top" alt="PlanetScale · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Swap branches` → `DROP COLUMN`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/planetscale-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-planetscale)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![PlanetScale · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design.png) | [![PlanetScale · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/planetscale-design-ux.png) |
+</details>
+
+Keep an explicit before and after schema beside the diff. Reversing branches must also reverse which side would lose values. 在差异下核对源和目标字段，交换分支时列的存在状态和数据风险同时翻转。
 
 <details>
 <summary>Try both pages · 试一试　Swap branches</summary>
+
+A schema reviewer needs to catch a change that becomes destructive when branch direction reverses.
+
+等宽差异区固定源和目标，交换分支后对应列的增减方向翻转。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Schema notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -476,34 +616,46 @@ Keep an explicit before and after schema beside the diff. Reversing branches mus
 
 **UX.md**　`Compare schemas` → `region absent`　·　Undo / 返回　`Hide schemas`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L148)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L173)
+
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-planetscale) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L148) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-planetscale) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/planetscale/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-posthog"></a>
 
 ## PostHog · 会话回放定位
 
-**Link a replay to an event**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/posthog/UX.md)
+**Link a replay to an event**　·　`Inspect error` → `00:42 paused`
 
-**User journey · 用户旅程**　A researcher needs to inspect a checkout error without moving an earlier bookmark.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design.png" width="49%" align="top" alt="PostHog · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design-ux.png" width="49%" align="top" alt="PostHog · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　暖色边栏承载事件说明，定位错误后从原时间继续回放。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design.png)
 
-Both images show the result of **Inspect error**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design.png" width="100%" align="top" alt="PostHog · DESIGN.md"></picture>
 
-Bookmark playback before seeking to the error. Offer a return to the captured time without forcing replay from the beginning.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design-ux.png)
 
-**Base example · 基础示例**　`Inspect error` → `00:42 paused`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/posthog-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design-ux.png" width="100%" align="top" alt="PostHog · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Inspect error` → `00:42 paused`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/posthog-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-posthog)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![PostHog · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design.png) | [![PostHog · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/posthog-design-ux.png) |
+</details>
+
+Bookmark playback before seeking to the error. Offer a return to the captured time without forcing replay from the beginning. 查错前记下当前时间，定位错误后仍可回到刚才的播放点。
 
 <details>
 <summary>Try both pages · 试一试　Inspect error</summary>
+
+A researcher needs to inspect a checkout error without moving an earlier bookmark.
+
+暖色边栏承载事件说明，定位错误后从原时间继续回放。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Recording**，按 Esc 返回，核对操作结果是否保留。
 
@@ -513,34 +665,46 @@ Bookmark playback before seeking to the error. Offer a return to the captured ti
 
 **UX.md**　`Bookmark 00:06` → `Saved · 00:06`　·　Undo / 返回　`Clear bookmark`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L156)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L200)
+
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-posthog) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L156) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-posthog) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/posthog/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-prisma"></a>
 
 ## Prisma · 数据模型关系查看
 
-**Inspect model relations**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/prisma/UX.md)
+**Inspect model relations**　·　`Follow manager` → `manager.manager`
 
-**User journey · 用户旅程**　A developer following a self-referencing manager relation needs to return by record identity.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design.png" width="49%" align="top" alt="Prisma · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design-ux.png" width="49%" align="top" alt="Prisma · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　白色卡片只展开相邻关系，自引用可逐级返回，避免无限展开。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design.png)
 
-Both images show the result of **Follow manager**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design.png" width="100%" align="top" alt="Prisma · DESIGN.md"></picture>
 
-Label every hop by record ID and depth. A self-reference should extend the breadcrumb by one level, with a direct return to Kai.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design-ux.png)
 
-**Base example · 基础示例**　`Follow manager` → `manager.manager`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/prisma-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design-ux.png" width="100%" align="top" alt="Prisma · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Follow manager` → `manager.manager`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/prisma-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-prisma)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Prisma · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design.png) | [![Prisma · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/prisma-design-ux.png) |
+</details>
+
+Label every hop by record ID and depth. A self-reference should extend the breadcrumb by one level, with a direct return to Kai. 自引用关系按深度和记录编号逐级展开，可直接回到上一级用户。
 
 <details>
 <summary>Try both pages · 试一试　Follow manager</summary>
+
+A developer following a self-referencing manager relation needs to return by record identity.
+
+白色卡片只展开相邻关系，自引用可逐级返回，避免无限展开。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Model fields**，按 Esc 返回，核对操作结果是否保留。
 
@@ -550,34 +714,46 @@ Label every hop by record ID and depth. A self-reference should extend the bread
 
 **UX.md**　`Trace record IDs` → `Depth 1 · Kai`　·　Undo / 返回　`Hide ID path`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L165)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L214)
+
+[02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-prisma) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L165) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-prisma) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/prisma/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-sanity"></a>
 
 ## Sanity · 内容发布前预览
 
-**Preview editorial changes**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sanity/UX.md)
+**Preview editorial changes**　·　`Receive late preview` → `Older response ignored`
 
-**User journey · 用户旅程**　An editor waiting for two previews needs to know which revision is safe to review.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design.png" width="49%" align="top" alt="Sanity · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png" width="49%" align="top" alt="Sanity · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色面板标注预览修订，迟到响应不得覆盖新内容。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design.png)
 
-Both images show the result of **Receive late preview**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design.png" width="100%" align="top" alt="Sanity · DESIGN.md"></picture>
 
-Expose request order alongside the preview revision. When a stale response arrives, record the discard and retain the newer article.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png)
 
-**Base example · 基础示例**　`Receive late preview` → `Older response ignored`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sanity-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png" width="100%" align="top" alt="Sanity · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Receive late preview` → `Older response ignored`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sanity-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-sanity)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Sanity · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design.png) | [![Sanity · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sanity-design-ux.png) |
+</details>
+
+Expose request order alongside the preview revision. When a stale response arrives, record the discard and retain the newer article. 用请求记录核对返回顺序，迟到的旧预览标记为已丢弃，正文仍绑定新修订。
 
 <details>
 <summary>Try both pages · 试一试　Receive late preview</summary>
+
+An editor waiting for two previews needs to know which revision is safe to review.
+
+深色面板标注预览修订，迟到响应不得覆盖新内容。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Document**，按 Esc 返回，核对操作结果是否保留。
 
@@ -587,34 +763,46 @@ Expose request order alongside the preview revision. When a stale response arriv
 
 **UX.md**　`Trace requests` → `v18 → displayed`　·　Undo / 返回　`Close trace`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L175)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L232)
+
+[08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sanity) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L175) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-sanity) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sanity/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-sentry"></a>
 
 ## Sentry · 重复异常分诊
 
-**Prioritize recurring errors**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sentry/UX.md)
+**Prioritize recurring errors**　·　`Sort by users` → `Most users first`
 
-**User journey · 用户旅程**　An incident lead needs to distinguish the noisiest exception from the one affecting the most people.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png" width="49%" align="top" alt="Sentry · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png" width="49%" align="top" alt="Sentry · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　紫色背景突出当前异常组，事件数和影响人数分列，排序保留堆栈归属。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png)
 
-Both images show the result of **Sort by users**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png" width="100%" align="top" alt="Sentry · DESIGN.md"></picture>
 
-Compare frequency against reach on separate scales. Keep the active stack tied to Login even if Upload moves to the first row.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png)
 
-**Base example · 基础示例**　`Sort by users` → `Most users first`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sentry-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png" width="100%" align="top" alt="Sentry · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Sort by users` → `Most users first`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/sentry-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-sentry)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Sentry · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design.png) | [![Sentry · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/sentry-design-ux.png) |
+</details>
+
+Compare frequency against reach on separate scales. Keep the active stack tied to Login even if Upload moves to the first row. 分别标出高频故障和受影响人数最多的故障，改排序时保留登录异常堆栈。
 
 <details>
 <summary>Try both pages · 试一试　Sort by users</summary>
+
+An incident lead needs to distinguish the noisiest exception from the one affecting the most people.
+
+紫色背景突出当前异常组，事件数和影响人数分列，排序保留堆栈归属。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Tracking window**，按 Esc 返回，核对操作结果是否保留。
 
@@ -624,34 +812,46 @@ Compare frequency against reach on separate scales. Keep the active stack tied t
 
 **UX.md**　`Compare impact` → `Widest reach`　·　Undo / 返回　`Close impact`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L186)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L243)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-sentry) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L186) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-sentry) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/sentry/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-snowflake"></a>
 
 ## Snowflake · 计算用量核对
 
-**Inspect compute usage**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/snowflake/UX.md)
+**Inspect compute usage**　·　`Inspect spike` → `May 03`
 
-**User journey · 用户旅程**　A warehouse analyst reconciling overnight usage needs to place a spike on the right local day.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design.png" width="49%" align="top" alt="Snowflake · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png" width="49%" align="top" alt="Snowflake · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　冷灰分区按时间对齐用量，跨日峰值展开时标明日期和时区。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design.png)
 
-Both images show the result of **Inspect spike**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design.png" width="100%" align="top" alt="Snowflake · DESIGN.md"></picture>
 
-Translate the whole cross-midnight interval to a single explicit offset. Keep the job ID and usage fixed while labels roll to the next date.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png)
 
-**Base example · 基础示例**　`Inspect spike` → `May 03`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/snowflake-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png" width="100%" align="top" alt="Snowflake · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Inspect spike` → `May 03`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/snowflake-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-snowflake)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Snowflake · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design.png) | [![Snowflake · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/snowflake-design-ux.png) |
+</details>
+
+Translate the whole cross-midnight interval to a single explicit offset. Keep the job ID and usage fixed while labels roll to the next date. 对整段跨日数据统一换算时区，日期随偏移更新，任务号和用量不变。
 
 <details>
 <summary>Try both pages · 试一试　Inspect spike</summary>
+
+A warehouse analyst reconciling overnight usage needs to place a spike on the right local day.
+
+冷灰分区按时间对齐用量，跨日峰值展开时标明日期和时区。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Metering**，按 Esc 返回，核对操作结果是否保留。
 
@@ -661,34 +861,46 @@ Translate the whole cross-midnight interval to a single explicit offset. Keep th
 
 **UX.md**　`Use UTC+08` → `06:00`　·　Undo / 返回　`Return to UTC`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L208)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L262)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-snowflake) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L208) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-snowflake) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/snowflake/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-supabase"></a>
 
 ## Supabase · 数据库单行编辑
 
-**Edit a database row**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/supabase/UX.md)
+**Edit a database row**　·　`Reverse sort` → `Descending`
 
-**User journey · 用户旅程**　An administrator editing a city must keep the draft on its original row after the grid reverses.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design.png" width="49%" align="top" alt="Supabase · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design-ux.png" width="49%" align="top" alt="Supabase · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　绿色保存只作用于当前主键，表格重新排序不改变编辑对象。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design.png)
 
-Both images show the result of **Reverse sort**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design.png" width="100%" align="top" alt="Supabase · DESIGN.md"></picture>
 
-Review the draft against the row primary key before saving. Keep the pending value tied to #7 even when Tokyo becomes the first record.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design-ux.png)
 
-**Base example · 基础示例**　`Reverse sort` → `Descending`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/supabase-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design-ux.png" width="100%" align="top" alt="Supabase · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Reverse sort` → `Descending`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/supabase-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-supabase)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Supabase · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design.png) | [![Supabase · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/supabase-design-ux.png) |
+</details>
+
+Review the draft against the row primary key before saving. Keep the pending value tied to #7 even when Tokyo becomes the first record. 保存前按主键核对修改，倒序后草稿仍指向 7 号记录，返回可继续编辑。
 
 <details>
 <summary>Try both pages · 试一试　Reverse sort</summary>
+
+An administrator editing a city must keep the draft on its original row after the grid reverses.
+
+绿色保存只作用于当前主键，表格重新排序不改变编辑对象。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Table schema**，按 Esc 返回，核对操作结果是否保留。
 
@@ -698,10 +910,14 @@ Review the draft against the row primary key before saving. Keep the pending val
 
 **UX.md**　`Review row #7` → `Pending · #7`　·　Undo / 返回　`Edit draft`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L216)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/infrastructure.js#L283)
+
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-supabase) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L216) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-supabase) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/supabase/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

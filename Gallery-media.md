@@ -1,11 +1,13 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Media & Consumer Tech · 媒体与消费科技
 
 <a name="examples"></a>
 
+[1win](#user-content-example-1win) · [Al Jazeera](#user-content-example-aljazeera) · [Apple](#user-content-example-apple) · [DJI](#user-content-example-dji) · [Ghost](#user-content-example-ghost) · [HP](#user-content-example-hp) · [IBM](#user-content-example-ibm) · [NVIDIA](#user-content-example-nvidia) · [Oura](#user-content-example-oura) · [Pinterest](#user-content-example-pinterest) · [PlayStation](#user-content-example-playstation) · [SpaceX](#user-content-example-spacex) · [Spotify](#user-content-example-spotify) · [Suno](#user-content-example-suno) · [The Verge](#user-content-example-theverge) · [Threads](#user-content-example-threads) · [Uber](#user-content-example-uber) · [Vodafone](#user-content-example-vodafone) · [WIRED](#user-content-example-wired)
+
 <details>
-<summary>Browse 19 examples · 按任务选择示例（19）</summary>
+<summary>All 19 walkthroughs · 按任务打开完整案例（19）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -35,32 +37,38 @@ Keep the reader, viewer or shopper oriented when content changes. Preserve the c
 
 更新内容时保留正在看的条目、阅读位置或播放时间，按媒介选择控制方式。
 
-Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
+Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
 
-两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
+<a name="example-1win"></a>
 
 ## 1win · 实时赛程跟踪
 
-**Follow a live fixture board**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/1win/UX.md)
+**Follow a live fixture board**　·　`Refresh scores` → `Orchard 2`
 
-**User journey · 用户旅程**　A spectator following one pitch needs to stay on that fixture when another score changes.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design.png" width="49%" align="top" alt="1win · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png" width="49%" align="top" alt="1win · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色密集赛程用文字配状态色，比分刷新后固定当前赛事与焦点。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design.png)
 
-Both images show the result of **Refresh scores**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design.png" width="100%" align="top" alt="1win · DESIGN.md"></picture>
 
-Follow one fixture by pitch ID through a score update. Let the reader isolate City and Park without losing the surrounding schedule.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png)
 
-**Base example · 基础示例**　`Refresh scores` → `Orchard 2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/1win-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png" width="100%" align="top" alt="1win · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Refresh scores` → `Orchard 2`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/1win-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-1win)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![1win · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design.png) | [![1win · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/1win-design-ux.png) |
+</details>
+
+Follow one fixture by pitch ID through a score update. Let the reader isolate City and Park without losing the surrounding schedule. 按场次锁定 02 号球场，比分刷新后保留关注对象，退出后恢复全场赛程。
 
 <details>
 <summary>Try both pages · 试一试　Refresh scores</summary>
+
+A spectator following one pitch needs to stay on that fixture when another score changes.
+
+深色密集赛程用文字配状态色，比分刷新后固定当前赛事与焦点。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Matchday**，按 Esc 返回，核对操作结果是否保留。
 
@@ -70,34 +78,46 @@ Follow one fixture by pitch ID through a score update. Let the reader isolate Ci
 
 **UX.md**　`Follow pitch 02` → `Pitch 02 · 63′`　·　Undo / 返回　`All fixtures`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L1)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L1)
+
+[10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-1win) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L1) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-1win) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/1win/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-aljazeera"></a>
 
 ## Al Jazeera · 突发事件跟进
 
-**Follow a developing story**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/aljazeera/UX.md)
+**Follow a developing story**　·　`Show 3 updates` → `10:45`
 
-**User journey · 用户旅程**　A commuter reading an earlier dispatch wants to see what happened next without losing the update they were reading.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design.png" width="49%" align="top" alt="Al Jazeera · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png" width="49%" align="top" alt="Al Jazeera · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　橙色栏目条标出直播更新，阅读旧消息时先提示条数，主动加载后再插入。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design.png)
 
-Both images show the result of **Show 3 updates**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design.png" width="100%" align="top" alt="Al Jazeera · DESIGN.md"></picture>
 
-Let a reader mark the current bulletin before loading updates. Keep the earlier headline directly reachable as newer entries arrive.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png)
 
-**Base example · 基础示例**　`Show 3 updates` → `10:45`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/aljazeera-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png" width="100%" align="top" alt="Al Jazeera · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Show 3 updates` → `10:45`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/aljazeera-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-aljazeera)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Al Jazeera · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design.png) | [![Al Jazeera · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/aljazeera-design-ux.png) |
+</details>
+
+Let a reader mark the current bulletin before loading updates. Keep the earlier headline directly reachable as newer entries arrive. 先记住 10:30 的报道，再加载积压消息，仍可在原文旁找到阅读标记。
 
 <details>
 <summary>Try both pages · 试一试　Show 3 updates</summary>
+
+A commuter reading an earlier dispatch wants to see what happened next without losing the update they were reading.
+
+橙色栏目条标出直播更新，阅读旧消息时先提示条数，主动加载后再插入。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Background**，按 Esc 返回，核对操作结果是否保留。
 
@@ -107,71 +127,93 @@ Let a reader mark the current bulletin before loading updates. Keep the earlier 
 
 **UX.md**　`Mark 10:30` → `Marked · 10:30`　·　Undo / 返回　`Remove marker`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L16)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L18)
+
+[10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L16) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/aljazeera/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-apple"></a>
 
 ## Apple · 产品配置选择
 
-**Compare product configurations**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/apple/UX.md)
+**Compare product configurations**　·　`512 GB` → `512 GB selected`
 
-**User journey · 用户旅程**　Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png" width="49%" align="top" alt="Apple · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png" width="49%" align="top" alt="Apple · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　看外观、比容量、复核选择是同一段体验。切换角度和返回展台不会改变选择，复核也不会创建订单。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png)
 
-Both images show the result of **512 GB**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png" width="100%" align="top" alt="Apple · DESIGN.md"></picture>
 
-Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png)
 
-**Base example · 基础示例**　`512 GB` → `512 GB selected`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png" width="100%" align="top" alt="Apple · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`512 GB` → `512 GB selected`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/apple-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-apple)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Apple · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design.png) | [![Apple · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/apple-design-ux.png) |
+</details>
+
+Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size. 仅对比存储容量，屏幕和银色外观合并为共同项，选择变化时更新高亮。
 
 <details>
 <summary>Try both pages · 试一试　512 GB</summary>
+
+Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together.
+
+看外观、比容量、复核选择是同一段体验。切换角度和返回展台不会改变选择，复核也不会创建订单。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Specifications**，按 Esc 返回，核对操作结果是否保留。
 
 选 512 GB，查看两档的差异，切到背面后复核配置。返回时验证机身角度、银色和容量都保留。
 
-Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together.
-
 **UX.md**　`Compare storage` → `Twice the space`　·　Undo / 返回　`Close storage comparison`
+
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/apple.js#L1)
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/apple.js#L1)
 
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
+
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/apple.js#L1) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-apple) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/apple/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-dji"></a>
 
 ## DJI · 摄影设备选型
 
-**Match a camera to a shot**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/dji/UX.md)
+**Match a camera to a shot**　·　`Coast` → `24 mm`
 
-**User journey · 用户旅程**　A videographer choosing a coastal shot needs the lens details that belong to that frame.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png" width="49%" align="top" alt="DJI · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png" width="49%" align="top" alt="DJI · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　方形样片紧邻拍摄参数，切换场景后设备与镜头同步变化。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png)
 
-Both images show the result of **Coast**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png" width="100%" align="top" alt="DJI · DESIGN.md"></picture>
 
-Keep the frame and its capture settings together. Use a contact sheet to compare focal lengths without losing which camera took each shot.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png)
 
-**Base example · 基础示例**　`Coast` → `24 mm`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dji-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png" width="100%" align="top" alt="DJI · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Coast` → `24 mm`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dji-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-dji)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![DJI · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design.png) | [![DJI · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dji-design-ux.png) |
+</details>
+
+Keep the frame and its capture settings together. Use a contact sheet to compare focal lengths without losing which camera took each shot. 对照样片时把机身和镜头参数固定在各自照片下，当前场景单独标记。
 
 <details>
 <summary>Try both pages · 试一试　Coast</summary>
+
+A videographer choosing a coastal shot needs the lens details that belong to that frame.
+
+方形样片紧邻拍摄参数，切换场景后设备与镜头同步变化。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Shoot notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -181,34 +223,46 @@ Keep the frame and its capture settings together. Use a contact sheet to compare
 
 **UX.md**　`Compare shots` → `Coast · Air 2`　·　Undo / 返回　`Single frame`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L26)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L29)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dji) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L26) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-dji) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/dji/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-ghost"></a>
 
 ## Ghost · 邮件简报审稿
 
-**Review a newsletter draft**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ghost/UX.md)
+**Review a newsletter draft**　·　`Send test` → `Preview sent to editor`
 
-**User journey · 用户旅程**　An editor testing a newsletter needs confirmation that subscribers have yet to receive it.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design.png" width="49%" align="top" alt="Ghost · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png" width="49%" align="top" alt="Ghost · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　正文与发送区分离，测试投递和全量发送显示不同受众与状态。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design.png)
 
-Both images show the result of **Send test**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design.png" width="100%" align="top" alt="Ghost · DESIGN.md"></picture>
 
-Separate test delivery from the subscriber count. Keep the full audience visibly pending after the editor receives the test.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)
 
-**Base example · 基础示例**　`Send test` → `Preview sent to editor`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ghost-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png" width="100%" align="top" alt="Ghost · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Send test` → `Preview sent to editor`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ghost-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-ghost)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Ghost · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design.png) | [![Ghost · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ghost-design-ux.png) |
+</details>
+
+Separate test delivery from the subscriber count. Keep the full audience visibly pending after the editor receives the test. 核对测试与正式收件范围，试发后订阅者投递数仍为零。
 
 <details>
 <summary>Try both pages · 试一试　Send test</summary>
+
+An editor testing a newsletter needs confirmation that subscribers have yet to receive it.
+
+正文与发送区分离，测试投递和全量发送显示不同受众与状态。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Publication**，按 Esc 返回，核对操作结果是否保留。
 
@@ -218,34 +272,46 @@ Separate test delivery from the subscriber count. Keep the full audience visibly
 
 **UX.md**　`Audit recipients` → `0 of 1,208`　·　Undo / 返回　`Close audit`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L34)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L49)
+
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L34) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-ghost) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ghost/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-hp"></a>
 
 ## HP · 设备支持查询
 
-**Find support for a device**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/hp/UX.md)
+**Find support for a device**　·　`Studio 14` → `Driver 14B`
 
-**User journey · 用户旅程**　A technician needs the driver for a visually similar laptop with a different model number.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design.png" width="49%" align="top" alt="HP · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png" width="49%" align="top" alt="HP · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　蓝色查询入口先确认设备和系统，切换型号时清除旧下载项。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design.png)
 
-Both images show the result of **Studio 14**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design.png" width="100%" align="top" alt="HP · DESIGN.md"></picture>
 
-Tie the package check to model and OS together. Update the package identifier when the model changes so old downloads cannot carry over.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png)
 
-**Base example · 基础示例**　`Studio 14` → `Driver 14B`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/hp-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png" width="100%" align="top" alt="HP · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Studio 14` → `Driver 14B`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/hp-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-hp)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![HP · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design.png) | [![HP · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/hp-design-ux.png) |
+</details>
+
+Tie the package check to model and OS together. Update the package identifier when the model changes so old downloads cannot carry over. 型号与系统共同决定驱动包，换机后复核包名，防止沿用旧下载。
 
 <details>
 <summary>Try both pages · 试一试　Studio 14</summary>
+
+A technician needs the driver for a visually similar laptop with a different model number.
+
+蓝色查询入口先确认设备和系统，切换型号时清除旧下载项。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Installation notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -255,71 +321,93 @@ Tie the package check to model and OS together. Update the package identifier wh
 
 **UX.md**　`Verify package` → `13 → 13A`　·　Undo / 返回　`Close package check`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L45)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L69)
+
+[03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-hp) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L45) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-hp) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/hp/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-ibm"></a>
 
 ## IBM · 跨行比较监测批次
 
-**Compare monitoring runs**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md)
+**Compare monitoring runs**　·　`Search visibility` → `Task #2`
 
-**User journey · 用户旅程**　Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png" width="49%" align="top" alt="IBM · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png" width="49%" align="top" alt="IBM · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　不用逐个进入详情就能判断进度。维护动作只作用于已核对的任务，取消后仍然回到原来的筛选结果。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)
 
-Both images show the result of **Search visibility**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png" width="100%" align="top" alt="IBM · DESIGN.md"></picture>
 
-Keep task names as the row entry and compare planned versus remaining work by model. Leave editing out of running rows.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)
 
-**Base example · 基础示例**　`Search visibility` → `Task #2`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png" width="100%" align="top" alt="IBM · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Search visibility` → `Task #2`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/ibm-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-ibm)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![IBM · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png) | [![IBM · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png) |
+</details>
+
+Keep task names as the row entry and compare planned versus remaining work by model. Leave editing out of running rows. 用任务名进入详情，在表格原位切换剩余题数。运行中不放编辑和删除入口。
 
 <details>
 <summary>Try both pages · 试一试　Search visibility</summary>
+
+Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task.
+
+不用逐个进入详情就能判断进度。维护动作只作用于已核对的任务，取消后仍然回到原来的筛选结果。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Monitoring plan**，按 Esc 返回，核对操作结果是否保留。
 
 先比较剩余题数，再筛选 Atlas。打开已完成的任务，清空名称触发校验，取消并返回。核对原名、查询条件和焦点，再验证运行中任务没有改名按钮。
 
-Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task.
-
 **UX.md**　`Show remaining questions` → `8 left`　·　Undo / 返回　`Show progress`
+
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1)
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1)
 
+[04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
+
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/ibm.js#L1) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/ibm/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-nvidia"></a>
 
 ## NVIDIA · 性能基准对比
 
-**Compare benchmark results**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/nvidia/UX.md)
+**Compare benchmark results**　·　`Compare 4K` → `Different resolutions`
 
-**User journey · 用户旅程**　A workstation buyer wants to compare frame rates without rewarding a lower resolution.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design.png" width="49%" align="top" alt="NVIDIA · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design-ux.png" width="49%" align="top" alt="NVIDIA · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　黑色标题下用白底对齐性能条，测试条件不同先标差异再比较。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design.png)
 
-Both images show the result of **Compare 4K**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design.png" width="100%" align="top" alt="NVIDIA · DESIGN.md"></picture>
 
-Calculate a frame-rate gap only at matched resolution. Suspend the result while showing why a mixed-resolution ranking would mislead.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design-ux.png)
 
-**Base example · 基础示例**　`Compare 4K` → `Different resolutions`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nvidia-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design-ux.png" width="100%" align="top" alt="NVIDIA · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Compare 4K` → `Different resolutions`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nvidia-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-nvidia)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![NVIDIA · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design.png) | [![NVIDIA · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nvidia-design-ux.png) |
+</details>
+
+Calculate a frame-rate gap only at matched resolution. Suspend the result while showing why a mixed-resolution ranking would mislead. 同分辨率才显示帧率差，切到 4K 后立即撤下旧差值并说明条件不一致。
 
 <details>
 <summary>Try both pages · 试一试　Compare 4K</summary>
+
+A workstation buyer wants to compare frame rates without rewarding a lower resolution.
+
+黑色标题下用白底对齐性能条，测试条件不同先标差异再比较。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Test setup**，按 Esc 返回，核对操作结果是否保留。
 
@@ -329,34 +417,46 @@ Calculate a frame-rate gap only at matched resolution. Suspend the result while 
 
 **UX.md**　`Calculate FPS gap` → `9 fps`　·　Undo / 返回　`Hide gap`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L59)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L84)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L59) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-nvidia) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/nvidia/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-oura"></a>
 
 ## Oura · 每日趋势回顾
 
-**Review a daily trend**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/oura/UX.md)
+**Review a daily trend**　·　`Remove Wednesday` → `Wednesday missing`
 
-**User journey · 用户旅程**　A wearer reviewing a week wants to tell a missing recording from a measured low point.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design.png" width="49%" align="top" alt="Oura · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png" width="49%" align="top" alt="Oura · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　大地色摘要联动日期，缺测保留断点并说明原因。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design.png)
 
-Both images show the result of **Remove Wednesday**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design.png" width="100%" align="top" alt="Oura · DESIGN.md"></picture>
 
-Pair the visual week with a count of recorded days. Retain the missing day in the sequence and exclude it from coverage.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png)
 
-**Base example · 基础示例**　`Remove Wednesday` → `Wednesday missing`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/oura-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png" width="100%" align="top" alt="Oura · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Remove Wednesday` → `Wednesday missing`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/oura-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-oura)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Oura · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design.png) | [![Oura · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/oura-design-ux.png) |
+</details>
+
+Pair the visual week with a count of recorded days. Retain the missing day in the sequence and exclude it from coverage. 用覆盖天数解释缺测，周三仍占原位置，缺失值不会按零计算。
 
 <details>
 <summary>Try both pages · 试一试　Remove Wednesday</summary>
+
+A wearer reviewing a week wants to tell a missing recording from a measured low point.
+
+大地色摘要联动日期，缺测保留断点并说明原因。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Coverage**，按 Esc 返回，核对操作结果是否保留。
 
@@ -366,34 +466,46 @@ Pair the visual week with a count of recorded days. Retain the missing day in th
 
 **UX.md**　`Check coverage` → `7 of 7 days`　·　Undo / 返回　`Close coverage`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L70)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L95)
+
+[08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L70) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/oura/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-pinterest"></a>
 
 ## Pinterest · 灵感素材收藏
 
-**Collect visual references**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/pinterest/UX.md)
+**Collect visual references**　·　`Save to Travel` → `Saved to Travel`
 
-**User journey · 用户旅程**　A traveler collecting inspiration needs to verify that Harbor reached the intended board.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design.png" width="49%" align="top" alt="Pinterest · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design-ux.png" width="49%" align="top" alt="Pinterest · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　瀑布流保留可聚焦收藏入口，预览返回按图片标识恢复位置。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design.png)
 
-Both images show the result of **Save to Travel**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design.png" width="100%" align="top" alt="Pinterest · DESIGN.md"></picture>
 
-Inspect the Travel board without unmounting the gallery. Update membership immediately as the Harbor image is saved or removed.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design-ux.png)
 
-**Base example · 基础示例**　`Save to Travel` → `Saved to Travel`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/pinterest-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design-ux.png" width="100%" align="top" alt="Pinterest · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Save to Travel` → `Saved to Travel`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/pinterest-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-pinterest)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Pinterest · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design.png) | [![Pinterest · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/pinterest-design-ux.png) |
+</details>
+
+Inspect the Travel board without unmounting the gallery. Update membership immediately as the Harbor image is saved or removed. 在瀑布流原位预览旅行收藏夹，保存和移除港口图时同步更新。
 
 <details>
 <summary>Try both pages · 试一试　Save to Travel</summary>
+
+A traveler collecting inspiration needs to verify that Harbor reached the intended board.
+
+瀑布流保留可聚焦收藏入口，预览返回按图片标识恢复位置。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Board notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -403,34 +515,46 @@ Inspect the Travel board without unmounting the gallery. Update membership immed
 
 **UX.md**　`Preview Travel board` → `No Harbor pin`　·　Undo / 返回　`Close board`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L92)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L115)
+
+[14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L92) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-pinterest) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/pinterest/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-playstation"></a>
 
 ## PlayStation · 游戏版本内容核对
 
-**Check game edition contents**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/playstation/UX.md)
+**Check game edition contents**　·　`Previous console` → `Expansion unavailable`
 
-**User journey · 用户旅程**　A returning player wants to know whether a premium edition includes usable content on an older console.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design.png" width="49%" align="top" alt="PlayStation · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png" width="49%" align="top" alt="PlayStation · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　明暗章节间集中对齐平台和版本内容，切换平台解释不可用附加项。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design.png)
 
-Both images show the result of **Previous console**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design.png" width="100%" align="top" alt="PlayStation · DESIGN.md"></picture>
 
-Let a buyer focus on edition differences. Preserve hardware selection and explain when the extra content cannot run.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)
 
-**Base example · 基础示例**　`Previous console` → `Expansion unavailable`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/playstation-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png" width="100%" align="top" alt="PlayStation · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Previous console` → `Expansion unavailable`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/playstation-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-playstation)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![PlayStation · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design.png) | [![PlayStation · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/playstation-design-ux.png) |
+</details>
+
+Let a buyer focus on edition differences. Preserve hardware selection and explain when the extra content cannot run. 比较版本时隐藏相同内容，切换旧主机后不能把不兼容扩展算成增值内容。
 
 <details>
 <summary>Try both pages · 试一试　Previous console</summary>
+
+A returning player wants to know whether a premium edition includes usable content on an older console.
+
+明暗章节间集中对齐平台和版本内容，切换平台解释不可用附加项。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Edition guide**，按 Esc 返回，核对操作结果是否保留。
 
@@ -440,34 +564,46 @@ Let a buyer focus on edition differences. Preserve hardware selection and explai
 
 **UX.md**　`Edition differences` → `Expansion only`　·　Undo / 返回　`Full contents`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L104)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L126)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L104) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-playstation) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/playstation/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-spacex"></a>
 
 ## SpaceX · 任务时间线跟踪
 
-**Track a mission timeline**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spacex/UX.md)
+**Track a mission timeline**　·　`Delay 30 min` → `14:30 UTC`
 
-**User journey · 用户旅程**　A viewer following a delayed launch needs to update a local reminder without resuming video.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design.png" width="49%" align="top" alt="SpaceX · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png" width="49%" align="top" alt="SpaceX · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　黑色影像下保留独立时间线，暂停视频后仍可查看延期状态和时区。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design.png)
 
-Both images show the result of **Delay 30 min**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design.png" width="100%" align="top" alt="SpaceX · DESIGN.md"></picture>
 
-Attach a time conversion to the mission clock independently of video. Propagate schedule changes to both zones together.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)
 
-**Base example · 基础示例**　`Delay 30 min` → `14:30 UTC`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spacex-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png" width="100%" align="top" alt="SpaceX · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Delay 30 min` → `14:30 UTC`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spacex-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-spacex)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![SpaceX · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design.png) | [![SpaceX · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spacex-design-ux.png) |
+</details>
+
+Attach a time conversion to the mission clock independently of video. Propagate schedule changes to both zones together. 在暂停视频时也能查看北京时间，延期后两地时钟同步更新。
 
 <details>
 <summary>Try both pages · 试一试　Delay 30 min</summary>
+
+A viewer following a delayed launch needs to update a local reminder without resuming video.
+
+黑色影像下保留独立时间线，暂停视频后仍可查看延期状态和时区。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Flight plan**，按 Esc 返回，核对操作结果是否保留。
 
@@ -477,34 +613,46 @@ Attach a time conversion to the mission clock independently of video. Propagate 
 
 **UX.md**　`Add Beijing time` → `22:00`　·　Undo / 返回　`UTC only`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L116)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L140)
+
+[08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L116) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-spacex) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spacex/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-spotify"></a>
 
 ## Spotify · 播放队列排序
 
-**Reorder a playback queue**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spotify/UX.md)
+**Reorder a playback queue**　·　`Move Echo to next` → `Next · Echo`
 
-**User journey · 用户旅程**　A listener wants Echo next without restarting Orbit.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png" width="49%" align="top" alt="Spotify · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png" width="49%" align="top" alt="Spotify · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色队列固定当前播放栏，调整下一首不打断播放进度。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png)
 
-Both images show the result of **Move Echo to next**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png" width="100%" align="top" alt="Spotify · DESIGN.md"></picture>
 
-Use a compact now-playing view while rearranging the queue. Preserve the playhead and cover identity throughout an undo.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png)
 
-**Base example · 基础示例**　`Move Echo to next` → `Next · Echo`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spotify-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png" width="100%" align="top" alt="Spotify · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Move Echo to next` → `Next · Echo`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/spotify-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-spotify)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Spotify · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design.png) | [![Spotify · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/spotify-design-ux.png) |
+</details>
+
+Use a compact now-playing view while rearranging the queue. Preserve the playhead and cover identity throughout an undo. 折叠封面后仍保留当前曲目与进度，重排或撤销只更新接下来播放的歌曲。
 
 <details>
 <summary>Try both pages · 试一试　Move Echo to next</summary>
+
+A listener wants Echo next without restarting Orbit.
+
+深色队列固定当前播放栏，调整下一首不打断播放进度。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Session**，按 Esc 返回，核对操作结果是否保留。
 
@@ -514,34 +662,46 @@ Use a compact now-playing view while rearranging the queue. Preserve the playhea
 
 **UX.md**　`Compact player` → `Now playing · Orbit`　·　Undo / 返回　`Expand cover`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L127)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L151)
+
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L127) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-spotify) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/spotify/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-suno"></a>
 
 ## Suno · 生成歌曲多版本试听
 
-**Compare generated takes**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/suno/UX.md)
+**Compare generated takes**　·　`Take B` → `Clamped to 00:24`
 
-**User journey · 用户旅程**　A songwriter switching takes needs a valid time inside the shorter recording.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design.png" width="49%" align="top" alt="Suno · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design-ux.png" width="49%" align="top" alt="Suno · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色试听区按提示词归组，切换短版本时校正进度并停止旧音频。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design.png)
 
-Both images show the result of **Take B**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design.png" width="100%" align="top" alt="Suno · DESIGN.md"></picture>
 
-Offer a common zero point for auditioning takes of unequal length. Restore the original listening position only within the current duration.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design-ux.png)
 
-**Base example · 基础示例**　`Take B` → `Clamped to 00:24`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/suno-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design-ux.png" width="100%" align="top" alt="Suno · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Take B` → `Clamped to 00:24`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/suno-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-suno)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Suno · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design.png) | [![Suno · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/suno-design-ux.png) |
+</details>
+
+Offer a common zero point for auditioning takes of unequal length. Restore the original listening position only within the current duration. 从同一起点比对两段试听，返回原进度时限制在当前版本时长内。
 
 <details>
 <summary>Try both pages · 试一试　Take B</summary>
+
+A songwriter switching takes needs a valid time inside the shorter recording.
+
+深色试听区按提示词归组，切换短版本时校正进度并停止旧音频。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Recording notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -551,34 +711,46 @@ Offer a common zero point for auditioning takes of unequal length. Restore the o
 
 **UX.md**　`Audition from start` → `00:00 / 01:00`　·　Undo / 返回　`Restore playhead`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L139)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L169)
+
+[03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-suno) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L139) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-suno) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/suno/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-theverge"></a>
 
 ## The Verge · 科技资讯速览
 
-**Scan a technology news feed**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/theverge/UX.md)
+**Scan a technology news feed**　·　`Refresh lead` → `New lead`
 
-**User journey · 用户旅程**　A reader saving a morning story wants to find it after the lead changes.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design.png" width="49%" align="top" alt="The Verge · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design-ux.png" width="49%" align="top" alt="The Verge · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　粗重标题突出头条，时间流紧凑排列，头条更新不打断旧文返回。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design.png)
 
-Both images show the result of **Refresh lead**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design.png" width="100%" align="top" alt="The Verge · DESIGN.md"></picture>
 
-Pin a story by its publication time in the reading list. Keep it reachable even as the large cover headline changes.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design-ux.png)
 
-**Base example · 基础示例**　`Refresh lead` → `New lead`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/theverge-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design-ux.png" width="100%" align="top" alt="The Verge · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Refresh lead` → `New lead`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/theverge-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-theverge)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![The Verge · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design.png) | [![The Verge · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/theverge-design-ux.png) |
+</details>
+
+Pin a story by its publication time in the reading list. Keep it reachable even as the large cover headline changes. 把时间流中正在看的文章加入稍后阅读，头条更新时保留原标题与时间。
 
 <details>
 <summary>Try both pages · 试一试　Refresh lead</summary>
+
+A reader saving a morning story wants to find it after the lead changes.
+
+粗重标题突出头条，时间流紧凑排列，头条更新不打断旧文返回。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **More stories**，按 Esc 返回，核对操作结果是否保留。
 
@@ -588,34 +760,46 @@ Pin a story by its publication time in the reading list. Keep it reachable even 
 
 **UX.md**　`Save 09:18 story` → `Saved · 09:18`　·　Undo / 返回　`Remove saved story`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L150)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L190)
+
+[15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L150) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-theverge) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/theverge/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-threads"></a>
 
 ## Threads · 社交回复链阅读
 
-**Read a reply chain**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/threads/UX.md)
+**Read a reply chain**　·　`Show earlier replies` → `Nora replied`
 
-**User journey · 用户旅程**　A participant replying to Robin wants to read older contributions without retargeting the draft.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design.png" width="49%" align="top" alt="Threads · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design-ux.png" width="49%" align="top" alt="Threads · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　细线分隔回复，保留父帖，展开上方分支不改变当前阅读锚点。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design.png)
 
-Both images show the result of **Show earlier replies**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design.png" width="100%" align="top" alt="Threads · DESIGN.md"></picture>
 
-Attach the composer to Robin’s reply. Keep the author and the in-progress text together when older replies expand above it.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design-ux.png)
 
-**Base example · 基础示例**　`Show earlier replies` → `Nora replied`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/threads-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design-ux.png" width="100%" align="top" alt="Threads · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Show earlier replies` → `Nora replied`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/threads-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-threads)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Threads · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design.png) | [![Threads · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/threads-design-ux.png) |
+</details>
+
+Attach the composer to Robin’s reply. Keep the author and the in-progress text together when older replies expand above it. 把回复框绑定 Robin，展开上方旧回复后保留收件人和草稿。
 
 <details>
 <summary>Try both pages · 试一试　Show earlier replies</summary>
+
+A participant replying to Robin wants to read older contributions without retargeting the draft.
+
+细线分隔回复，保留父帖，展开上方分支不改变当前阅读锚点。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Conversation details**，按 Esc 返回，核对操作结果是否保留。
 
@@ -625,34 +809,46 @@ Attach the composer to Robin’s reply. Keep the author and the in-progress text
 
 **UX.md**　`Reply to Robin` → `Draft for Robin`　·　Undo / 返回　`Hide reply`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L164)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L201)
+
+[01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-threads) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L164) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-threads) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/threads/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-uber"></a>
 
 ## Uber · 上车点确认
 
-**Confirm a pickup point**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/uber/UX.md)
+**Confirm a pickup point**　·　`East entrance` → `Gate E`
 
-**User journey · 用户旅程**　A rider at a station needs a pickup gate identifiable from words as well as the map.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design.png" width="49%" align="top" alt="Uber · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design-ux.png" width="49%" align="top" alt="Uber · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　黑白地址栏联动地图与入口，文字选择也能更换上车点。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design.png)
 
-Both images show the result of **East entrance**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design.png" width="100%" align="top" alt="Uber · DESIGN.md"></picture>
 
-Offer a textual pickup card keyed to the active gate. Recompute the landmark and direction on entrance change before sharing.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design-ux.png)
 
-**Base example · 基础示例**　`East entrance` → `Gate E`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/uber-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design-ux.png" width="100%" align="top" alt="Uber · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`East entrance` → `Gate E`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/uber-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-uber)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Uber · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design.png) | [![Uber · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/uber-design-ux.png) |
+</details>
+
+Offer a textual pickup card keyed to the active gate. Recompute the landmark and direction on entrance change before sharing. 按当前入口生成可读上车说明，切换后同步更新方向、站点和地标。
 
 <details>
 <summary>Try both pages · 试一试　East entrance</summary>
+
+A rider at a station needs a pickup gate identifiable from words as well as the map.
+
+黑白地址栏联动地图与入口，文字选择也能更换上车点。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Location details**，按 Esc 返回，核对操作结果是否保留。
 
@@ -662,34 +858,46 @@ Offer a textual pickup card keyed to the active gate. Recompute the landmark and
 
 **UX.md**　`Preview pickup note` → `West · Bus stop`　·　Undo / 返回　`Return to map`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L175)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L211)
+
+[03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L175) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/uber/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-vodafone"></a>
 
 ## Vodafone · 通信套餐余量核对
 
-**Check mobile plan allowances**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/vodafone/UX.md)
+**Check mobile plan allowances**　·　`May cycle` → `Resets June 1`
 
-**User journey · 用户旅程**　A subscriber comparing cycles wants to distinguish remaining roaming data from domestic allowance.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design.png" width="49%" align="top" alt="Vodafone · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png" width="49%" align="top" alt="Vodafone · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　白底分列流量、分钟与漫游额度，各自显示单位和重置日期。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design.png)
 
-Both images show the result of **May cycle**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design.png" width="100%" align="top" alt="Vodafone · DESIGN.md"></picture>
 
-Compare cycles as signed changes in each allowance’s own unit. Reverse the signs when the selected period changes.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png)
 
-**Base example · 基础示例**　`May cycle` → `Resets June 1`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vodafone-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png" width="100%" align="top" alt="Vodafone · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`May cycle` → `Resets June 1`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vodafone-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-vodafone)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Vodafone · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design.png) | [![Vodafone · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/vodafone-design-ux.png) |
+</details>
+
+Compare cycles as signed changes in each allowance’s own unit. Reverse the signs when the selected period changes. 按各自单位计算与另一周期的差值，切换月份后同步翻转差值方向。
 
 <details>
 <summary>Try both pages · 试一试　May cycle</summary>
+
+A subscriber comparing cycles wants to distinguish remaining roaming data from domestic allowance.
+
+白底分列流量、分钟与漫游额度，各自显示单位和重置日期。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Plan details**，按 Esc 返回，核对操作结果是否保留。
 
@@ -699,34 +907,46 @@ Compare cycles as signed changes in each allowance’s own unit. Reverse the sig
 
 **UX.md**　`Compare cycles` → `−14 GB`　·　Undo / 返回　`Single cycle`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L187)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L229)
+
+[08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L187) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-vodafone) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/vodafone/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-wired"></a>
 
 ## WIRED · 长篇专题阅读
 
-**Read a long feature**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/wired/UX.md)
+**Read a long feature**　·　`Open exhibit 3` → `Exhibit 3 · Source values`
 
-**User journey · 用户旅程**　A reader checking a magazine claim needs to return to the paragraph after consulting raw values.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design.png" width="49%" align="top" alt="WIRED · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png" width="49%" align="top" alt="WIRED · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　黑白杂志标题配章节锚点，放大插图后回到引用段落。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design.png)
 
-Both images show the result of **Open exhibit 3**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design.png" width="100%" align="top" alt="WIRED · DESIGN.md"></picture>
 
-Bring the weekly increase into the paragraph. Keep the exhibit reachable for readers who want to verify the subtraction for each corridor.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png)
 
-**Base example · 基础示例**　`Open exhibit 3` → `Exhibit 3 · Source values`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/wired-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png" width="100%" align="top" alt="WIRED · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Open exhibit 3` → `Exhibit 3 · Source values`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/wired-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-wired)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![WIRED · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design.png) | [![WIRED · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/wired-design-ux.png) |
+</details>
+
+Bring the weekly increase into the paragraph. Keep the exhibit reachable for readers who want to verify the subtraction for each corridor. 在原段落核对每周班次增量，展开图表后可对照两条线路的原始年份数据。
 
 <details>
 <summary>Try both pages · 试一试　Open exhibit 3</summary>
+
+A reader checking a magazine claim needs to return to the paragraph after consulting raw values.
+
+黑白杂志标题配章节锚点，放大插图后回到引用段落。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Reporting notes**，按 Esc 返回，核对操作结果是否保留。
 
@@ -736,10 +956,14 @@ Bring the weekly increase into the paragraph. Keep the exhibit reachable for rea
 
 **UX.md**　`Compare growth` → `North +13`　·　Undo / 返回　`Hide growth`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L199)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/media.js#L248)
+
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L199) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/wired/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

@@ -1,11 +1,13 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Retro Web · 复古网页
 
 <a name="examples"></a>
 
+[Dell (1996)](#user-content-example-dell-1996) · [Nintendo.com (2001)](#user-content-example-nintendo-2001)
+
 <details>
-<summary>Browse 2 examples · 按任务选择示例（2）</summary>
+<summary>All 2 walkthroughs · 按任务打开完整案例（2）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -18,32 +20,38 @@ Keep the period styling but make every destination available through labels, key
 
 保留年代感，用文字、键盘和媒体失效时的替代入口保证可访问。
 
-Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
+Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
 
-两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
+<a name="example-dell-1996"></a>
 
 ## Dell (1996) · 复古产品目录导航
 
-**Navigate an archival catalogue**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/dell-1996/UX.md)
+**Navigate an archival catalogue**　·　`Text index` → `Model D-440`
 
-**User journey · 用户旅程**　A visitor with images disabled wants to locate a portable model through text alone.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design.png" width="49%" align="top" alt="Dell (1996) · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png" width="49%" align="top" alt="Dell (1996) · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　复古色带配文本目录，关闭图片仍可按型号查找和键盘访问。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design.png)
 
-Both images show the result of **Text index**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design.png" width="100%" align="top" alt="Dell (1996) · DESIGN.md"></picture>
 
-Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png)
 
-**Base example · 基础示例**　`Text index` → `Model D-440`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dell-1996-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png" width="100%" align="top" alt="Dell (1996) · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Text index` → `Model D-440`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/dell-1996-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-dell-1996)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Dell (1996) · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design.png) | [![Dell (1996) · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/dell-1996-design-ux.png) |
+</details>
+
+Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable. 在彩色目录里可用键盘直接定位笔记本型号，关闭图片仍可核对分类。
 
 <details>
 <summary>Try both pages · 试一试　Text index</summary>
+
+A visitor with images disabled wants to locate a portable model through text alone.
+
+复古色带配文本目录，关闭图片仍可按型号查找和键盘访问。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Ordering guide**，按 Esc 返回，核对操作结果是否保留。
 
@@ -53,34 +61,46 @@ Make the notebook code a direct keyboard destination from the colored directory.
 
 **UX.md**　`Find notebook` → `Notebook matched`　·　Undo / 返回　`Back to directory`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L1)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L1)
+
+[14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L1) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/dell-1996/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-nintendo-2001"></a>
 
 ## Nintendo.com (2001) · 复古媒体库浏览
 
-**Browse a retro media library**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/nintendo-2001/UX.md)
+**Browse a retro media library**　·　`Manuals` → `Guide 07`
 
-**User journey · 用户旅程**　A visitor using a keyboard wants to locate the controller manual without playing a clip.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png" width="49%" align="top" alt="Nintendo.com (2001) · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png" width="49%" align="top" alt="Nintendo.com (2001) · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png)
 
-Both images show the result of **Manuals**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png" width="100%" align="top" alt="Nintendo.com (2001) · DESIGN.md"></picture>
 
-Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png)
 
-**Base example · 基础示例**　`Manuals` → `Guide 07`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png" width="100%" align="top" alt="Nintendo.com (2001) · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Manuals` → `Guide 07`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-nintendo-2001)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Nintendo.com (2001) · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design.png) | [![Nintendo.com (2001) · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/nintendo-2001-design-ux.png) |
+</details>
+
+Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden. 切到纯文字菜单，保留当前媒体编号、时长或页数，不依赖动效辨认选中态。
 
 <details>
 <summary>Try both pages · 试一试　Manuals</summary>
+
+A visitor using a keyboard wants to locate the controller manual without playing a clip.
+
+金属面板配琥珀色选中态和文字标识，减少动效时仍能用键盘切换。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Library guide**，按 Esc 返回，核对操作结果是否保留。
 
@@ -90,10 +110,14 @@ Use a quiet text mode for the console menu. Preserve the selected media, its ite
 
 **UX.md**　`Text menu` → `Selected · Clips`　·　Undo / 返回　`Show artwork`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L14)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/retro.js#L15)
+
+[14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L14) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/nintendo-2001/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

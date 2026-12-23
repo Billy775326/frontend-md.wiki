@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
 
 # Kraken · 阈值提醒设置
 
-**Set a threshold alert**
+**Set a threshold alert**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　只想在价格严格跌破阈值时收到提醒。刚好等于阈值会怎样？
+> **给参与者的任务**　只想在价格严格跌破阈值时收到提醒。刚好等于阈值会怎样？
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-kraken"></a>
 
-**User journey · 用户旅程**　A user drafting a simulated price alert needs to understand strict inequality at the threshold.
+**Same action · 同一步操作**　`Below` → `falls below`
 
-**体验目标**　紫色突出当前条件，保存前用完整语句复核方向和阈值。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png" width="49%" align="top" alt="Kraken · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png" width="49%" align="top" alt="Kraken · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Below**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png" width="100%" align="top" alt="Kraken · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png" width="100%" align="top" alt="Kraken · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-kraken)
+
+</details>
+
+Test the direction with prices on either side of the threshold and at equality. Keep the test separate from enabling notifications. 用低于、等于和高于阈值的三个样本验证方向，测试不会启用通知。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ Rule preview · No notification sent
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/kraken/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L42)
-
-[![Kraken · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/kraken/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L42)
 
 **Visual reference · 视觉参考**　Purple emphasis on white gives the active rule a clear focal point.
 
 ## DESIGN.md + UX.md
 
-Test the direction with prices on either side of the threshold and at equality. Keep the test separate from enabling notifications. 用低于、等于和高于阈值的三个样本验证方向，测试不会启用通知。
+**体验目标**　紫色突出当前条件，保存前用完整语句复核方向和阈值。
 
 **Same action · 同一步操作**　`Below` → `falls below`
 
@@ -67,11 +81,13 @@ Below 100 · would trigger
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/kraken/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/kraken-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L54)
 
-[![Kraken · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/kraken-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A user drafting a simulated price alert needs to understand strict inequality at the threshold.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#kraken`
 
@@ -107,6 +123,8 @@ $101 · Alert
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Group instrument, direction and threshold into a readable condition. Preview the alert sentence before saving.
@@ -121,6 +139,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/kraken.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L701) · [05. Forms and drafts](https://github.com/Billy775326/frontend-md/blob/main/UX.md#05-forms-and-drafts)
 
+[↑ Compare · 返回对照图](#user-content-example-kraken)
+
 ---
 
-[← Coinbase](https://github.com/Billy775326/frontend-md/wiki/Example-coinbase) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance) · [Mastercard →](https://github.com/Billy775326/frontend-md/wiki/Example-mastercard)
+[← Coinbase](https://github.com/Billy775326/frontend-md/wiki/Example-coinbase) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-kraken) · [Mastercard →](https://github.com/Billy775326/frontend-md/wiki/Example-mastercard)

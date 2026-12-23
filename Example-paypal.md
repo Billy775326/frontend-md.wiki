@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
 
 # PayPal · 收款请求核对
 
-**Check a payment request**
+**Check a payment request**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　两个请求金额相同。找出那笔车票请求，核对请求人和编号，先不付款。
+> **给参与者的任务**　两个请求金额相同。找出那笔车票请求，核对请求人和编号，先不付款。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-paypal"></a>
 
-**User journey · 用户旅程**　A recipient has two equal requests and must find the one for train tickets by requester and ID.
+**Same action · 同一步操作**　`Request 92` → `Rina Patel`
 
-**体验目标**　大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design.png" width="49%" align="top" alt="PayPal · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png" width="49%" align="top" alt="PayPal · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Request 92**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design.png" width="100%" align="top" alt="PayPal · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png" width="100%" align="top" alt="PayPal · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-paypal)
+
+</details>
+
+Resolve equal amounts by requester and purpose. Show the selected request ID with the currency in the review step, including on phones. 同额请求在复核时把姓名、用途、请求号和币种一起展示，避免选错人。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -36,15 +52,13 @@ Rina Patel
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/paypal/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L91)
-
-[![PayPal · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/paypal/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L91)
 
 **Visual reference · 视觉参考**　Bold black type on white makes a single amount prominent against occasional colored sections.
 
 ## DESIGN.md + UX.md
 
-Resolve equal amounts by requester and purpose. Show the selected request ID with the currency in the review step, including on phones. 同额请求在复核时把姓名、用途、请求号和币种一起展示，避免选错人。
+**体验目标**　大号金额紧邻币种和请求方，同额请求在窄屏也能区分。
 
 **Same action · 同一步操作**　`Request 92` → `Rina Patel`
 
@@ -66,11 +80,13 @@ Rina Patel
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/paypal/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L127)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/paypal/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/paypal-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L127)
 
-[![PayPal · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/paypal-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　A recipient has two equal requests and must find the one for train tickets by requester and ID.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#paypal`
 
@@ -102,6 +118,8 @@ Studio supplies
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Keep requester identity, currency and purpose adjacent to the amount. Separate declining from continuing.
@@ -116,6 +134,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/paypal.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L733) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
+[↑ Compare · 返回对照图](#user-content-example-paypal)
+
 ---
 
-[← NerdWallet](https://github.com/Billy775326/frontend-md/wiki/Example-nerdwallet) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance) · [Ramp →](https://github.com/Billy775326/frontend-md/wiki/Example-ramp)
+[← NerdWallet](https://github.com/Billy775326/frontend-md/wiki/Example-nerdwallet) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-paypal) · [Ramp →](https://github.com/Billy775326/frontend-md/wiki/Example-ramp)

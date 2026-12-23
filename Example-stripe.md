@@ -1,18 +1,34 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
 
 # Stripe · 事件投递排查
 
-**Investigate webhook delivery**
+**Investigate webhook delivery**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
 
-**给参与者的任务**　一个事件发往两个端点。只补发失败的那一路，说明各路目前的状态和次数。
+> **给参与者的任务**　一个事件发往两个端点。只补发失败的那一路，说明各路目前的状态和次数。
 
-Two local implementations, one visual reference and the same fictional data. 两版均由本项目实现，数据为虚构样例。点击图片查看原图。
+<a name="example-stripe"></a>
 
-**User journey · 用户旅程**　An integrator needs to retry a single failed webhook without redelivering an accepted endpoint.
+**Same action · 同一步操作**　`Retry /billing` → `Billing retry queued`
 
-**体验目标**　靛色重试入口绑定具体端点，成功目标不重复投递。
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design.png" width="49%" align="top" alt="Stripe · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design-ux.png" width="49%" align="top" alt="Stripe · DESIGN.md + UX.md"></picture></summary>
 
-Both images show the result of **Retry /billing**. 两版在同一步截图，其他操作见下方试走路径。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design.png" width="100%" align="top" alt="Stripe · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design-ux.png" width="100%" align="top" alt="Stripe · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-stripe)
+
+</details>
+
+Preview the failed endpoint separately from delivered targets. Mark queued delivery as pending until a response arrives and preserve the event ID. 只核对失败端点的重试范围，排队不能记作送达，成功的端点保持一次。
+
+Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
 
 ## DESIGN.md
 
@@ -37,15 +53,13 @@ Replay failure
 
 </details>
 
-[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design.png) · [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/stripe/DESIGN.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L146)
-
-[![Stripe · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design.png)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/stripe/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L146)
 
 **Visual reference · 视觉参考**　Navy text and indigo actions provide technical contrast beneath an expressive gradient header.
 
 ## DESIGN.md + UX.md
 
-Preview the failed endpoint separately from delivered targets. Mark queued delivery as pending until a response arrives and preserve the event ID. 只核对失败端点的重试范围，排队不能记作送达，成功的端点保持一次。
+**体验目标**　靛色重试入口绑定具体端点，成功目标不重复投递。
 
 **Same action · 同一步操作**　`Retry /billing` → `Billing retry queued`
 
@@ -68,11 +82,13 @@ Review retry scope
 
 </details>
 
-[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design-ux.png) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/stripe/UX.md) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L206)
+[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/stripe/UX.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design-ux.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/finance.js#L206)
 
-[![Stripe · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/stripe-design-ux.png)
+<a name="trial"></a>
 
 ## Try both pages · 动手对照
+
+**User journey · 用户旅程**　An integrator needs to retry a single failed webhook without redelivering an accepted endpoint.
 
 [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#stripe`
 
@@ -108,6 +124,8 @@ evt_demo_412
 
 </details>
 
+<a name="review"></a>
+
 ## Review · 设计评审
 
 Group attempts under one event identifier. Show response status and endpoint beside a scoped retry control.
@@ -122,6 +140,8 @@ These are proposed interactions with fictional data. 以上是设计提案，尚
 
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/stripe.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L765) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery)
 
+[↑ Compare · 返回对照图](#user-content-example-stripe)
+
 ---
 
-[← Square](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance) · [Wise →](https://github.com/Billy775326/frontend-md/wiki/Example-wise)
+[← Square](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-stripe) · [Wise →](https://github.com/Billy775326/frontend-md/wiki/Example-wise)

@@ -1,10 +1,12 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/UX.md) · [中文规范](https://github.com/Billy775326/frontend-md/blob/main/docs/UX.zh-CN.md)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/UX.md) · [中文规范](https://github.com/Billy775326/frontend-md/blob/main/docs/UX.zh-CN.md)
 
 # Find an example by question · 按交互问题找示例
 
-Pick a question, then choose a case to see the proposed change. Numbers follow UX.md. 选择问题后，点击案例名称查看前后对照。编号对应 UX.md。
+Choose a question to compare examples. 选择问题后，点击案例名称查看两版对照。编号对应 UX.md。
 
 <a name="questions"></a>
+
+### Structure and actions · 结构与操作
 
 - [01 · What needs to be visible together? · 哪些信息需要放在一起？](#user-content-rule-01)
 - [02 · How do I get back to the right place? · 如何回到原来的位置？](#user-content-rule-02)
@@ -12,11 +14,17 @@ Pick a question, then choose a case to see the proposed change. Numbers follow U
 - [04 · What will this action affect? · 这次操作会影响谁或什么？](#user-content-rule-04)
 - [05 · What does the user need to enter? · 用户需要填写或选择什么？](#user-content-rule-05)
 - [06 · Which values should line up? · 哪些数据需要对齐比较？](#user-content-rule-06)
+
+### Feedback and recovery · 反馈与恢复
+
 - [07 · Where should focus go when I close a dialog? · 关闭弹窗后焦点去哪？](#user-content-rule-07)
 - [08 · How do I know what happened? · 怎么确认操作结果？](#user-content-rule-08)
 - [09 · When is it safe to retry? · 失败后何时可以重试？](#user-content-rule-09)
 - [10 · What can I do while data changes? · 数据更新时还能做什么？](#user-content-rule-10)
 - [11 · What should survive a change of view? · 切换视图要保留什么？](#user-content-rule-11)
+
+### Access and evaluation · 可用性与验收
+
 - [12 · What moves on a small screen? · 窄屏怎么重排？](#user-content-rule-12)
 - [13 · How do I avoid ambiguous local times? · 怎样避免时区误解？](#user-content-rule-13)
 - [14 · Can I use this without hover or color cues? · 不靠悬停或颜色能否操作？](#user-content-rule-14)

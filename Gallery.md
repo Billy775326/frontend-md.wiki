@@ -2,21 +2,33 @@
 
 # Workflow gallery · 交互对照图库
 
-## Five starting points · 五套精选
+[11 categories · 分类](#user-content-categories) · [Five journeys · 五套精选](#user-content-highlights) · [134 UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/tree/main/ux)
 
-Study a task, preserve the visual language and check recovery. 判断用户目标，保留视觉特色，验证完成和恢复路径。
+<a name="example-anthropic"></a>
 
-- [Anthropic · 研究简报审阅](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) — Read the third finding, check who was studied and return to the same sentence. Open the second citation to try a failed lookup.
-- [Claude · 长文协作修改](https://github.com/Billy775326/frontend-md/wiki/Example-claude) — Read the draft, accept the first edit and decline the second. Undo just the second decision, then check the proposed wording in the reading preview.
-- [Linear · 连续审阅监测计划](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) — Review the two mobile plans with the arrow keys. Mark a plan reviewed, filter to running tasks and reverse the review.
-- [Apple · 产品配置选择](https://github.com/Billy775326/frontend-md/wiki/Example-apple) — Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together.
-- [IBM · 跨行比较监测批次](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) — Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task.
+**[Anthropic · 研究简报审阅](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic)**　Can the study support a claim about phone readers? 研究结论适用于手机读者吗？
 
-[134 task specifications · 体验设计与取舍](https://github.com/Billy775326/frontend-md/tree/main/ux)
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design.png" width="49%" align="top" alt="Anthropic · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png" width="49%" align="top" alt="Anthropic · DESIGN.md + UX.md"></picture></summary>
 
-Compare the two implementations in a category. Expand the instructions for a task, or select a screenshot for the original PNG.
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design.png)
 
-按分类比较 DESIGN.md 和 DESIGN.md + UX.md 两版页面，点图片查看原图。展开「试一试」查看操作步骤，点「大图与验收」连续阅读完整案例。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design.png" width="100%" align="top" alt="Anthropic · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/anthropic-design-ux.png" width="100%" align="top" alt="Anthropic · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-anthropic)
+
+</details>
+
+Both pages open **Evidence [3]**. Check whether the claim stays visible while you read the study limits. 两版都打开了第三条引证。核对研究范围时，还能看到原来的论点吗？
+
+<a name="categories"></a>
+
+## Browse by category · 按分类浏览
 
 | Category | 分类 | Examples |
 | --- | --- | --- |
@@ -31,6 +43,16 @@ Compare the two implementations in a category. Expand the instructions for a tas
 | [Enterprise & Consulting](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) | [企业与咨询](https://github.com/Billy775326/frontend-md/wiki/Gallery-enterprise) | 3 |
 | [Automotive](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) | [汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive) | 7 |
 | [Retro Web](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro) | [复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro) | 2 |
+
+<a name="highlights"></a>
+
+## Five starting points · 五套精选
+
+- [Anthropic · 研究简报审阅](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) — Read the third finding, check who was studied and return to the same sentence. Open the second citation to try a failed lookup.
+- [Claude · 长文协作修改](https://github.com/Billy775326/frontend-md/wiki/Example-claude) — Read the draft, accept the first edit and decline the second. Undo just the second decision, then check the proposed wording in the reading preview.
+- [Linear · 连续审阅监测计划](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) — Review the two mobile plans with the arrow keys. Mark a plan reviewed, filter to running tasks and reverse the review.
+- [Apple · 产品配置选择](https://github.com/Billy775326/frontend-md/wiki/Example-apple) — Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together.
+- [IBM · 跨行比较监测批次](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) — Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task.
 
 ## One list, three decisions · 表格里该放什么操作？
 

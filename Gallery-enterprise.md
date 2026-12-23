@@ -1,11 +1,13 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
 
 # Enterprise & Consulting · 企业与咨询
 
 <a name="examples"></a>
 
+[Deloitte](#user-content-example-deloitte) · [McKinsey](#user-content-example-mckinsey) · [Palantir](#user-content-example-palantir)
+
 <details>
-<summary>Browse 3 examples · 按任务选择示例（3）</summary>
+<summary>All 3 walkthroughs · 按任务打开完整案例（3）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -19,32 +21,38 @@ Tie decisions to the supporting record. Keep ownership, routing and evidence ava
 
 让决策可回查原始记录，交接前后都能核对负责人和依据。
 
-Both versions use the same visual reference, fictional records and primary action. Select an image for its full size.
+Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
 
-两版使用同一视觉参考和虚构数据。两版都在同一步截图，其他操作见各自的试走路径。点图查看原图。
+<a name="example-deloitte"></a>
 
 ## Deloitte · 行业顾问匹配
 
-**Find an industry specialist**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md)
+**Find an industry specialist**　·　`Start inquiry` → `Inquiry draft`
 
-**User journey · 用户旅程**　An energy client wants to route an inquiry to the right regional team without re-entering the service.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png" width="49%" align="top" alt="Deloitte · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png" width="49%" align="top" alt="Deloitte · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png)
 
-Both images show the result of **Start inquiry**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png" width="100%" align="top" alt="Deloitte · DESIGN.md"></picture>
 
-Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)
 
-**Base example · 基础示例**　`Start inquiry` → `Inquiry draft`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png" width="100%" align="top" alt="Deloitte · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Start inquiry` → `Inquiry draft`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/deloitte-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-deloitte)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Deloitte · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design.png) | [![Deloitte · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/deloitte-design-ux.png) |
+</details>
+
+Carry the selected service path into the inquiry. Let the visitor reopen the routing summary without clearing the topic draft. 咨询草稿中可回看行业、地区和服务的分派路径，不覆盖已填主题。
 
 <details>
 <summary>Try both pages · 试一试　Start inquiry</summary>
+
+An energy client wants to route an inquiry to the right regional team without re-entering the service.
+
+深色导航逐层选择行业与地区，咨询表沿用已选服务，返回保留筛选。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Engagement**，按 Esc 返回，核对操作结果是否保留。
 
@@ -54,34 +62,46 @@ Carry the selected service path into the inquiry. Let the visitor reopen the rou
 
 **UX.md**　`Check routing` → `Energy → North`　·　Undo / 返回　`Close routing`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L1)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L1)
+
+[11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L1) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-deloitte) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/deloitte/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-mckinsey"></a>
 
 ## McKinsey · 研究图表核验
 
-**Inspect a research exhibit**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/mckinsey/UX.md)
+**Inspect a research exhibit**　·　`View exhibit data` → `Survey responses`
 
-**User journey · 用户旅程**　An executive needs to verify a percentage in a quarterly report against the sample size.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png" width="49%" align="top" alt="McKinsey · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png" width="49%" align="top" alt="McKinsey · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png)
 
-Both images show the result of **View exhibit data**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png" width="100%" align="top" alt="McKinsey · DESIGN.md"></picture>
 
-Pair the numbered exhibit with its sample base. Convert shares to counts without detaching the data from the quarter and report.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png)
 
-**Base example · 基础示例**　`View exhibit data` → `Survey responses`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mckinsey-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png" width="100%" align="top" alt="McKinsey · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`View exhibit data` → `Survey responses`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mckinsey-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-mckinsey)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![McKinsey · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design.png) | [![McKinsey · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/mckinsey-design-ux.png) |
+</details>
+
+Pair the numbered exhibit with its sample base. Convert shares to counts without detaching the data from the quarter and report. 在第 03 号图表旁按同一季度换算团队数，保留分母与调查口径。
 
 <details>
 <summary>Try both pages · 试一试　View exhibit data</summary>
+
+An executive needs to verify a percentage in a quarterly report against the sample size.
+
+轻量大标题引入报告，编号图表就近展示口径与来源，返回时保留时期。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Methodology**，按 Esc 返回，核对操作结果是否保留。
 
@@ -91,34 +111,46 @@ Pair the numbered exhibit with its sample base. Convert shares to counts without
 
 **UX.md**　`Show team counts` → `48 hybrid teams`　·　Undo / 返回　`Hide counts`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L17)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L11)
+
+[06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L17) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-mckinsey) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/mckinsey/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-palantir"></a>
 
 ## Palantir · 运营异常研判
 
-**Investigate an operations exception**　·　[UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/palantir/UX.md)
+**Investigate an operations exception**　·　`Assign to operations` → `Owner · Operations`
 
-**User journey · 用户旅程**　An intake analyst needs to transfer an inventory discrepancy with its evidence attached.
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design.png" width="49%" align="top" alt="Palantir · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png" width="49%" align="top" alt="Palantir · DESIGN.md + UX.md"></picture></summary>
 
-**体验目标**　标题直述异常，证据链接到时间线，转交后保留原案例与依据。
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design.png)
 
-Both images show the result of **Assign to operations**. 两版在同一步截图，其他操作见下方试走路径。
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design.png" width="100%" align="top" alt="Palantir · DESIGN.md"></picture>
 
-Prepare an evidence summary tied to the case number. Update the handoff owner independently of the two original scan events.
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png)
 
-**Base example · 基础示例**　`Assign to operations` → `Owner · Operations`　·　[DESIGN.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/palantir-design.png)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png" width="100%" align="top" alt="Palantir · DESIGN.md + UX.md"></picture>
 
-**Same action · 同一步操作**　`Assign to operations` → `Owner · Operations`　·　[DESIGN.md + UX.md · Full image / 整页截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/palantir-design-ux.png)
+[↑ Back to thumbnails · 回到缩略图](#user-content-example-palantir)
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Palantir · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design.png) | [![Palantir · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/palantir-design-ux.png) |
+</details>
+
+Prepare an evidence summary tied to the case number. Update the handoff owner independently of the two original scan events. 转交时用案例号绑定两次扫描与差额，只变更责任人，保留原证据。
 
 <details>
 <summary>Try both pages · 试一试　Assign to operations</summary>
+
+An intake analyst needs to transfer an inventory discrepancy with its evidence attached.
+
+标题直述异常，证据链接到时间线，转交后保留原案例与依据。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Shipment**，按 Esc 返回，核对操作结果是否保留。
 
@@ -128,10 +160,14 @@ Prepare an evidence summary tied to the case number. Update the handoff owner in
 
 **UX.md**　`Prepare handoff` → `80 − 68 = 12`　·　Undo / 返回　`Close summary`
 
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L33)
+
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/enterprise.js#L26)
+
+[01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture)
 
 </details>
 
-[Walkthrough · 大图与验收](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) · [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/enterprise.js#L33) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture) · [↑ Index · 目录](#user-content-examples)
+[Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/palantir/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)

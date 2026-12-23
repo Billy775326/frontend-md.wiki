@@ -6,11 +6,25 @@
 
 ### 1. One draft, two page layouts
 
-Open `examples/gallery/index.html` and search for **Slack**. Select **DESIGN.md**, replace the draft under **Launch plan** with `Check the date`, then switch to **DESIGN.md + UX.md**. Select **Full page**. Open either image to see it at full size.
+Open `examples/gallery/index.html` and search for **Slack**. Select **DESIGN.md**, replace the draft under **Launch plan** with `Check the date`, then switch to **DESIGN.md + UX.md**. Select **Full page**.
 
-| DESIGN.md | DESIGN.md + UX.md |
-| --- | --- |
-| [![Slack · DESIGN.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png) | [![Slack · DESIGN.md + UX.md](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png) |
+<a name="example-slack"></a>
+
+<details>
+<summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Select a thumbnail to expand or collapse<br>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png" width="49%" align="top" alt="Slack · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png" width="49%" align="top" alt="Slack · DESIGN.md + UX.md"></picture></summary>
+
+**DESIGN.md** · [Open PNG](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design.png" width="100%" align="top" alt="Slack · DESIGN.md"></picture>
+
+**DESIGN.md + UX.md** · [Open PNG](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png)
+
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/slack-design-ux.png" width="100%" align="top" alt="Slack · DESIGN.md + UX.md"></picture>
+
+[↑ Back to thumbnails](#user-content-example-slack)
+
+</details>
 
 **Check** — The first page stacks the discussion and reply. The second places the conversation alongside the channel context on wide screens. **Sprint notes** should show `Prototype reviewed`. Return to **Launch plan** and verify that your edit survives. Select **Preview channel share**, then switch threads. Verify the preview closes before another message can be shared. [See the walkthrough](https://github.com/Billy775326/frontend-md/wiki/Example-slack)
 
@@ -20,8 +34,6 @@ Open `examples/queue/index.html`. Choose **Linear · Review**, search for **Mobi
 
 **Check** — The failure keeps the edited name. After retrying, the list and detail agree and the ID is still **#3**. Reloading resets the example. [Follow the screenshots through removal and recovery](https://github.com/Billy775326/frontend-md/wiki/UX).
 
-<a name="project"></a>
-
 ### 3. Check what a reader understood
 
 In the gallery select **5 highlights**, then [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic). Ask whether the study supports a claim about phone readers. Try both versions with a reset between attempts. Find the restriction in the third citation. Try the second citation, retry the failed lookup and press Escape. Check which sentence has focus. The sample covers desktop reading only. A successful click alone cannot tell you if a reader caught that distinction.
@@ -29,6 +41,8 @@ In the gallery select **5 highlights**, then [Anthropic](https://github.com/Bill
 ### 4. Compare incompatible scores
 
 In [Cohere](https://github.com/Billy775326/frontend-md/wiki/Example-cohere), try **Compare recall** before changing the dataset. On **Support tickets** only one run is available. Returning to **Product manuals** restores the comparison. Check whether you can explain why the result disappeared. Each of the 134 walkthroughs includes a question you can put to a participant.
+
+<a name="project"></a>
 
 ## Use in a project
 
@@ -48,3 +62,5 @@ For a task list, put creation above the collection. Make the name open the recor
 > Read DESIGN.md, UX.md and docs/ui.md. Let an operator filter the task list, open the second match and rename it. Simulate one failed save and retry. Keep the draft, query and record ID. Use the keyboard and a narrow screen. Report the final name, ID and focus position, along with any untested behavior.
 
 For a real service, verify permission checks and ambiguous write outcomes separately. The local example simulates a known failure before the write.
+
+[Compare layouts →](https://github.com/Billy775326/frontend-md/wiki/UI) · [Browse categories](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories)
