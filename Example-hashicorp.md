@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure)
+**HashiCorp · 基础设施变更审核**
 
-# HashiCorp · 基础设施变更审核
+**Review infrastructure changes**　Keep the destructive resource name in a dedicated review line. Summarize the whole plan separately from the active filter. 单独核对将删除的资源，筛选仅删除项时依然可见整体增改删数量。
 
-**Review infrastructure changes**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　这批变更里哪一项会删掉资源，影响哪个环境？只看这一项时还能说出整批规模吗？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Keep the destructive resource name in a dedicated review line. Summarize the whole plan separately from the active filter. 单独核对将删除的资源，筛选仅删除项时依然可见整体增改删数量。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -53,6 +53,8 @@ All changes
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/hashicorp/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/hashicorp-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L87)
 
 **Visual reference · 视觉参考**　Product-specific accents divide a black canvas into recognizable tool contexts.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -80,11 +82,11 @@ All changes
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　An operator needs to isolate destructive plan entries while retaining the total scope of a staging change.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#hashicorp`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#hashicorp`
 
 Reset before each trial. Keep the steps within a trial together. Open **Workspace** and press Esc to verify the result is retained.
 
@@ -132,10 +134,12 @@ Show environment and affected resources above the plan. Use text and symbols for
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Docker](https://github.com/Billy775326/frontend-md/wiki/Example-docker) · [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure#user-content-example-hashicorp) · [Mixpanel →](https://github.com/Billy775326/frontend-md/wiki/Example-mixpanel)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/hashicorp.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L389) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 [↑ Compare · 返回对照图](#user-content-example-hashicorp)
-
----
-
-[← Docker](https://github.com/Billy775326/frontend-md/wiki/Example-docker) · [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure#user-content-example-hashicorp) · [Mixpanel →](https://github.com/Billy775326/frontend-md/wiki/Example-mixpanel)

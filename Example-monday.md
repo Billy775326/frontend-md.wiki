@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity)
+**monday.com · 工作状态快速更新**
 
-# monday.com · 工作状态快速更新
+**Update work status inline**　Rehearse a failed status save only on Preview. Restore that cell and keep the other owner and status untouched, then allow retry. 模拟单行保存失败，恢复原状态并保留重试，另一行无需回滚。
 
-**Update work status inline**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　把预览任务标成就绪，但这次保存没成功。谁需要重试，文案任务有变化吗？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Rehearse a failed status save only on Preview. Restore that cell and keep the other owner and status untouched, then allow retry. 模拟单行保存失败，恢复原状态并保留重试，另一行无需回滚。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Undo update
 
 **Visual reference · 视觉参考**　Multiple status colors coexist with a distinct indigo action accent.
 
+<a name="design-ux"></a>
+
 ## DESIGN.md + UX.md
 
 **体验目标**　多色状态格直接切换并显示文字，保存失败只还原对应行。
@@ -80,11 +82,11 @@ Preview belongs to Anya. Copy remains with Sam.
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A project lead needs to distinguish a locally chosen status from a confirmed update.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#monday`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#monday`
 
 Reset before each trial. Keep the steps within a trial together. Open **Release notes** and press Esc to verify the result is retained.
 
@@ -127,10 +129,12 @@ Put a labeled status picker directly in the status cell. Announce the result and
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Mintlify](https://github.com/Billy775326/frontend-md/wiki/Example-mintlify) · [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#user-content-example-monday) · [Notion →](https://github.com/Billy775326/frontend-md/wiki/Example-notion)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/productivity/monday.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L557) · [03. Control selection](https://github.com/Billy775326/frontend-md/blob/main/UX.md#03-control-selection)
 
 [↑ Compare · 返回对照图](#user-content-example-monday)
-
----
-
-[← Mintlify](https://github.com/Billy775326/frontend-md/wiki/Example-mintlify) · [Productivity & SaaS · 生产力与 SaaS](https://github.com/Billy775326/frontend-md/wiki/Gallery-productivity#user-content-example-monday) · [Notion →](https://github.com/Billy775326/frontend-md/wiki/Example-notion)

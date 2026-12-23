@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)
+**Expo · 测试构建分发**
 
-# Expo · 测试构建分发
+**Distribute a test build**　Derive a tester handoff from the active build. Always include platform and channel with the link to prevent cross-device mixups. 按平台生成测试交接信息，切换系统时同时更新构建号和下载地址。
 
-**Distribute a test build**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　测试员临时换成 Android 手机。把适用于新设备的内测信息整理好，核对构建号和链接。
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Derive a tester handoff from the active build. Always include platform and channel with the link to prevent cross-device mixups. 按平台生成测试交接信息，切换系统时同时更新构建号和下载地址。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Internal channel · Sample link
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/expo/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/expo-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/developer-tools.js#L22)
 
 **Visual reference · 视觉参考**　Sky-blue gradients introduce a white surface with distinct ecosystem tiles.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -85,11 +87,11 @@ Prepare tester note
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A tester preparing a device handoff needs the link to match the selected platform and internal channel.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#expo`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#expo`
 
 Reset before each trial. Keep the steps within a trial together. Open **Release notes** and press Esc to verify the result is retained.
 
@@ -136,10 +138,12 @@ Group builds by platform, with version and channel beside each install target. O
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Cursor](https://github.com/Billy775326/frontend-md/wiki/Example-cursor) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools#user-content-example-expo) · [GitHub →](https://github.com/Billy775326/frontend-md/wiki/Example-github)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/expo.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L213) · [01. Information architecture](https://github.com/Billy775326/frontend-md/blob/main/UX.md#01-information-architecture)
 
 [↑ Compare · 返回对照图](#user-content-example-expo)
-
----
-
-[← Cursor](https://github.com/Billy775326/frontend-md/wiki/Example-cursor) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools#user-content-example-expo) · [GitHub →](https://github.com/Billy775326/frontend-md/wiki/Example-github)

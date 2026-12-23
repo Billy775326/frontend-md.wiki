@@ -1,6 +1,6 @@
-[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/UI) · [下一页 · UX 交互演示](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [134 套效果对照](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+**布局对照**展示同一组监测任务在表格和详情面板中的呈现方式，分别用于比较批次和连续审阅计划。
 
-# 同一批数据，怎样选择布局？
+[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/UI) · [下一页 · UX 交互演示](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [全部案例](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
 打开[监测示例](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)，搜索“移动端”会得到两条任务，一条完成了 4 / 12，另一条完成了 8 / 8。判断哪条仍在运行，和连续核对两份监测计划，需要关注的信息不同。
 

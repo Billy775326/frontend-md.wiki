@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Fintech & Crypto · 金融与加密货币**
 
-# Fintech & Crypto · 金融与加密货币
+Make identity, units, timing and commitment visible together. Separate calculation, review and settlement.
+
+把对象、金额单位、时间和生效条件放在一起，区分试算、复核与实际入账。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Binance](#user-content-example-binance) · [Chase](#user-content-example-chase) · [Coinbase](#user-content-example-coinbase) · [Kraken](#user-content-example-kraken) · [Mastercard](#user-content-example-mastercard) · [Mercury](#user-content-example-mercury) · [NerdWallet](#user-content-example-nerdwallet) · [PayPal](#user-content-example-paypal) · [Ramp](#user-content-example-ramp) · [Revolut](#user-content-example-revolut) · [Square](#user-content-example-squareup) · [Stripe](#user-content-example-stripe) · [Wise](#user-content-example-wise)
 
 <details>
-<summary>All 13 walkthroughs · 按任务打开完整案例（13）</summary>
+<summary>Workflows · 案例列表（13）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -27,11 +31,7 @@
 
 </details>
 
-Make identity, units, timing and commitment visible together. Separate calculation, review and settlement.
-
-把对象、金额单位、时间和生效条件放在一起，区分试算、复核与实际入账。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-binance"></a>
 
@@ -670,4 +670,6 @@ A sender reviewing a fictional quote wants to identify why a refresh changes the
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-wise) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/finance/wise/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

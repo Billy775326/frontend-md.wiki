@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)
+**Vodafone · 通信套餐余量核对**
 
-# Vodafone · 通信套餐余量核对
+**Check mobile plan allowances**　Compare cycles as signed changes in each allowance’s own unit. Reverse the signs when the selected period changes. 按各自单位计算与另一周期的差值，切换月份后同步翻转差值方向。
 
-**Check mobile plan allowances**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　查五月可用的漫游流量。它与本地流量、通话额度各用什么单位，何时重置？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Compare cycles as signed changes in each allowance’s own unit. Reverse the signs when the selected period changes. 按各自单位计算与另一周期的差值，切换月份后同步翻转差值方向。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -58,6 +58,8 @@ Resets June 1 · All allowances
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/vodafone/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/vodafone-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L187)
 
 **Visual reference · 视觉参考**　Large photographic headlines transition to white content bands for practical details.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -91,11 +93,11 @@ Roaming
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A subscriber comparing cycles wants to distinguish remaining roaming data from domestic allowance.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#vodafone`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#vodafone`
 
 Reset before each trial. Keep the steps within a trial together. Open **Plan details** and press Esc to verify the result is retained.
 
@@ -147,10 +149,12 @@ Use distinct labeled meters for data, minutes and roaming. Keep the reset date a
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Uber](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-vodafone) · [WIRED →](https://github.com/Billy775326/frontend-md/wiki/Example-wired)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/vodafone.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L973) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 [↑ Compare · 返回对照图](#user-content-example-vodafone)
-
----
-
-[← Uber](https://github.com/Billy775326/frontend-md/wiki/Example-uber) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-vodafone) · [WIRED →](https://github.com/Billy775326/frontend-md/wiki/Example-wired)

@@ -1,15 +1,34 @@
-[Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+**Product Lifecycle Management (PLM) · 产品生命周期管理**
 
-# PLM · Workflow gallery · 交互对照图库
+Engineers compare component revisions and review the scope of a bill of materials check-in.
 
-Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
+工程师比较装配件的物料清单，核对版本差异和级联签入范围。
 
-- [Compare bills of materials · 装配物料清单对比](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv)　Design engineer · 设计工程师 · Split comparison · 双栏对照
-- [BOM check-in · 物料清单级联签入](https://github.com/Billy775326/frontend-md/wiki/Enterprise-plm)　Design engineer · 设计工程师 · Revision dialog · 版本对话框
+<a name="examples"></a>
+
+## Contents · 目录
+
+[Compare bills of materials · 装配物料清单对比](#user-content-example-inv) · [BOM check-in · 物料清单级联签入](#user-content-example-plm)
+
+<details>
+<summary>Workflows · 案例列表（2）</summary>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [InvenTree](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv) | Compare bills of materials · 装配物料清单对比 |
+| [DocDokuPLM](https://github.com/Billy775326/frontend-md/wiki/Enterprise-plm) | BOM check-in · 物料清单级联签入 |
+
+</details>
+
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
+
+<a name="example-inv"></a>
 
 ## Compare bills of materials · 装配物料清单对比
 
-Filter differences · 仅查看差异
+**Category · 类别**　Product Lifecycle Management (PLM) · 产品生命周期管理
+
+**Design engineer · 设计工程师**　·　Filter differences · 仅查看差异
 
 <a name="pair-inv"></a>
 
@@ -25,17 +44,21 @@ Filter differences · 仅查看差异
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-ux.png" width="100%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-inv)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-inv)
 
 </details>
 
 Preserve references in both columns while comparing quantities. · 比较数量时保留两侧位号。
 
-[Compare bills of materials · 装配物料清单对比](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv) · [Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[InvenTree · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise-inv) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/inv/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-plm"></a>
 
 ## BOM check-in · 物料清单级联签入
 
-Open cascade check-in · 打开级联签入
+**Category · 类别**　Product Lifecycle Management (PLM) · 产品生命周期管理
+
+**Design engineer · 设计工程师**　·　Open cascade check-in · 打开级联签入
 
 <a name="pair-plm"></a>
 
@@ -51,10 +74,14 @@ Open cascade check-in · 打开级联签入
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png" width="100%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-plm)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-plm)
 
 </details>
 
 Separate cancelling the action from skipping the note. · 区分取消签入与跳过说明。
 
-[BOM check-in · 物料清单级联签入](https://github.com/Billy775326/frontend-md/wiki/Enterprise-plm) · [Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[DocDokuPLM · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise-plm) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/plm/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+## See also · 参见
+
+[Enterprise Applications & Administration · 企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

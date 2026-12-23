@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive)
+**Renault · 选装组合配置**
 
-# Renault · 选装组合配置
+**Build a compatible option set**　Show the conflicting wheel sets before the replacement prompt. Mark the installed set explicitly and let cancellation preserve it. 在确认前对齐两套餐件轮径，明确哪一项会被替换，取消后仍显示原厂运动轮。
 
-**Build a compatible option set**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　想试旅行套件，但暂不更换现有轮组。取消这次尝试后车上装的是哪套？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Show the conflicting wheel sets before the replacement prompt. Mark the installed set explicitly and let cancellation preserve it. 在确认前对齐两套餐件轮径，明确哪一项会被替换，取消后仍显示原厂运动轮。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Cancel replacement
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/renault/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/renault-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/automotive.js#L56)
 
 **Visual reference · 视觉参考**　A black-and-white base with sharp yellow emphasis gives selected packages a distinct signal.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -85,11 +87,11 @@ Cancel replacement
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A configurator user needs to understand what the touring package would replace before committing.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#renault`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#renault`
 
 Reset before each trial. Keep the steps within a trial together. Open **Package details** and press Esc to verify the result is retained.
 
@@ -136,10 +138,12 @@ Show dependencies next to each package and preview any displaced options before 
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Lamborghini](https://github.com/Billy775326/frontend-md/wiki/Example-lamborghini) · [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive#user-content-example-renault) · [Tesla →](https://github.com/Billy775326/frontend-md/wiki/Example-tesla)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/renault.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1053) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 [↑ Compare · 返回对照图](#user-content-example-renault)
-
----
-
-[← Lamborghini](https://github.com/Billy775326/frontend-md/wiki/Example-lamborghini) · [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive#user-content-example-renault) · [Tesla →](https://github.com/Billy775326/frontend-md/wiki/Example-tesla)

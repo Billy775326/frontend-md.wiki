@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)
+**1win · 实时赛程跟踪**
 
-# 1win · 实时赛程跟踪
+**Follow a live fixture board**　Follow one fixture by pitch ID through a score update. Let the reader isolate City and Park without losing the surrounding schedule. 按场次锁定 02 号球场，比分刷新后保留关注对象，退出后恢复全场赛程。
 
-**Follow a live fixture board**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　你在关注二号场地。其他场次比分变动后，如何确定你看的仍是原来的比赛？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Follow one fixture by pitch ID through a score update. Let the reader isolate City and Park without losing the surrounding schedule. 按场次锁定 02 号球场，比分刷新后保留关注对象，退出后恢复全场赛程。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -56,6 +56,8 @@ Pitch | Home | Away | Time
 
 **Visual reference · 视觉参考**　Dense near-black rails use heavy type with green and blue signals.
 
+<a name="design-ux"></a>
+
 ## DESIGN.md + UX.md
 
 **体验目标**　深色密集赛程用文字配状态色，比分刷新后固定当前赛事与焦点。
@@ -82,11 +84,11 @@ Pitch | Home | Away | Time
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A spectator following one pitch needs to stay on that fixture when another score changes.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#1win`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#1win`
 
 Reset before each trial. Keep the steps within a trial together. Open **Matchday** and press Esc to verify the result is retained.
 
@@ -128,10 +130,12 @@ For a read-only score board, anchor the chosen match and pair live indicators wi
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-1win) · [Al Jazeera →](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/1win.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L837) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work)
 
 [↑ Compare · 返回对照图](#user-content-example-1win)
-
----
-
-[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-1win) · [Al Jazeera →](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera)

@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Productivity & SaaS · 生产力与 SaaS**
 
-# Productivity & SaaS · 生产力与 SaaS
+Follow the working object across views. Keep drafts with the right person, thread or record and scope undo to the last change.
+
+视图变化时保留工作对象，按收件人、讨论串或记录隔离草稿，撤销只影响目标操作。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Arc](#user-content-example-arc) · [Basecamp](#user-content-example-basecamp) · [Cal.com](#user-content-example-cal) · [Gamma](#user-content-example-gamma) · [GitBook](#user-content-example-gitbook) · [Intercom](#user-content-example-intercom) · [Linear](#user-content-example-linear-app) · [Loom](#user-content-example-loom) · [Mintlify](#user-content-example-mintlify) · [monday.com](#user-content-example-monday) · [Notion](#user-content-example-notion) · [Resend](#user-content-example-resend) · [SAP](#user-content-example-sap) · [Slack](#user-content-example-slack) · [Todoist](#user-content-example-todoist) · [Zapier](#user-content-example-zapier)
 
 <details>
-<summary>All 16 walkthroughs · 按任务打开完整案例（16）</summary>
+<summary>Workflows · 案例列表（16）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -30,11 +34,7 @@
 
 </details>
 
-Follow the working object across views. Keep drafts with the right person, thread or record and scope undo to the last change.
-
-视图变化时保留工作对象，按收件人、讨论串或记录隔离草稿，撤销只影响目标操作。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-arc"></a>
 
@@ -818,4 +818,6 @@ An automation owner changes an input field and needs to know which downstream ch
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-zapier) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/productivity/zapier/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

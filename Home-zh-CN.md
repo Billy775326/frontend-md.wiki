@@ -1,43 +1,56 @@
-[English](https://github.com/Billy775326/frontend-md/wiki)　·　[快速入门](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　[全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories)　·　[按交互问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)　·　[接入项目](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#user-content-project)
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/wiki/masthead.svg" width="100%" alt="frontend-md · DESIGN.md + UX.md"></picture>
 
-## frontend-md 设计指南
+<p align="center"><a href="https://github.com/Billy775326/frontend-md/wiki"><strong>English</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN"><strong>入门</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories"><strong>分类</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Gallery-Index"><strong>索引</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/UX-Questions"><strong>问题</strong></a></p>
 
-从用户要完成的任务出发，比较同一套视觉设计下的两种交互。每个案例都提供视觉参考、体验设计与取舍，以及可以离线操作的示例。
+**frontend-md** 是一个前端设计案例库，收录 12 个分类、163 个案例。每组对照都从同一步操作出发，展示在 `DESIGN.md` 的基础上加入 `UX.md` 后，用户能看到什么、如何操作、怎样恢复。
 
-**[查找全部案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index)**　[按岗位和设计语言选型](https://github.com/Billy775326/frontend-md/wiki/Enterprise) · [批量审批](https://github.com/Billy775326/frontend-md/wiki/Enterprise-days) · [仓储作业](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-WMS) · [权限管理](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-ADMIN)
+**[企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise)**　按岗位、业务流程和设计语言选择方案。
 
-### 哪一批任务还没跑完？
+## 精选对照
 
-两版都打开了 **Search visibility**。看看能否直接读出任务 #2 还剩几题，以及为什么此时不能修改。
+<a name="example-airbnb"></a>
 
-<a name="example-ibm"></a>
+**[Airbnb · 住宿候选比较](https://github.com/Billy775326/frontend-md/wiki/Example-airbnb)**　两个人住两晚。切到地图后，你还能认出刚才的房源、算清整次住宿的费用吗？
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png" width="49%" align="top" alt="IBM · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png" width="49%" align="top" alt="IBM · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design.png" width="49%" align="top" alt="住宿候选比较 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design-ux.png" width="49%" align="top" alt="住宿候选比较 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png)
+**DESIGN.md** · [打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design.png" width="100%" align="top" alt="IBM · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design.png" width="100%" align="top" alt="住宿候选比较 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png)
+**DESIGN.md + UX.md** · [打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design-ux.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/ibm-design-ux.png" width="100%" align="top" alt="IBM · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/docs/gallery/airbnb-design-ux.png" width="100%" align="top" alt="住宿候选比较 · DESIGN.md + UX.md"></picture>
 
-[↑ 回到缩略图](#user-content-example-ibm)
+[↑ 回到缩略图](#user-content-example-airbnb)
 
 </details>
 
-右图把剩余 8 题和样题放在一起。要跨批次核对时，在离线示例里点 **Show remaining questions**，就能沿同一列比较。[查看 IBM 完整案例 →](https://github.com/Billy775326/frontend-md/wiki/Example-ibm)
+两版都选中地图上的 12 号标记。右图保留入住日期和计价方式，便于区分每晚均价与两晚总价。房源和价格均为模拟数据。
 
-## 选择一条阅读路径
+<a name="example-ibm"></a>
 
-| 想解决的问题 | 从这里开始 |
+## 按设计问题查找
+
+| 设计问题 | 案例 |
 | --- | --- |
-| 控件该放在哪？ | [比较批次](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) · [行内改状态](https://github.com/Billy775326/frontend-md/wiki/Example-monday) · [核对后审批](https://github.com/Billy775326/frontend-md/wiki/Example-sap) |
-| 想按产品找参考？ | [按分类浏览](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [五套精选](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-highlights) |
-| 切换讨论时如何保留草稿？ | [跟着 Slack 示例动手试](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) |
-| 如何验证完整流程？ | [比较桌面和手机布局](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) → [保存失败、重试与恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) |
-| 如何交给编程助手？ | [六个设计问题](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md) · [页面方案与开发请求](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#user-content-project) |
+| **比较数据**　哪批任务还在运行？ | [IBM](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) |
+| **保留输入**　切换讨论串后，未发出的回复去哪了？ | [Slack](https://github.com/Billy775326/frontend-md/wiki/Example-slack) |
+| **失败恢复**　状态保存失败后，哪一格需要重试？ | [monday.com](https://github.com/Billy775326/frontend-md/wiki/Example-monday) |
+| **核对证据**　这条引证能支撑原文的结论吗？ | [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) |
 
-两版由本项目使用虚构数据实现。截图展示设计提案，实际可用性还需用户验证。[来源与致谢](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md)
+## 使用方法
+
+1. **选任务**　在[案例索引](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index)中查找参考项目，打开对应案例。
+2. **对照操作**　点缩略图原位展开，再点收起。也可以[下载示例](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)，按[入门指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)离线操作。
+3. **接入项目**　用[项目工作表](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN#user-content-project)记录设计约束、交互取舍和验收条件。
+
+## 参见
+
+[表格与详情布局](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [保存失败与恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [六个设计问题](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)
+
+## 参考资料
+
+[交互规范](https://github.com/Billy775326/frontend-md/blob/main/docs/UX.zh-CN.md) · [来源与致谢](https://github.com/Billy775326/frontend-md/blob/main/THIRD_PARTY_NOTICES.md)

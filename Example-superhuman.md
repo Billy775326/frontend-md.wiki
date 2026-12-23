@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)
+**Superhuman · 收件箱快速处理**
 
-# Superhuman · 收件箱快速处理
+**Process an inbox**　Expose the archived message in All mail even when the current invoice list is empty. Undo must restore its unread place. 归档后可在全部邮件中找回原信，列表清空时也保留撤销入口。
 
-**Process an inbox**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　归档最后一封发票后列表空了。说明发票去了哪里，再把它放回原处。
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Expose the archived message in All mail even when the current invoice list is empty. Undo must restore its unread place. 归档后可在全部邮件中找回原信，列表清空时也保留撤销入口。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -53,6 +53,8 @@ Undo archive
 
 **Visual reference · 视觉参考**　A violet introductory surface gives way to a quiet white reading area with restrained tabs.
 
+<a name="design-ux"></a>
+
 ## DESIGN.md + UX.md
 
 **体验目标**　浅色阅读面保留当前邮件，快捷归档后即使列表为空也能撤销。
@@ -76,11 +78,11 @@ Inbox empty · North Studio is still in All mail
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A bookkeeper archives the last invoice and needs to know where it went before undoing.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#superhuman`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#superhuman`
 
 Reset before each trial. Keep the steps within a trial together. Open **Message details** and press Esc to verify the result is retained.
 
@@ -127,10 +129,12 @@ Keep the active message readable while offering keyboard archive and an immediat
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Storybook](https://github.com/Billy775326/frontend-md/wiki/Example-storybook) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools#user-content-example-superhuman) · [Svelte →](https://github.com/Billy775326/frontend-md/wiki/Example-svelte)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/superhuman.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L293) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 [↑ Compare · 返回对照图](#user-content-example-superhuman)
-
----
-
-[← Storybook](https://github.com/Billy775326/frontend-md/wiki/Example-storybook) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools#user-content-example-superhuman) · [Svelte →](https://github.com/Billy775326/frontend-md/wiki/Example-svelte)

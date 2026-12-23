@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)
+**Apple · 产品配置选择**
 
-# Apple · 产品配置选择
+**Compare product configurations**　Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size. 仅对比存储容量，屏幕和银色外观合并为共同项，选择变化时更新高亮。
 
-**Compare product configurations**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　选一台容量为基础款两倍的设备，检查背面再复核。回到展台后选项还在吗？发生了购买吗？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Compare storage without repeating shared finishes and screen specifications. Keep the chosen capacity next to its relative size. 仅对比存储容量，屏幕和银色外观合并为共同项，选择变化时更新高亮。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -63,6 +63,8 @@ Silver aluminum and the same display in both configurations.
 
 **Visual reference · 视觉参考**　Alternating light and dark photographic panels frame a product with a small floating bar.
 
+<a name="design-ux"></a>
+
 ## DESIGN.md + UX.md
 
 **体验目标**　看外观、比容量、复核选择是同一段体验。切换角度和返回展台不会改变选择，复核也不会创建订单。
@@ -95,11 +97,11 @@ Compare storage
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#apple`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#apple`
 
 Reset before each trial. Keep the steps within a trial together. Open **Specifications** and press Esc to verify the result is retained.
 
@@ -150,10 +152,12 @@ Keep the current configuration in a concise bar. Align only changed specificatio
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Al Jazeera](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-apple) · [DJI →](https://github.com/Billy775326/frontend-md/wiki/Example-dji)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/apple.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L853) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 [↑ Compare · 返回对照图](#user-content-example-apple)
-
----
-
-[← Al Jazeera](https://github.com/Billy775326/frontend-md/wiki/Example-aljazeera) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-apple) · [DJI →](https://github.com/Billy775326/frontend-md/wiki/Example-dji)

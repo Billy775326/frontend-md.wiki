@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
+**Stripe · 事件投递排查**
 
-# Stripe · 事件投递排查
+**Investigate webhook delivery**　Preview the failed endpoint separately from delivered targets. Mark queued delivery as pending until a response arrives and preserve the event ID. 只核对失败端点的重试范围，排队不能记作送达，成功的端点保持一次。
 
-**Investigate webhook delivery**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　一个事件发往两个端点。只补发失败的那一路，说明各路目前的状态和次数。
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Preview the failed endpoint separately from delivered targets. Mark queued delivery as pending until a response arrives and preserve the event ID. 只核对失败端点的重试范围，排队不能记作送达，成功的端点保持一次。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -56,6 +56,8 @@ Replay failure
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/stripe/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/stripe-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L146)
 
 **Visual reference · 视觉参考**　Navy text and indigo actions provide technical contrast beneath an expressive gradient header.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -86,11 +88,11 @@ Review retry scope
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　An integrator needs to retry a single failed webhook without redelivering an accepted endpoint.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#stripe`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#stripe`
 
 Reset before each trial. Keep the steps within a trial together. Open **Event payload** and press Esc to verify the result is retained.
 
@@ -138,10 +140,12 @@ Group attempts under one event identifier. Show response status and endpoint bes
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Square](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-stripe) · [Wise →](https://github.com/Billy775326/frontend-md/wiki/Example-wise)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/stripe.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L765) · [09. Errors and recovery](https://github.com/Billy775326/frontend-md/blob/main/UX.md#09-errors-and-recovery)
 
 [↑ Compare · 返回对照图](#user-content-example-stripe)
-
----
-
-[← Square](https://github.com/Billy775326/frontend-md/wiki/Example-squareup) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-stripe) · [Wise →](https://github.com/Billy775326/frontend-md/wiki/Example-wise)

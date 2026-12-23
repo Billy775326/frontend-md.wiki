@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)
+**Pinterest · 灵感素材收藏**
 
-# Pinterest · 灵感素材收藏
+**Collect visual references**　Inspect the Travel board without unmounting the gallery. Update membership immediately as the Harbor image is saved or removed. 在瀑布流原位预览旅行收藏夹，保存和移除港口图时同步更新。
 
-**Collect visual references**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　把海港图收进旅行画板，再确认是否存对地方。撤销后它还在哪里？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Inspect the Travel board without unmounting the gallery. Update membership immediately as the Harbor image is saved or removed. 在瀑布流原位预览旅行收藏夹，保存和移除港口图时同步更新。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -56,6 +56,8 @@ Color ideas
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/pinterest/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/pinterest-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L92)
 
 **Visual reference · 视觉参考**　A masonry grid lets images vary in height while red marks the save decision.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -86,11 +88,11 @@ Color ideas
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A traveler collecting inspiration needs to verify that Harbor reached the intended board.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#pinterest`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#pinterest`
 
 Reset before each trial. Keep the steps within a trial together. Open **Board notes** and press Esc to verify the result is retained.
 
@@ -137,10 +139,12 @@ Keep a visible Save action with a board chooser. Restore the same item after pre
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Oura](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-pinterest) · [PlayStation →](https://github.com/Billy775326/frontend-md/wiki/Example-playstation)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/pinterest.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L909) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
 
 [↑ Compare · 返回对照图](#user-content-example-pinterest)
-
----
-
-[← Oura](https://github.com/Billy775326/frontend-md/wiki/Example-oura) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-pinterest) · [PlayStation →](https://github.com/Billy775326/frontend-md/wiki/Example-playstation)

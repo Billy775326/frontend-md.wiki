@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)
+**Al Jazeera · 突发事件跟进**
 
-# Al Jazeera · 突发事件跟进
+**Follow a developing story**　Let a reader mark the current bulletin before loading updates. Keep the earlier headline directly reachable as newer entries arrive. 先记住 10:30 的报道，再加载积压消息，仍可在原文旁找到阅读标记。
 
-**Follow a developing story**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　先读十点半的报道，再补看后来的三条消息。回来后从哪条继续？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Let a reader mark the current bulletin before loading updates. Keep the earlier headline directly reachable as newer entries arrive. 先记住 10:30 的报道，再加载积压消息，仍可在原文旁找到阅读标记。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -54,6 +54,8 @@ Platform opens to visitors
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/aljazeera/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/aljazeera-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/media.js#L16)
 
 **Visual reference · 视觉参考**　Dense Roboto headlines sit on white with a single orange section marker.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -82,11 +84,11 @@ Platform opens to visitors
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A commuter reading an earlier dispatch wants to see what happened next without losing the update they were reading.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#aljazeera`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#aljazeera`
 
 Reset before each trial. Keep the steps within a trial together. Open **Background** and press Esc to verify the result is retained.
 
@@ -130,10 +132,12 @@ Separate verified updates by timestamp. Offer a new-updates control above the cu
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← 1win](https://github.com/Billy775326/frontend-md/wiki/Example-1win) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-aljazeera) · [Apple →](https://github.com/Billy775326/frontend-md/wiki/Example-apple)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/media/aljazeera.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L845) · [10. Asynchronous work](https://github.com/Billy775326/frontend-md/blob/main/UX.md#10-asynchronous-work)
 
 [↑ Compare · 返回对照图](#user-content-example-aljazeera)
-
----
-
-[← 1win](https://github.com/Billy775326/frontend-md/wiki/Example-1win) · [Media & Consumer Tech · 媒体与消费科技](https://github.com/Billy775326/frontend-md/wiki/Gallery-media#user-content-example-aljazeera) · [Apple →](https://github.com/Billy775326/frontend-md/wiki/Example-apple)

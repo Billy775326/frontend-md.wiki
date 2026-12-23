@@ -1,3 +1,5 @@
+**Getting started** explains how to run the examples offline, compare the two designs and adapt a workflow to a project.
+
 [Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN) · [Use in a project](#user-content-project)
 
 ## Try your first example

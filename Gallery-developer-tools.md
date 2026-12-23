@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Developer Tools & IDEs · 开发工具与 IDE**
 
-# Developer Tools & IDEs · 开发工具与 IDE
+Make the active revision, environment or command unambiguous before changing anything. Keep a path back to the inspected code.
+
+执行前明确版本、环境和命令范围，执行后能回到原代码位置。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Bitbucket](#user-content-example-bitbucket) · [Cursor](#user-content-example-cursor) · [Expo](#user-content-example-expo) · [GitHub](#user-content-example-github) · [GitLab](#user-content-example-gitlab) · [Jenkins](#user-content-example-jenkins) · [Lovable](#user-content-example-lovable) · [Nuxt](#user-content-example-nuxt) · [Raycast](#user-content-example-raycast) · [Replit](#user-content-example-replit) · [Retool](#user-content-example-retool) · [Storybook](#user-content-example-storybook) · [Superhuman](#user-content-example-superhuman) · [Svelte](#user-content-example-svelte) · [Tailwind CSS](#user-content-example-tailwindcss) · [Vercel](#user-content-example-vercel) · [Vite](#user-content-example-vite) · [Warp](#user-content-example-warp)
 
 <details>
-<summary>All 18 walkthroughs · 按任务打开完整案例（18）</summary>
+<summary>Workflows · 案例列表（18）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -32,11 +36,7 @@
 
 </details>
 
-Make the active revision, environment or command unambiguous before changing anything. Keep a path back to the inspected code.
-
-执行前明确版本、环境和命令范围，执行后能回到原代码位置。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-bitbucket"></a>
 
@@ -920,4 +920,6 @@ A terminal user needs to verify the current working directory before reusing a t
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-warp) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/developer-tools/warp/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
+**Mistral AI · 模型部署路径选择**
 
-# Mistral AI · 模型部署路径选择
+**Choose a model deployment path**　Keep the choice of hosting upstream of the checklist. Replace region and access checks with hardware checks as soon as the path changes. 日落色条下先选托管方式，再按路径切换清单，避免沿用另一种部署的准备条件。
 
-**Choose a model deployment path**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　如果把服务迁回自己的机房，团队要多负责哪些准备工作？交给托管平台后还有哪些选择？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Keep the choice of hosting upstream of the checklist. Replace region and access checks with hardware checks as soon as the path changes. 日落色条下先选托管方式，再按路径切换清单，避免沿用另一种部署的准备条件。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -54,6 +54,8 @@ Example model · 16 GB RAM · 8 GB free
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/mistral.ai/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mistral.ai-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L121)
 
 **Visual reference · 视觉参考**　Landscape photography and a sunset stripe establish an expressive introduction over warm, light reading surfaces.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -83,11 +85,11 @@ Hardware supported
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　An infrastructure buyer needs to identify who provisions hardware before choosing a hosting path.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mistral.ai`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mistral.ai`
 
 Reset before each trial. Keep the steps within a trial together. Open **Project needs** and press Esc to verify the result is retained.
 
@@ -134,10 +136,12 @@ Use the warm section for a choice between hosted access and self-managed deploym
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Minimax](https://github.com/Billy775326/frontend-md/wiki/Example-minimax) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-mistral-ai) · [Ollama →](https://github.com/Billy775326/frontend-md/wiki/Example-ollama)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/mistral.ai.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L109) · [15. Cognitive load](https://github.com/Billy775326/frontend-md/blob/main/UX.md#15-cognitive-load)
 
 [↑ Compare · 返回对照图](#user-content-example-mistral-ai)
-
----
-
-[← Minimax](https://github.com/Billy775326/frontend-md/wiki/Example-minimax) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-mistral-ai) · [Ollama →](https://github.com/Billy775326/frontend-md/wiki/Example-ollama)

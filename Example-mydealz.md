@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)
+**mydealz · 优惠有效性核对**
 
-# mydealz · 优惠有效性核对
+**Check whether an offer still applies**　Separate historic votes from current eligibility. Keep the conditions readable after expiry and remove any suggestion of redemption. 把历史票数和当前资格分开，过期后保留条件和评价，移除可兑换暗示。
 
-**Check whether an offer still applies**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　一条热门优惠已经过期。有很多人投票是否意味着你仍然能用兑换码？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Separate historic votes from current eligibility. Keep the conditions readable after expiry and remove any suggestion of redemption. 把历史票数和当前资格分开，过期后保留条件和评价，移除可兑换暗示。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ View active offer
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/mydealz/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mydealz-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L24)
 
 **Visual reference · 视觉参考**　A dense white card feed and recurring green cues support scanning many short-lived offers.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -85,11 +87,11 @@ Check eligibility
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A bargain hunter needs to distinguish community interest from a currently usable promotion.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mydealz`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mydealz`
 
 Reset before each trial. Keep the steps within a trial together. Open **Offer terms** and press Esc to verify the result is retained.
 
@@ -136,10 +138,12 @@ Keep merchant, conditions and expiry on the card. Separate community opinion fro
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Meta](https://github.com/Billy775326/frontend-md/wiki/Example-meta) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce#user-content-example-mydealz) · [Nike →](https://github.com/Billy775326/frontend-md/wiki/Example-nike)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/mydealz.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L797) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 [↑ Compare · 返回对照图](#user-content-example-mydealz)
-
----
-
-[← Meta](https://github.com/Billy775326/frontend-md/wiki/Example-meta) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce#user-content-example-mydealz) · [Nike →](https://github.com/Billy775326/frontend-md/wiki/Example-nike)

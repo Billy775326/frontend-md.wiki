@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
+**NerdWallet · 费用方案比较**
 
-# NerdWallet · 费用方案比较
+**Compare cost scenarios**　Compare the difference using the same term for both plans. Include the multiplier so switching periods cannot hide a change of units. 两方案按同一周期算差额，同时列出月差额和月份乘数。
 
-**Compare cost scenarios**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　按同样的使用假设，两档方案全年相差多少？请说明它和单月差额的关系。
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Compare the difference using the same term for both plans. Include the multiplier so switching periods cannot hide a change of units. 两方案按同一周期算差额，同时列出月差额和月份乘数。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -56,6 +56,8 @@ $192
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/nerdwallet/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nerdwallet-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/finance.js#L80)
 
 **Visual reference · 视觉参考**　A green hierarchy and mint sections support a transition from explanation to comparison.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -87,11 +89,11 @@ Calculate difference
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A reader comparing sample plans needs to tell a monthly gap from a full-year difference.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#nerdwallet`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#nerdwallet`
 
 Reset before each trial. Keep the steps within a trial together. Open **Assumptions** and press Esc to verify the result is retained.
 
@@ -139,10 +141,12 @@ Share one set of assumptions across options and expose the cost breakdown under 
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Mercury](https://github.com/Billy775326/frontend-md/wiki/Example-mercury) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-nerdwallet) · [PayPal →](https://github.com/Billy775326/frontend-md/wiki/Example-paypal)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/nerdwallet.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L725) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 [↑ Compare · 返回对照图](#user-content-example-nerdwallet)
-
----
-
-[← Mercury](https://github.com/Billy775326/frontend-md/wiki/Example-mercury) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-nerdwallet) · [PayPal →](https://github.com/Billy775326/frontend-md/wiki/Example-paypal)

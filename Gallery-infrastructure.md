@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Backend, Database & DevOps · 后端、数据库与运维**
 
-# Backend, Database & DevOps · 后端、数据库与运维
+Preserve resource identity as telemetry changes. Distinguish a requested operation from a confirmed state.
+
+数据刷新时保持资源身份，分清已请求、执行中和已确认。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Algolia](#user-content-example-algolia) · [CircleCI](#user-content-example-circleci) · [ClickHouse](#user-content-example-clickhouse) · [Composio](#user-content-example-composio) · [Databricks](#user-content-example-databricks) · [Docker](#user-content-example-docker) · [HashiCorp](#user-content-example-hashicorp) · [Mixpanel](#user-content-example-mixpanel) · [MongoDB](#user-content-example-mongodb) · [Netlify](#user-content-example-netlify) · [Oracle](#user-content-example-oracle) · [PlanetScale](#user-content-example-planetscale) · [PostHog](#user-content-example-posthog) · [Prisma](#user-content-example-prisma) · [Sanity](#user-content-example-sanity) · [Sentry](#user-content-example-sentry) · [Snowflake](#user-content-example-snowflake) · [Supabase](#user-content-example-supabase)
 
 <details>
-<summary>All 18 walkthroughs · 按任务打开完整案例（18）</summary>
+<summary>Workflows · 案例列表（18）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -32,11 +36,7 @@
 
 </details>
 
-Preserve resource identity as telemetry changes. Distinguish a requested operation from a confirmed state.
-
-数据刷新时保持资源身份，分清已请求、执行中和已确认。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-algolia"></a>
 
@@ -920,4 +920,6 @@ An administrator editing a city must keep the draft on its original row after th
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-supabase) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/infrastructure/supabase/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

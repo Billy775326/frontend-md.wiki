@@ -1,6 +1,6 @@
-[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/UX) · [UI 布局对照](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [134 套效果对照](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+**保存与恢复**以一条监测任务为例，展示保存失败、重试、移入回收站与恢复记录的过程。
 
-# 一条任务从保存失败到恢复的全过程
+[中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/UX) · [UI 布局对照](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [全部案例](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
 打开[离线示例](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)，切换到 **Linear · 审阅**，搜索“移动端”，选择“移动端客服回答”。记住这条任务的编号 **#3**。操作期间请保持页面打开，刷新会重置示例数据。
 

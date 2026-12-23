@@ -1,3 +1,5 @@
+**快速入门**介绍如何离线运行案例、对照两版设计，以及将交互方案用于自己的项目。
+
 [中文首页](https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN) · [English](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [接入项目](#user-content-project)
 
 ## 试用第一个示例

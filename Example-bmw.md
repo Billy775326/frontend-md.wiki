@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive)
+**BMW · 车型配置级别对比**
 
-# BMW · 车型配置级别对比
+**Compare vehicle trims**　Give wheel sizes a shared unit switch above the comparison. Preserve the powertrain and both trims across filtering. 两列同步换算轮径，只看差异时保留单位和两款电动车型。
 
-**Compare vehicle trims**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　只看两种电动车配置的差别，再用毫米核对。哪些共同配置仍然保留？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Give wheel sizes a shared unit switch above the comparison. Preserve the powertrain and both trims across filtering. 两列同步换算轮径，只看差异时保留单位和两款电动车型。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -54,6 +54,8 @@ Wheels | 18 in | 20 in
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/bmw/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/bmw-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/automotive.js#L1)
 
 **Visual reference · 视觉参考**　Cream-tinted surfaces and measured corporate blue support an orderly catalogue.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -84,11 +86,11 @@ Wheels | 18 in | 20 in
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A shopper comparing two electric trims wants only differing equipment in a familiar unit.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#bmw`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#bmw`
 
 Reset before each trial. Keep the steps within a trial together. Open **Vehicle guide** and press Esc to verify the result is retained.
 
@@ -135,10 +137,12 @@ Pin two trims over aligned features and switch to differences only. Preserve the
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive#user-content-example-bmw) · [BMW M →](https://github.com/Billy775326/frontend-md/wiki/Example-bmw-m)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/automotive/bmw.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1013) · [06. Lists and tables](https://github.com/Billy775326/frontend-md/blob/main/UX.md#06-lists-and-tables)
 
 [↑ Compare · 返回对照图](#user-content-example-bmw)
-
----
-
-[Automotive · 汽车](https://github.com/Billy775326/frontend-md/wiki/Gallery-automotive#user-content-example-bmw) · [BMW M →](https://github.com/Billy775326/frontend-md/wiki/Example-bmw-m)

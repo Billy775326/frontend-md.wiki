@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Design & Creative Tools · 设计与创意工具**
 
-# Design & Creative Tools · 设计与创意工具
+Keep the artwork in view. Give each edit a clear target, a preview and a way to restore the prior state.
+
+把画布留给作品，明确每次修改对象，让用户能预览和恢复。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Airtable](#user-content-example-airtable) · [Clay](#user-content-example-clay) · [Dribbble](#user-content-example-dribbble) · [Figma](#user-content-example-figma) · [Framer](#user-content-example-framer) · [Miro](#user-content-example-miro) · [Sketch](#user-content-example-sketch) · [Webflow](#user-content-example-webflow)
 
 <details>
-<summary>All 8 walkthroughs · 按任务打开完整案例（8）</summary>
+<summary>Workflows · 案例列表（8）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -22,11 +26,7 @@
 
 </details>
 
-Keep the artwork in view. Give each edit a clear target, a preview and a way to restore the prior state.
-
-把画布留给作品，明确每次修改对象，让用户能预览和恢复。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-airtable"></a>
 
@@ -420,4 +420,6 @@ A publisher needs to fix the title while keeping separate caption and footer pro
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-webflow) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/creative/webflow/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

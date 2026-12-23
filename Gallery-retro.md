@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Retro Web · 复古网页**
 
-# Retro Web · 复古网页
+Keep the period styling but make every destination available through labels, keyboard navigation and a fallback for missing media.
+
+保留年代感，用文字、键盘和媒体失效时的替代入口保证可访问。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Dell (1996)](#user-content-example-dell-1996) · [Nintendo.com (2001)](#user-content-example-nintendo-2001)
 
 <details>
-<summary>All 2 walkthroughs · 按任务打开完整案例（2）</summary>
+<summary>Workflows · 案例列表（2）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -16,11 +20,7 @@
 
 </details>
 
-Keep the period styling but make every destination available through labels, keyboard navigation and a fallback for missing media.
-
-保留年代感，用文字、键盘和媒体失效时的替代入口保证可访问。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-dell-1996"></a>
 
@@ -120,4 +120,6 @@ A visitor using a keyboard wants to locate the controller manual without playing
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/retro/nintendo-2001/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

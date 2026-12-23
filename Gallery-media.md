@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Media & Consumer Tech · 媒体与消费科技**
 
-# Media & Consumer Tech · 媒体与消费科技
+Keep the reader, viewer or shopper oriented when content changes. Preserve the current item, place or playback time.
+
+更新内容时保留正在看的条目、阅读位置或播放时间，按媒介选择控制方式。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [1win](#user-content-example-1win) · [Al Jazeera](#user-content-example-aljazeera) · [Apple](#user-content-example-apple) · [DJI](#user-content-example-dji) · [Ghost](#user-content-example-ghost) · [HP](#user-content-example-hp) · [IBM](#user-content-example-ibm) · [NVIDIA](#user-content-example-nvidia) · [Oura](#user-content-example-oura) · [Pinterest](#user-content-example-pinterest) · [PlayStation](#user-content-example-playstation) · [SpaceX](#user-content-example-spacex) · [Spotify](#user-content-example-spotify) · [Suno](#user-content-example-suno) · [The Verge](#user-content-example-theverge) · [Threads](#user-content-example-threads) · [Uber](#user-content-example-uber) · [Vodafone](#user-content-example-vodafone) · [WIRED](#user-content-example-wired)
 
 <details>
-<summary>All 19 walkthroughs · 按任务打开完整案例（19）</summary>
+<summary>Workflows · 案例列表（19）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -33,11 +37,7 @@
 
 </details>
 
-Keep the reader, viewer or shopper oriented when content changes. Preserve the current item, place or playback time.
-
-更新内容时保留正在看的条目、阅读位置或播放时间，按媒介选择控制方式。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-1win"></a>
 
@@ -966,4 +966,6 @@ A reader checking a magazine claim needs to return to the paragraph after consul
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-wired) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/media/wired/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

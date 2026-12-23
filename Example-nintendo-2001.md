@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro)
+**Nintendo.com (2001) · 复古媒体库浏览**
 
-# Nintendo.com (2001) · 复古媒体库浏览
+**Browse a retro media library**　Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden. 切到纯文字菜单，保留当前媒体编号、时长或页数，不依赖动效辨认选中态。
 
-**Browse a retro media library**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　只使用键盘找到控制器设置说明。它有几页？切换到短片后如何确认所在栏目？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Use a quiet text mode for the console menu. Preserve the selected media, its item code and duration or page count when artwork is hidden. 切到纯文字菜单，保留当前媒体编号、时长或页数，不依赖动效辨认选中态。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Reduced motion · Direct navigation
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/nintendo-2001/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/nintendo-2001-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/retro.js#L14)
 
 **Visual reference · 视觉参考**　Beveled periwinkle panels and amber active markers evoke console navigation.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -87,11 +89,11 @@ Length
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A visitor using a keyboard wants to locate the controller manual without playing a clip.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#nintendo-2001`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#nintendo-2001`
 
 Reset before each trial. Keep the steps within a trial together. Open **Library guide** and press Esc to verify the result is retained.
 
@@ -135,10 +137,12 @@ Pair the illuminated section with a text label and visible focus. Offer direct l
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Dell (1996)](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) · [Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro#user-content-example-nintendo-2001)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/retro/nintendo-2001.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1077) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
 
 [↑ Compare · 返回对照图](#user-content-example-nintendo-2001)
-
----
-
-[← Dell (1996)](https://github.com/Billy775326/frontend-md/wiki/Example-dell-1996) · [Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro#user-content-example-nintendo-2001)

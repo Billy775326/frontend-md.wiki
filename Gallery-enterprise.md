@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Enterprise & Consulting · 企业与咨询**
 
-# Enterprise & Consulting · 企业与咨询
+Tie decisions to the supporting record. Keep ownership, routing and evidence available through review.
+
+让决策可回查原始记录，交接前后都能核对负责人和依据。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Deloitte](#user-content-example-deloitte) · [McKinsey](#user-content-example-mckinsey) · [Palantir](#user-content-example-palantir)
 
 <details>
-<summary>All 3 walkthroughs · 按任务打开完整案例（3）</summary>
+<summary>Workflows · 案例列表（3）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -17,11 +21,7 @@
 
 </details>
 
-Tie decisions to the supporting record. Keep ownership, routing and evidence available through review.
-
-让决策可回查原始记录，交接前后都能核对负责人和依据。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-deloitte"></a>
 
@@ -170,4 +170,6 @@ An intake analyst needs to transfer an inventory discrepancy with its evidence a
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-palantir) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/enterprise/palantir/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

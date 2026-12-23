@@ -1,14 +1,33 @@
-[Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+**Project Management (PM) · 项目管理**
 
-# PM · Workflow gallery · 交互对照图库
+Project leads track issue status, priority and who can take ownership.
 
-Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
+项目负责人核对问题状态、优先级和可指派人员。
 
-- [Issue assignment · 问题状态与分派](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pm)　Project lead · 项目负责人 · Issue form · 问题表单
+<a name="examples"></a>
+
+## Contents · 目录
+
+[Issue assignment · 问题状态与分派](#user-content-example-pm)
+
+<details>
+<summary>Workflows · 案例列表（1）</summary>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [Redmine](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pm) | Issue assignment · 问题状态与分派 |
+
+</details>
+
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
+
+<a name="example-pm"></a>
 
 ## Issue assignment · 问题状态与分派
 
-Inspect self-assignment · 查看指派给我
+**Category · 类别**　Project Management (PM) · 项目管理
+
+**Project lead · 项目负责人**　·　Inspect self-assignment · 查看指派给我
 
 <a name="pair-pm"></a>
 
@@ -24,10 +43,14 @@ Inspect self-assignment · 查看指派给我
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/pm/design-ux.png" width="100%" align="top" alt="Issue assignment · 问题状态与分派 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-pm)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-pm)
 
 </details>
 
 Show eligibility beside the owner and retain priority. · 显示可分派条件并保留优先级。
 
-[Issue assignment · 问题状态与分派](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pm) · [Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Redmine · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pm) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/pm/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+## See also · 参见
+
+[Enterprise Applications & Administration · 企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

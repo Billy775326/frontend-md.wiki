@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro)
+**Dell (1996) · 复古产品目录导航**
 
-# Dell (1996) · 复古产品目录导航
+**Navigate an archival catalogue**　Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable. 在彩色目录里可用键盘直接定位笔记本型号，关闭图片仍可核对分类。
 
-**Navigate an archival catalogue**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　图片没有加载出来时，怎样从目录里找出笔记本型号，避免误选台式机？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Make the notebook code a direct keyboard destination from the colored directory. Retain text identification when imagery is unavailable. 在彩色目录里可用键盘直接定位笔记本型号，关闭图片仍可核对分类。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Model N-220 | Notebook | B16
 
 **Visual reference · 视觉参考**　A black frame surrounds flat, differently colored category ribbons reminiscent of early web directories.
 
+<a name="design-ux"></a>
+
 ## DESIGN.md + UX.md
 
 **体验目标**　复古色带配文本目录，关闭图片仍可按型号查找和键盘访问。
@@ -80,11 +82,11 @@ Model N-220 | Notebook | B16
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A visitor with images disabled wants to locate a portable model through text alone.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#dell-1996`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#dell-1996`
 
 Reset before each trial. Keep the steps within a trial together. Open **Ordering guide** and press Esc to verify the result is retained.
 
@@ -126,10 +128,12 @@ Keep a text index and model identifiers inside the period styling. Stack categor
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro#user-content-example-dell-1996) · [Nintendo.com (2001) →](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/retro/dell-1996.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L1069) · [14. Accessibility](https://github.com/Billy775326/frontend-md/blob/main/UX.md#14-accessibility)
 
 [↑ Compare · 返回对照图](#user-content-example-dell-1996)
-
----
-
-[Retro Web · 复古网页](https://github.com/Billy775326/frontend-md/wiki/Gallery-retro#user-content-example-dell-1996) · [Nintendo.com (2001) →](https://github.com/Billy775326/frontend-md/wiki/Example-nintendo-2001)

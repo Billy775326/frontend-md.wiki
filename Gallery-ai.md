@@ -1,8 +1,12 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**AI & LLM Platforms · AI 与大模型平台**
 
-# AI & LLM Platforms · AI 与大模型平台
+Follow the user's decision. A conversation needs control over what is kept, a generated artifact needs a reversible comparison, and a research claim needs a traceable source.
+
+先判断用户在试聊、审阅生成结果、核实证据，还是排查模型运行。试聊优先保护输入，生成结果需要比较与撤回，证据与运行记录必须能追溯。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 - **Read and check evidence · 阅读与查证**　[Anthropic](#user-content-example-anthropic) · [OpenAI](#user-content-example-openai) · [Perplexity](#user-content-example-perplexity)
 - **Compose and revise · 对话与创作**　[Character.AI](#user-content-example-character) · [Claude](#user-content-example-claude) · [DeepSeek](#user-content-example-deepseek) · [Gemini](#user-content-example-gemini) · [Jobright](#user-content-example-jobright)
@@ -11,7 +15,7 @@
 - **Inspect and debug · 诊断与调试**　[LangChain](#user-content-example-langchain) · [OpenCode AI](#user-content-example-opencode-ai) · [VoltAgent](#user-content-example-voltagent)
 
 <details>
-<summary>All 23 walkthroughs · 按任务打开完整案例（23）</summary>
+<summary>Workflows · 案例列表（23）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -41,11 +45,7 @@
 
 </details>
 
-Follow the user's decision. A conversation needs control over what is kept, a generated artifact needs a reversible comparison, and a research claim needs a traceable source.
-
-先判断用户在试聊、审阅生成结果、核实证据，还是排查模型运行。试聊优先保护输入，生成结果需要比较与撤回，证据与运行记录必须能追溯。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-anthropic"></a>
 
@@ -1170,4 +1170,6 @@ A client maintainer needs to know whether a string parser can survive an API upg
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-x-ai) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/ai/x.ai/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

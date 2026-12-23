@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure)
+**Mixpanel · 漏斗流失分析**
 
-# Mixpanel · 漏斗流失分析
+**Investigate funnel drop-off**　Show loss at each transition alongside overall conversion. Recalculate drop-offs from the selected cohort within the same seven days. 按漏斗相邻步骤计算流失人数，切换访客群后分母和流失值一起变化。
 
-**Investigate funnel drop-off**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　回访人群的完成率基于多少访客？请解释分母和时间窗，再对比新访客。
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Show loss at each transition alongside overall conversion. Recalculate drop-offs from the selected cohort within the same seven days. 按漏斗相邻步骤计算流失人数，切换访客群后分母和流失值一起变化。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -59,6 +59,8 @@ Completed
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/mixpanel/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/mixpanel-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/infrastructure.js#L95)
 
 **Visual reference · 视觉参考**　Fine pale rules and restrained gray pills support a sequence of analytical decisions.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -95,11 +97,11 @@ Completed
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A growth analyst needs to compare abandonment across cohorts of unequal sizes.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mixpanel`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#mixpanel`
 
 Reset before each trial. Keep the steps within a trial together. Open **Funnel definition** and press Esc to verify the result is retained.
 
@@ -150,10 +152,12 @@ Put cohort controls over aligned funnel steps. Selecting a drop reveals its deno
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← HashiCorp](https://github.com/Billy775326/frontend-md/wiki/Example-hashicorp) · [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure#user-content-example-mixpanel) · [MongoDB →](https://github.com/Billy775326/frontend-md/wiki/Example-mongodb)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/infrastructure/mixpanel.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L397) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 [↑ Compare · 返回对照图](#user-content-example-mixpanel)
-
----
-
-[← HashiCorp](https://github.com/Billy775326/frontend-md/wiki/Example-hashicorp) · [Backend, Database & DevOps · 后端、数据库与运维](https://github.com/Billy775326/frontend-md/wiki/Gallery-infrastructure#user-content-example-mixpanel) · [MongoDB →](https://github.com/Billy775326/frontend-md/wiki/Example-mongodb)

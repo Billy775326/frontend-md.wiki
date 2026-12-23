@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)
+**Midjourney · 生成图变体评选**
 
-# Midjourney · 生成图变体评选
+**Compare image variations**　Lock both crops to the same magnification so the horizon remains comparable as candidates change. Keep each seed with its image. 同步放大参考图和候选图，再切换候选图，保持取景和倍率一致，种子跟图走。
 
-**Compare image variations**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　对比候选图的地平线位置。请说明你如何保证换图时参考画面和观察比例一致。
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Lock both crops to the same magnification so the horizon remains comparable as candidates change. Keep each seed with its image. 同步放大参考图和候选图，再切换候选图，保持取景和倍率一致，种子跟图走。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Seed 78 · Crop 1:1
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/midjourney/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/midjourney-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L97)
 
 **Visual reference · 视觉参考**　The indigo ASCII landing treatment gives way to a light workspace that leaves room for image color.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -87,11 +89,11 @@ Wide delivery
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　An art director must judge a horizon against the same reference crop while switching between two candidates.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#midjourney`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#midjourney`
 
 Reset before each trial. Keep the steps within a trial together. Open **Art direction** and press Esc to verify the result is retained.
 
@@ -138,10 +140,12 @@ Use the quiet workspace for a contact sheet. Pin one reference and synchronize z
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← LangChain](https://github.com/Billy775326/frontend-md/wiki/Example-langchain) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-midjourney) · [Minimax →](https://github.com/Billy775326/frontend-md/wiki/Example-minimax)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/ai/midjourney.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L93) · [11. State retention](https://github.com/Billy775326/frontend-md/blob/main/UX.md#11-state-retention)
 
 [↑ Compare · 返回对照图](#user-content-example-midjourney)
-
----
-
-[← LangChain](https://github.com/Billy775326/frontend-md/wiki/Example-langchain) · [AI & LLM Platforms · AI 与大模型平台](https://github.com/Billy775326/frontend-md/wiki/Gallery-ai#user-content-example-midjourney) · [Minimax →](https://github.com/Billy775326/frontend-md/wiki/Example-minimax)

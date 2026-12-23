@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)
+**Raycast · 键盘命令启动**
 
-# Raycast · 键盘命令启动
+**Launch a keyboard command**　Resolve the ambiguous query before running a command. Let the calculator preview replace the calendar result without opening either application. 搜索结果可直接切换到计算器预览，回到日历后再执行，避免误开应用。
 
-**Launch a keyboard command**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　输入 cal 后想先算一个数，再去日历看安排。哪些动作真的打开了应用？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Resolve the ambiguous query before running a command. Let the calculator preview replace the calendar result without opening either application. 搜索结果可直接切换到计算器预览，回到日历后再执行，避免误开应用。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -54,6 +54,8 @@ Return to commands
 
 **Visual reference · 视觉参考**　Thin dark frames and compact command cards put the query and results in one small area.
 
+<a name="design-ux"></a>
+
 ## DESIGN.md + UX.md
 
 **体验目标**　深色命令面板聚焦搜索，键盘选择与执行对象一致，危险命令单独确认。
@@ -78,11 +80,11 @@ Return to commands to reuse the cal query.
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A keyboard user searching for cal wants to disambiguate a utility from a calendar before launch.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#raycast`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#raycast`
 
 Reset before each trial. Keep the steps within a trial together. Open **Command details** and press Esc to verify the result is retained.
 
@@ -124,10 +126,12 @@ Focus search immediately. Show the highlighted action and shortcut together, wit
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Nuxt](https://github.com/Billy775326/frontend-md/wiki/Example-nuxt) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools#user-content-example-raycast) · [Replit →](https://github.com/Billy775326/frontend-md/wiki/Example-replit)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/developer-tools/raycast.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L261) · [02. Navigation](https://github.com/Billy775326/frontend-md/blob/main/UX.md#02-navigation)
 
 [↑ Compare · 返回对照图](#user-content-example-raycast)
-
----
-
-[← Nuxt](https://github.com/Billy775326/frontend-md/wiki/Example-nuxt) · [Developer Tools & IDEs · 开发工具与 IDE](https://github.com/Billy775326/frontend-md/wiki/Gallery-developer-tools#user-content-example-raycast) · [Replit →](https://github.com/Billy775326/frontend-md/wiki/Example-replit)

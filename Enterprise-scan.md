@@ -1,16 +1,16 @@
-[Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+**Barcode picking · 扫码拣货**
 
-[WMS](https://github.com/Billy775326/frontend-md/wiki/Gallery-workflow-WMS) / Picker · 拣货员
+Can a scan append an unplanned item? · 扫描能否增加计划外的物料？
 
-# WMS / Barcode picking · 扫码拣货
+[Enterprise Applications & Administration · 企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
-> Can a scan append an unplanned item? · 扫描能否增加计划外的物料？
+**Category · 类别**　Warehouse Management Systems (WMS) · 仓储管理系统
 
 **Role · 岗位**　Picker · 拣货员　　**Design language · 设计语言**　Scan station · 扫码工作台
 
-**Same action · 同一步操作**　Enable manual picking · 开启手动拣货
-
 <a name="pair"></a>
+
+**Same action · 同一步操作**　Enable manual picking · 开启手动拣货
 
 <a name="pair-scan"></a>
 
@@ -26,26 +26,52 @@
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scan/design-ux.png" width="100%" align="top" alt="Barcode picking · 扫码拣货 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-scan)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-scan)
 
 </details>
 
-**DESIGN.md**　Put picking mode and quantity prompts near the scan target. · 拣货模式与数量提示靠近扫码输入区。
+Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
 
-**DESIGN.md + UX.md**　State whether scanning may add a row and where quantity goes. · 说明扫描能否新增行以及数量去向。
+<a name="design"></a>
 
-**Try it · 试一试**　Type BX-70. Compare manual and planned modes before processing the scan. Undo the new line. · 输入 BX-70，对比手动与计划模式，处理后撤销新增行。
+## DESIGN.md
+
+Put picking mode and quantity prompts near the scan target. · 拣货模式与数量提示靠近扫码输入区。
+
+<a name="design-ux"></a>
+
+## DESIGN.md + UX.md
+
+State whether scanning may add a row and where quantity goes. · 说明扫描能否新增行以及数量去向。
+
+<a name="trial"></a>
+
+## Walkthrough · 操作流程
 
 [Download ZIP · 下载并解压](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) → `enterprise/index.html` → `#scan` · Barcode picking · 扫码拣货
 
+**Try it · 试一试**　Type BX-70. Compare manual and planned modes before processing the scan. Undo the new line. · 输入 BX-70，对比手动与计划模式，处理后撤销新增行。
+
 Undo after confirmation to revisit the input. Reset returns this case to its initial state. 确认后可撤销并继续编辑，重置只影响当前示例。
 
-Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
+<a name="review"></a>
 
-[DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/WORKFLOW.md) · [demo.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/demo.js)
+## Review · 设计评审
 
-## Reference project · 参考项目
+- **Stock · 可用库存**　Explain why availability is missing. · 说明库存入口缺失原因。
+
+- **Scan · 扫码**　Preview the row policy before scanning. · 扫码前展示新增行规则。
+
+- **Tracking · 追溯**　Name the required identifiers. · 写清需要的追溯标识。
+
+## See also · 参见
+
+[Transfer validation · 调拨预留与确认](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pick) · [Transfer completion · 调拨完结](https://github.com/Billy775326/frontend-md/wiki/Enterprise-stock) · [Outbound picking · 出库拣货分配](https://github.com/Billy775326/frontend-md/wiki/Enterprise-wms)
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+
+## References · 参考资料
 
 [ERPNext · fc7d31b2](https://github.com/frappe/erpnext/tree/fc7d31b2946d8ea1de6681c01f6b3935e05abdf3) · [File change · 文件变更 2026-12-01](https://github.com/frappe/erpnext/commit/464970979b49303584be991e1939fd49aa38c3d0) · [Reference · 项目参考](https://github.com/frappe/erpnext/tree/fc7d31b2946d8ea1de6681c01f6b3935e05abdf3)
 
-**More in WMS · 同类案例**　[Transfer validation · 调拨预留与确认](https://github.com/Billy775326/frontend-md/wiki/Enterprise-pick) · [Transfer completion · 调拨完结](https://github.com/Billy775326/frontend-md/wiki/Enterprise-stock) · [Outbound picking · 出库拣货分配](https://github.com/Billy775326/frontend-md/wiki/Enterprise-wms)
+[DESIGN.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/DESIGN.md) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/UX.md) · [WORKFLOW.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/WORKFLOW.md) · [demo.js](https://github.com/Billy775326/frontend-md/blob/main/enterprise/scan/demo.js)

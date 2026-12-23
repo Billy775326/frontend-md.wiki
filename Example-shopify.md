@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)
+**Shopify · 店铺主题试装**
 
-# Shopify · 店铺主题试装
+**Preview a storefront theme**　Test long product names in a phone-width storefront before publishing. Preserve the live theme label outside the constrained preview. 用真实长度的商品名检查窄屏换行，切换草稿时线上主题标记始终留在预览外。
 
-**Preview a storefront theme**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　用另一个主题在手机上检查长商品名。离开后顾客看到哪个主题？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Test long product names in a phone-width storefront before publishing. Preserve the live theme label outside the constrained preview. 用真实长度的商品名检查窄屏换行，切换草稿时线上主题标记始终留在预览外。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Collection 04 · $79
 [DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/shopify/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/shopify-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/commerce.js#L65)
 
 **Visual reference · 视觉参考**　Cinematic dark presentation and light product surfaces offer two distinct viewing contexts.
+
+<a name="design-ux"></a>
 
 ## DESIGN.md + UX.md
 
@@ -88,11 +90,11 @@ Collection 04 · $79
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A merchant wants to see a long title on a phone while trying a theme that is still unpublished.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#shopify`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#shopify`
 
 Reset before each trial. Keep the steps within a trial together. Open **Store settings** and press Esc to verify the result is retained.
 
@@ -138,10 +140,12 @@ Separate theme browsing from previewing the merchant's own inventory. Label the 
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← Saint Laurent](https://github.com/Billy775326/frontend-md/wiki/Example-ysl) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce#user-content-example-shopify) · [Starbucks →](https://github.com/Billy775326/frontend-md/wiki/Example-starbucks)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/commerce/shopify.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L821) · [08. Feedback and states](https://github.com/Billy775326/frontend-md/blob/main/UX.md#08-feedback-and-states)
 
 [↑ Compare · 返回对照图](#user-content-example-shopify)
-
----
-
-[← Saint Laurent](https://github.com/Billy775326/frontend-md/wiki/Example-ysl) · [E-commerce & Retail · 电商与零售](https://github.com/Billy775326/frontend-md/wiki/Gallery-commerce#user-content-example-shopify) · [Starbucks →](https://github.com/Billy775326/frontend-md/wiki/Example-starbucks)

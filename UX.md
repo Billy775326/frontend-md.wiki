@@ -1,6 +1,6 @@
-[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [UI layouts](https://github.com/Billy775326/frontend-md/wiki/UI) · [Compare 134 examples](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+**Save and recovery** follows a draft through a failed save, a retry and restoration from the trash.
 
-# Follow a task through a failed save and recovery
+[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [UI layouts](https://github.com/Billy775326/frontend-md/wiki/UI) · [Gallery](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
 Use the [offline example](https://github.com/Billy775326/frontend-md/wiki/Getting-Started). Choose **Linear · Review**, search for **Mobile** and select **Mobile support answers**. Remember its ID, **#3**. Leave the page open throughout. Reloading resets the sample data.
 

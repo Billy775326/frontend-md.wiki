@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**Automotive · 汽车**
 
-# Automotive · 汽车
+Keep the vehicle or event identifiable as the viewer changes angle, specification or time. Surface conflicts before replacing selections.
+
+切换视角、配置和时间时保留车辆或赛事身份，替换前先解释冲突。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [BMW](#user-content-example-bmw) · [BMW M](#user-content-example-bmw-m) · [Bugatti](#user-content-example-bugatti) · [Ferrari](#user-content-example-ferrari) · [Lamborghini](#user-content-example-lamborghini) · [Renault](#user-content-example-renault) · [Tesla](#user-content-example-tesla)
 
 <details>
-<summary>All 7 walkthroughs · 按任务打开完整案例（7）</summary>
+<summary>Workflows · 案例列表（7）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -21,11 +25,7 @@
 
 </details>
 
-Keep the vehicle or event identifiable as the viewer changes angle, specification or time. Surface conflicts before replacing selections.
-
-切换视角、配置和时间时保留车辆或赛事身份，替换前先解释冲突。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-bmw"></a>
 
@@ -370,4 +370,6 @@ A shopper revisiting paint wants to retain the compatible cabin and range choice
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-tesla) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/automotive/tesla/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

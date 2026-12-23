@@ -1,15 +1,34 @@
-[Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+**Enterprise Resource Planning (ERP) · 企业资源计划**
 
-# ERP · Workflow gallery · 交互对照图库
+The purchasing workflow links quotations, approved orders, receipts and invoices.
 
-Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
+采购流程连接询价、订单批准、收货与发票取数。
 
-- [Request for quotation · 询价转采购订单](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy)　Buyer · 采购员 · Order header · 单据状态栏
-- [Purchase invoice sources · 采购发票取数](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp)　Payables clerk · 应付会计 · Document picker · 单据取数表单
+<a name="examples"></a>
+
+## Contents · 目录
+
+[Request for quotation · 询价转采购订单](#user-content-example-buy) · [Purchase invoice sources · 采购发票取数](#user-content-example-erp)
+
+<details>
+<summary>Workflows · 案例列表（2）</summary>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy) | Request for quotation · 询价转采购订单 |
+| [ERPNext](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) | Purchase invoice sources · 采购发票取数 |
+
+</details>
+
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
+
+<a name="example-buy"></a>
 
 ## Request for quotation · 询价转采购订单
 
-Open approval review · 查看待批准动作
+**Category · 类别**　Enterprise Resource Planning (ERP) · 企业资源计划
+
+**Buyer · 采购员**　·　Open approval review · 查看待批准动作
 
 <a name="pair-buy"></a>
 
@@ -25,17 +44,21 @@ Open approval review · 查看待批准动作
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-ux.png" width="100%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-buy)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-buy)
 
 </details>
 
 Name the handoff and isolate the approval step. · 明确交接对象，单独放置批准动作。
 
-[Request for quotation · 询价转采购订单](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy) · [Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Odoo · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise-buy) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/buy/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-erp"></a>
 
 ## Purchase invoice sources · 采购发票取数
 
-Choose receipt as the source · 切换到采购收货
+**Category · 类别**　Enterprise Resource Planning (ERP) · 企业资源计划
+
+**Payables clerk · 应付会计**　·　Choose receipt as the source · 切换到采购收货
 
 <a name="pair-erp"></a>
 
@@ -51,10 +74,14 @@ Choose receipt as the source · 切换到采购收货
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/erp/design-ux.png" width="100%" align="top" alt="Purchase invoice sources · 采购发票取数 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-erp)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-erp)
 
 </details>
 
 Show the applicable date and exclude returns beside the picker. · 在取数时标明日期口径及退货限制。
 
-[Purchase invoice sources · 采购发票取数](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) · [Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[ERPNext · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/erp/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+## See also · 参见
+
+[Enterprise Applications & Administration · 企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

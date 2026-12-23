@@ -1,13 +1,17 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)
+**E-commerce & Retail · 电商与零售**
 
-# E-commerce & Retail · 电商与零售
+Help people compare compatible options without losing preferences. Recheck availability before commitment.
+
+保留已选偏好，按兼容条件对比，下单前复核可用性。
 
 <a name="examples"></a>
+
+## Contents · 目录
 
 [Airbnb](#user-content-example-airbnb) · [Meta](#user-content-example-meta) · [mydealz](#user-content-example-mydealz) · [Nike](#user-content-example-nike) · [Saint Laurent](#user-content-example-ysl) · [Shopify](#user-content-example-shopify) · [Starbucks](#user-content-example-starbucks)
 
 <details>
-<summary>All 7 walkthroughs · 按任务打开完整案例（7）</summary>
+<summary>Workflows · 案例列表（7）</summary>
 
 | Example · 示例 | Task · 任务 |
 | --- | --- |
@@ -21,11 +25,7 @@
 
 </details>
 
-Help people compare compatible options without losing preferences. Recheck availability before commitment.
-
-保留已选偏好，按兼容条件对比，下单前复核可用性。
-
-Each pair shows the same action on fictional records. 两版采用同一视觉参考和虚构数据，在同一步截图。
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
 
 <a name="example-airbnb"></a>
 
@@ -370,4 +370,6 @@ A commuter changing pickup stores wants to retain the drink details while identi
 
 [Walkthrough · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Example-starbucks) · [UX.md · 体验设计与取舍](https://github.com/Billy775326/frontend-md/blob/main/ux/commerce/starbucks/UX.md) · [↑ Index · 目录](#user-content-examples)
 
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 按问题查找](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+## See also · 参见
+
+[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

@@ -1,15 +1,34 @@
-[Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+**Customer Relationship Management (CRM) · 客户关系管理**
 
-# CRM · Workflow gallery · 交互对照图库
+Sales teams reconcile duplicate opportunities and investigate leads that failed to synchronize.
 
-Local simulation with fictional records. Billy is a sample alias. Projects are design references. 模拟数据仅供本地交互，Billy 为示例昵称。参考项目不提供这些业务记录。
+销售团队在这里核对重复商机的归属，并处理线索同步失败的记录。
 
-- [Merge opportunities · 商机合并向导](https://github.com/Billy775326/frontend-md/wiki/Enterprise-crm)　Sales manager · 销售主管 · Merge wizard · 合并向导
-- [Lead sync failures · 线索同步失败](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales)　Sales operations · 销售运营 · Log inspector · 日志检查器
+<a name="examples"></a>
+
+## Contents · 目录
+
+[Merge opportunities · 商机合并向导](#user-content-example-crm) · [Lead sync failures · 线索同步失败](#user-content-example-sales)
+
+<details>
+<summary>Workflows · 案例列表（2）</summary>
+
+| Example · 示例 | Task · 任务 |
+| --- | --- |
+| [Odoo](https://github.com/Billy775326/frontend-md/wiki/Enterprise-crm) | Merge opportunities · 商机合并向导 |
+| [Frappe CRM](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales) | Lead sync failures · 线索同步失败 |
+
+</details>
+
+The images show the same action with fictional data. 两版截图采用相同的模拟数据，展示同一步操作。
+
+<a name="example-crm"></a>
 
 ## Merge opportunities · 商机合并向导
 
-Review reassignment · 复核归属
+**Category · 类别**　Customer Relationship Management (CRM) · 客户关系管理
+
+**Sales manager · 销售主管**　·　Review reassignment · 复核归属
 
 <a name="pair-crm"></a>
 
@@ -25,17 +44,21 @@ Review reassignment · 复核归属
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/crm/design-ux.png" width="100%" align="top" alt="Merge opportunities · 商机合并向导 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-crm)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-crm)
 
 </details>
 
 Check team membership before accepting an owner change. · 改负责人时优先检查团队归属。
 
-[Merge opportunities · 商机合并向导](https://github.com/Billy775326/frontend-md/wiki/Enterprise-crm) · [Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Odoo · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise-crm) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/crm/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+<a name="example-sales"></a>
 
 ## Lead sync failures · 线索同步失败
 
-Inspect the retry condition · 检查重试条件
+**Category · 类别**　Customer Relationship Management (CRM) · 客户关系管理
+
+**Sales operations · 销售运营**　·　Inspect the retry condition · 检查重试条件
 
 <a name="pair-sales"></a>
 
@@ -51,10 +74,14 @@ Inspect the retry condition · 检查重试条件
 
 <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/sales/design-ux.png" width="100%" align="top" alt="Lead sync failures · 线索同步失败 · DESIGN.md + UX.md"></picture>
 
-[↑ Back · 回到缩略图](#user-content-pair-sales)
+[↑ Back to thumbnails · 回到缩略图](#user-content-pair-sales)
 
 </details>
 
 Separate the failure reason from technical details and gate retries. · 分离原因和技术详情，限制重复重试。
 
-[Lead sync failures · 线索同步失败](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales) · [Gallery · 全部分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [Index · 查找案例](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions)
+[Frappe CRM · 完整案例](https://github.com/Billy775326/frontend-md/wiki/Enterprise-sales) · [UX.md](https://github.com/Billy775326/frontend-md/blob/main/enterprise/sales/UX.md) · [↑ Index · 目录](#user-content-examples)
+
+## See also · 参见
+
+[Enterprise Applications & Administration · 企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise) · [Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) · [UX questions · 交互问题](https://github.com/Billy775326/frontend-md/wiki/UX-Questions) · [Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)

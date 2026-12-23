@@ -1,6 +1,6 @@
-[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [Next · UX walkthrough](https://github.com/Billy775326/frontend-md/wiki/UX) · [Compare 134 examples](https://github.com/Billy775326/frontend-md/wiki/Gallery)
+**Layout comparison** shows how a table and a detail panel support different decisions about the same monitoring tasks.
 
-# Comparing results and reviewing plans
+[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [Next · UX walkthrough](https://github.com/Billy775326/frontend-md/wiki/UX) · [Gallery](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
 Open [the monitoring example](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) and search for **Mobile**. Two tasks match. One has completed 4 of 12 samples, the other 8 of 8. Which layout makes the next decision easier?
 

@@ -1,8 +1,8 @@
-[Categories · 分类](https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories) / [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)
+**Ramp · 缺失凭据补交**
 
-# Ramp · 缺失凭据补交
+**Resolve missing receipts**　Filter the queue to failed files while retaining the affected expense. On successful retry replace the empty queue with an explicit completion state. 只处理失败的酒店凭证，重试成功时显示队列已清空，退出筛选核对火车票。
 
-**Resolve missing receipts**　·　[Try · 试走路径](#user-content-trial)　·　[Review · 设计评审](#user-content-review)
+[Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance)　·　[DESIGN.md](#user-content-design) · [DESIGN.md + UX.md](#user-content-design-ux) · [Walkthrough · 操作流程](#user-content-trial) · [Review · 设计评审](#user-content-review)
 
 > **给参与者的任务**　火车票已上传，酒店凭据失败。再次处理后为什么失败列表空了？
 
@@ -26,9 +26,9 @@
 
 </details>
 
-Filter the queue to failed files while retaining the affected expense. On successful retry replace the empty queue with an explicit completion state. 只处理失败的酒店凭证，重试成功时显示队列已清空，退出筛选核对火车票。
-
 Both pages use the same fictional data. 两版均由本项目实现，使用同一组虚构数据。
+
+<a name="design"></a>
 
 ## DESIGN.md
 
@@ -55,6 +55,8 @@ Replay upload
 
 **Visual reference · 视觉参考**　Neutral stone surfaces and one acid-lime action give a queue a clear next step.
 
+<a name="design-ux"></a>
+
 ## DESIGN.md + UX.md
 
 **体验目标**　亮色入口跟随当前费用，上传进度按记录显示，失败单独重试。
@@ -80,11 +82,11 @@ Hotel is attached. No other expense was resubmitted.
 
 <a name="trial"></a>
 
-## Try both pages · 动手对照
+## Walkthrough · 操作流程
 
 **User journey · 用户旅程**　A traveler wants to retry one failed upload without touching receipts that already succeeded.
 
-[Try it offline](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线体验](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ramp`
+[Offline guide](https://github.com/Billy775326/frontend-md/wiki/Getting-Started) · [离线指南](https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN)　·　`index.html#ramp`
 
 Reset before each trial. Keep the steps within a trial together. Open **Trip report** and press Esc to verify the result is retained.
 
@@ -127,10 +129,12 @@ Filter expenses missing evidence and attach a receipt to the selected charge. Sh
 
 These are proposed interactions with fictional data. 以上是设计提案，尚未通过真实用户测试验证效果。
 
+## See also · 参见
+
+[← PayPal](https://github.com/Billy775326/frontend-md/wiki/Example-paypal) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-ramp) · [Revolut →](https://github.com/Billy775326/frontend-md/wiki/Example-revolut)
+
+## References · 参考资料
+
 [Profile and sources · 方案与来源](https://github.com/Billy775326/frontend-md/blob/main/profiles/finance/ramp.md) · [Page data · 页面数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/pages.js#L741) · [04. Actions and consequences](https://github.com/Billy775326/frontend-md/blob/main/UX.md#04-actions-and-consequences)
 
 [↑ Compare · 返回对照图](#user-content-example-ramp)
-
----
-
-[← PayPal](https://github.com/Billy775326/frontend-md/wiki/Example-paypal) · [Fintech & Crypto · 金融与加密货币](https://github.com/Billy775326/frontend-md/wiki/Gallery-finance#user-content-example-ramp) · [Revolut →](https://github.com/Billy775326/frontend-md/wiki/Example-revolut)
