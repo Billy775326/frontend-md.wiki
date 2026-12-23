@@ -4,6 +4,8 @@
 
 Compare two ways to complete the same task within one visual system. Each example links to a visual reference, explains an interaction decision and includes a working offline demo.
 
+**[Enterprise workflows](https://github.com/Billy775326/frontend-md/wiki/Enterprise)**　[ERP](https://github.com/Billy775326/frontend-md/wiki/Enterprise-erp) · [HRM](https://github.com/Billy775326/frontend-md/wiki/Enterprise-hrm) · [WMS](https://github.com/Billy775326/frontend-md/wiki/Enterprise-wms) · [MES](https://github.com/Billy775326/frontend-md/wiki/Enterprise-mes) · [OA](https://github.com/Billy775326/frontend-md/wiki/Enterprise-oa) · [Access administration](https://github.com/Billy775326/frontend-md/wiki/Enterprise-admin)
+
 ### Which batch is still running?
 
 Both pages show **Search visibility**. Can you tell how many questions remain in task #2 and why editing is locked?
