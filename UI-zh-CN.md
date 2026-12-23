@@ -1,4 +1,4 @@
-[首页](https://github.com/Billy775326/frontend-md/wiki) · [English](https://github.com/Billy775326/frontend-md/wiki/UI) · [下一页 · UX 交互演示](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN)
+[首页](https://github.com/Billy775326/frontend-md/wiki) · [English](https://github.com/Billy775326/frontend-md/wiki/UI) · [下一页 · UX 交互演示](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [134 套效果对照](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
 # 同一批数据，怎样选择布局？
 

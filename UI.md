@@ -1,4 +1,4 @@
-[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [Next · UX walkthrough](https://github.com/Billy775326/frontend-md/wiki/UX)
+[Home](https://github.com/Billy775326/frontend-md/wiki) · [简体中文](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [Next · UX walkthrough](https://github.com/Billy775326/frontend-md/wiki/UX) · [Compare 134 examples](https://github.com/Billy775326/frontend-md/wiki/Gallery)
 
 # Comparing results and reviewing plans
 
