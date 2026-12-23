@@ -4,13 +4,13 @@
 
 **frontend-md** is a library of frontend design decisions. Its 163 examples across 12 categories compare the same task using a visual specification alone and with interaction guidance.
 
-**[Enterprise Applications & Administration](https://github.com/Billy775326/frontend-md/wiki/Enterprise)**　Browse by role, workflow and design language.
+**[Enterprise Applications & Administration](https://github.com/Billy775326/frontend-md/wiki/Enterprise)** Browse by role, workflow and design language.
 
 ## Featured comparison
 
 <a name="example-airbnb"></a>
 
-**[Airbnb · Shortlisting accommodation](https://github.com/Billy775326/frontend-md/wiki/Example-airbnb)**　Two people, two nights. After switching to the map, can you still tell which listing you selected and what the stay will cost?
+**[Airbnb · Shortlisting accommodation](https://github.com/Billy775326/frontend-md/wiki/Example-airbnb)** Two people, two nights. After switching to the map, can you still tell which listing you selected and what the stay will cost?
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse<br>
@@ -36,10 +36,10 @@ Both views select pin 12. The second keeps the stay dates and price basis visibl
 
 | Design question | Example |
 | --- | --- |
-| **Compare results**　Which batch is still running? | [IBM](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) |
-| **Keep a draft**　Where does a reply go when you change threads? | [Slack](https://github.com/Billy775326/frontend-md/wiki/Example-slack) |
-| **Recover from errors**　Which cell needs a retry after saving fails? | [monday.com](https://github.com/Billy775326/frontend-md/wiki/Example-monday) |
-| **Review evidence**　Does the citation support the claim? | [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) |
+| **Compare results**<br>Which batch is still running? | [IBM](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) |
+| **Keep a draft**<br>Where does a reply go when you change threads? | [Slack](https://github.com/Billy775326/frontend-md/wiki/Example-slack) |
+| **Recover from errors**<br>Which cell needs a retry after saving fails? | [monday.com](https://github.com/Billy775326/frontend-md/wiki/Example-monday) |
+| **Review evidence**<br>Does the citation support the claim? | [Anthropic](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) |
 
 ## Using the examples
 
