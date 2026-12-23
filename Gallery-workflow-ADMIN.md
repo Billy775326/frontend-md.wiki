@@ -35,15 +35,15 @@ The images show the same action with fictional data. 两版截图采用相同的
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design.png" width="49%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-ux.png" width="49%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-en.png" width="49%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-ux-en.png" width="49%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design.png" width="100%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-en.png" width="100%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-ux.png" width="100%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/admin/design-ux-en.png" width="100%" align="top" alt="Role mappings · 直接与继承角色 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-admin)
 
@@ -65,15 +65,15 @@ Explain non-selectable rows and the scope of removal. · 解释继承行禁选�
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design.png" width="49%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-ux.png" width="49%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-en.png" width="49%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-ux-en.png" width="49%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design.png" width="100%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-en.png" width="100%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-ux.png" width="100%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/org/design-ux-en.png" width="100%" align="top" alt="Organization members · 组织成员角色 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-org)
 
@@ -95,15 +95,15 @@ Keep the lock reason visible without hovering. · 直接展示锁定原因，无
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png" width="49%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png" width="49%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-en.png" width="49%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux-en.png" width="49%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design.png" width="100%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-en.png" width="100%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux.png" width="100%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/scope/design-ux-en.png" width="100%" align="top" alt="Department access · 角色部门数据范围 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-scope)
 

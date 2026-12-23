@@ -16,15 +16,15 @@ When does the buyer need a separate approval action? · 采购员什么时候需
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design.png" width="49%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-ux.png" width="49%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-en.png" width="49%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-ux-en.png" width="49%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design.png" width="100%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-en.png" width="100%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-ux.png" width="100%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/buy/design-ux-en.png" width="100%" align="top" alt="Request for quotation · 询价转采购订单 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-buy)
 

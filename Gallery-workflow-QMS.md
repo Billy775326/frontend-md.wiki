@@ -34,15 +34,15 @@ The images show the same action with fictional data. 两版截图采用相同的
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design.png" width="49%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-ux.png" width="49%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-en.png" width="49%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-ux-en.png" width="49%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design.png" width="100%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-en.png" width="100%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-ux.png" width="100%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/qms/design-ux-en.png" width="100%" align="top" alt="Inspection criteria · 质检判定规则 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-qms)
 
@@ -64,15 +64,15 @@ Identify blank inputs before evaluating the inclusive limits. · 判定上下界
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design.png" width="49%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-ux.png" width="49%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-en.png" width="49%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-ux-en.png" width="49%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design.png" width="100%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-en.png" width="100%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-ux.png" width="100%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/quality/design-ux-en.png" width="100%" align="top" alt="Quality action · 纠正与预防措施 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-quality)
 

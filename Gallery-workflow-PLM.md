@@ -34,15 +34,15 @@ The images show the same action with fictional data. 两版截图采用相同的
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design.png" width="49%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-ux.png" width="49%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-en.png" width="49%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-ux-en.png" width="49%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design.png" width="100%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-en.png" width="100%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-ux.png" width="100%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/inv/design-ux-en.png" width="100%" align="top" alt="Compare bills of materials · 装配物料清单对比 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-inv)
 
@@ -64,15 +64,15 @@ Preserve references in both columns while comparing quantities. · 比较数量�
 
 <details>
 <summary><strong>DESIGN.md　/　DESIGN.md + UX.md</strong> · Expand or collapse · 点图展开或收起<br>
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png" width="49%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png" width="49%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md + UX.md"></picture></summary>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-en.png" width="49%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md"></picture> <picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux-en.png" width="49%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md + UX.md"></picture></summary>
 
-**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png)
+**DESIGN.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design.png" width="100%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-en.png" width="100%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md"></picture>
 
-**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png)
+**DESIGN.md + UX.md** · [Open PNG · 打开原图](https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux-en.png)
 
-<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux.png" width="100%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md + UX.md"></picture>
+<picture><img src="https://raw.githubusercontent.com/Billy775326/frontend-md/main/enterprise/plm/design-ux-en.png" width="100%" align="top" alt="BOM check-in · 物料清单级联签入 · DESIGN.md + UX.md"></picture>
 
 [↑ Back to thumbnails · 回到缩略图](#user-content-pair-plm)
 

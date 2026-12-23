@@ -42,7 +42,7 @@ Both pages use the same fictional data. 两版均由本项目实现，使用同�
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Kyoto　京都
+Kyoto, Japan
 Mika
 Local guide · Kyoto
 What should we see before the crowds?
@@ -73,7 +73,7 @@ Evening routes
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Kyoto　京都
+Kyoto, Japan
 Morning walks
 Local flavors
 Evening routes
@@ -118,7 +118,7 @@ Reset before each trial. Keep the steps within a trial together. Open **About Mi
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Kyoto　京都
+Kyoto, Japan
 Morning walks
 Local flavors
 Evening routes

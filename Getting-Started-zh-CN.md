@@ -6,7 +6,7 @@
 
 [下载项目压缩包](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip)并解压，用浏览器打开下面的 HTML 文件。示例都用模拟数据，可以离线操作。只想看效果也可以直接读下方图解。
 
-也可从[统一索引](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index)按任务查找。试用[批量休假审批](https://github.com/Billy775326/frontend-md/wiki/Enterprise-days)时，打开 `enterprise/index.html`，搜索“批量休假”，勾选 Ivy，切换两版比较可用动作，再点“仅保留待审批”。
+也可从[统一索引](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index)按任务查找。试用[批量休假审批](https://github.com/Billy775326/frontend-md/wiki/Enterprise-zh-CN#user-content-example-days)时，打开 `enterprise/index.html`，切换到中文，搜索“批量休假”，勾选 Ivy，切换两版比较可用动作，再点“仅保留待审批”。
 
 ### 1. 同一份草稿，两种页面
 

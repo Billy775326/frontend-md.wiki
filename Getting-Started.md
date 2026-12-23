@@ -6,7 +6,7 @@
 
 [Download the project ZIP](https://github.com/Billy775326/frontend-md/archive/refs/heads/main.zip) and extract it. Open the HTML files below in a browser. Examples run locally with sample data. You can follow the screenshots here without installing anything.
 
-The [workflow index](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) includes business tools. For [bulk leave review](https://github.com/Billy775326/frontend-md/wiki/Enterprise-days), open `enterprise/index.html`, switch to English, search “bulk leave”, select Ivy and compare both modes. Try **Keep pending only**.
+The [workflow index](https://github.com/Billy775326/frontend-md/wiki/Gallery-Index) includes business tools. For [bulk leave review](https://github.com/Billy775326/frontend-md/wiki/Enterprise-days), open `enterprise/index.html`, search “bulk leave”, select Ivy and compare both modes. Try **Keep pending only**.
 
 ### 1. One draft, two page layouts
 
