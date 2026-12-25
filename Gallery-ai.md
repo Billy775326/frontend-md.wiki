@@ -82,7 +82,7 @@ Read the third finding, check who was studied and return to the same sentence. O
 
 先问“这项观察适用于手机吗”，再查看第三条引证、回答问题并返回原句。打开第二条引证，重试后核对来源仍是 B。
 
-**UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`
+**UX.md**　`Check phone evidence` → `No phone sessions`　·　Undo / 返回　`Show desktop result`
 
 [Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/journeys/anthropic.js#L1)
 

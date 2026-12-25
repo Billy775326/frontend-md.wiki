@@ -46,7 +46,8 @@ ANTHROPIC
 Research
 Study notes
 FIELD NOTES　 /　 READING STUDY　 /　 03
-Can readers trace a claim?
+Can readers
+trace a claim?
 How readers move between a research brief and its sources.
 Research desk　 ·　 1 min read
 01
@@ -59,8 +60,13 @@ A numbered reference gave readers a way to check the passage. Evidence [2]
 Returning to the text
 Eight readers returned to the passage without help. Evidence [3]
 A return to the text tells us where a reader went. It cannot tell us whether they understood the claim.
-Appendix C　 /　 Study 03
+Appendix C　/　Study 03
 Eight of twelve readers returned unaided. The study covered short reports on desktop only.
+Audience for the brief
+Desktop
+Phone
+“In a short desktop report, 8 of 12 readers returned to the passage without help.”
+Add to brief
 Return to finding 03
 Field notes　 /　 03
 Illustrative study
@@ -88,21 +94,32 @@ ANTHROPIC
 Research
 Study notes
 FIELD NOTES　 /　 READING STUDY　 /　 03
-Can readers trace a claim?
-How readers move between a research brief and its sources.
-Research desk　 ·　 1 min read
-Check study scope
+Can readers
+trace a claim?
+8 of 12 desktop readers returned to the passage unaided. Phones were not studied.
+Cite finding 03
+Check phone evidence
+Research desk · Short reports · 1 min read
 01
 Reading order
-Readers looked for the main finding before checking the method. Evidence [1]
+Evidence [1]
+Readers looked for the main finding before checking the method.
 02
 Finding the source
-A numbered reference gave readers a way to check the passage. Evidence [2]
+Evidence [2]
+A numbered reference gave readers a way to check the passage.
 03
 Returning to the text
-Eight readers returned to the passage without help. Evidence [3]
-Appendix C　 /　 Study 03
-Eight of twelve readers returned unaided. The study covered short reports on desktop only.
+Evidence [3]
+Eight readers returned to the passage without help.
+Appendix C　/　Study 03
+Audience for the brief
+Desktop
+Phone
+8 of 12 returned unaided
+Short reports on desktop only
+“In a short desktop report, 8 of 12 readers returned to the passage without help.”
+Add to brief
 Return to finding 03
 A return to the text tells us where a reader went. It cannot tell us whether they understood the claim.
 Field notes　 /　 03
@@ -129,7 +146,7 @@ Reset before each trial. Keep the steps within a trial together. Open **Study no
 
 **Separate trial · 重置后另试**
 
-**UX.md**　`Check study scope` → `12 desktop sessions`　·　Undo / 返回　`Hide scope`
+**UX.md**　`Check phone evidence` → `No phone sessions`　·　Undo / 返回　`Show desktop result`
 
 <details>
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
@@ -139,20 +156,24 @@ ANTHROPIC
 Research
 Study notes
 FIELD NOTES　 /　 READING STUDY　 /　 03
-Can readers trace a claim?
-How readers move between a research brief and its sources.
-Research desk　 ·　 1 min read
-Hide scope
-12 desktop sessions · Short reports only · Fictional study
+Can readers
+trace a claim?
+No phone sessions. We can’t tell how often phone readers would find their way back.
+Cite limitation
+Show desktop result
+Research desk · Short reports · 1 min read
 01
 Reading order
-Readers looked for the main finding before checking the method. Evidence [1]
+Evidence [1]
+Readers looked for the main finding before checking the method.
 02
 Finding the source
-A numbered reference gave readers a way to check the passage. Evidence [2]
+Evidence [2]
+A numbered reference gave readers a way to check the passage.
 03
 Returning to the text
-Eight readers returned to the passage without help. Evidence [3]
+Evidence [3]
+Eight readers returned to the passage without help.
 A return to the text tells us where a reader went. It cannot tell us whether they understood the claim.
 Field notes　 /　 03
 Illustrative study
