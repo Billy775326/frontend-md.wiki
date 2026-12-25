@@ -54,7 +54,7 @@ Both pages open **Evidence [3]**. Check whether the claim stays visible while yo
 ## Selected examples · 精选案例
 
 - [Anthropic · 研究简报审阅](https://github.com/Billy775326/frontend-md/wiki/Example-anthropic) — Read the third finding, check who was studied and return to the same sentence. Open the second citation to try a failed lookup.
-- [Claude · 长文协作修改](https://github.com/Billy775326/frontend-md/wiki/Example-claude) — Read the draft, accept the first edit and decline the second. Undo just the second decision, then check the proposed wording in the reading preview.
+- [Claude · 长文协作修改](https://github.com/Billy775326/frontend-md/wiki/Example-claude) — Shorten the crossing sentence. Try a new ending for the paragraph, compare it with the current draft, then download only the wording you chose.
 - [Linear · 连续审阅监测计划](https://github.com/Billy775326/frontend-md/wiki/Example-linear-app) — Review the two mobile plans with the arrow keys. Mark a plan reviewed, filter to running tasks and reverse the review.
 - [Apple · 产品配置选择](https://github.com/Billy775326/frontend-md/wiki/Example-apple) — Choose 512 GB, inspect the finish, open the review and return to the gallery. Verify the storage and finish together.
 - [IBM · 跨行比较监测批次](https://github.com/Billy775326/frontend-md/wiki/Example-ibm) — Compare both batches, filter to Atlas, open the completed task and cancel a rename. Clear the filter and inspect the running task.

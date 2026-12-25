@@ -165,18 +165,18 @@ A curious visitor wants a local tea recommendation before deciding whether the c
 
 </details>
 
-Give the editor a clean reading pass between reviewing the diff and accepting it. Protect both surrounding sentences and keep undo within the passage. 在原段落里切换修订标记和连读预览。通读不等于采纳，采纳后仍可撤回。
+Show how each edit changes the length and the narrator’s “we”. Let the author read their own wording in context before it enters the download. 在原段落中对照字数和人称，试读自己的改写。下载只包含已确认的修改，撤销只影响所选句。
 
 <details>
 <summary>Try both pages · 试一试　Accept revision</summary>
 
-Read the draft, accept the first edit and decline the second. Undo just the second decision, then check the proposed wording in the reading preview.
+Shorten the crossing sentence. Try a new ending for the paragraph, compare it with the current draft, then download only the wording you chose.
 
-作者掌握最后决定权。能看懂建议为什么出现、哪些文字已生效、哪些还可以单独撤销。
+作者能发现第二条建议改变了叙述人称，在上下文里试读自己的改写，并在下载前说清楚哪一版会交稿。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Editorial brief**，按 Esc 返回，核对操作结果是否保留。
 
-通读预览后返回，确认尚未采纳。接受第一条、保留第二条原文，再撤销第二次决定。整个过程不应改变首尾句。
+采纳第一处，第二处改写为「We watched the light fade.」。在 Try in paragraph 里对照 Current draft 和 With suggestions。确认改写后再撤销第二处，下载检查第一处是否保留。
 
 **UX.md**　`Read revised paragraph` → `Reading preview`　·　Undo / 返回　`Show revision marks`
 
