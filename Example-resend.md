@@ -131,6 +131,10 @@ Message #881 eligible · b@example.org
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Place resend beside failed recipients inside the dark message trail. A revised body needs a new send review even for that same subset.
+
+重发限失败收件人，正文有变则重新复核发送。
+
 Show an ordered event trail under the message ID. Put a deliberate resend decision beside the recipient list.
 
 **Trade-off · 取舍**　A repeated send icon beside every event suggests each event is a separate email.

@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Put the scan mode beside the barcode field and return focus there after processing. An unplanned code must state whether it creates a line before counting units.
+
+扫码框旁标明模式，计划外条码先说明是否新增，处理后回扫码框。
+
 - **Stock · 可用库存**　Explain why availability is missing. · 说明库存入口缺失原因。
 
 - **Scan · 扫码**　Preview the row policy before scanning. · 扫码前展示新增行规则。

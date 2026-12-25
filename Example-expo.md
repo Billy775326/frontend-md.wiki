@@ -128,6 +128,10 @@ preview.example/ios/i12
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Keep the QR code and text link under one platform heading. A private build should reveal its access requirement before offering either route.
+
+扫码与链接共用平台选择，私有构建先说明权限。
+
 Group builds by platform, with version and channel beside each install target. Offer a text link alongside any scan code.
 
 **Trade-off · 取舍**　One global install link hides platform differences.

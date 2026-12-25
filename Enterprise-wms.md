@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Keep lot, expiry and available count together in the quantity editor. After a lot change, preserve the entered amount for correction instead of silently clipping it.
+
+批次、效期与可用量在数量框旁对齐，换批后超量保留原值让人修正。
+
 - **Pick list · 拣货清单**　Keep lot and expiry beside product code even when the bin column disappears. · 隐藏库位后仍让批次、效期与产品编码一起换行，避免跨行误读。
 
 - **Edit allocation · 修改分配**　Keep the selected lot visible while editing quantity and explain disabled rows in place. · 改数量时固定显示批次与效期，在禁用行直接说明数量限制。

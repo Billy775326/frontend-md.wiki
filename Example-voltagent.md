@@ -125,6 +125,10 @@ Pause and inspect
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Offer resume at the green event marker, with the unread count beside it. During incident export, freeze the selected interval even after following resumes.
+
+在事件处恢复跟随，导出时锁定选中区间。
+
 Reserve green for the selected trace cursor. Pair each event with an explicit outcome and pause following the live tail during inspection.
 
 **Trade-off · 取舍**　Coloring every successful event green overwhelms the current selection.

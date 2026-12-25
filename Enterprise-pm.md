@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Place assignee eligibility near the status selector. A status that prevents reassignment should leave the independent priority choice intact.
+
+状态影响分派资格，优先级独立保留。
+
 - **Status · 状态变更**　Expose the transition reason without hovering. · 无需悬停即可阅读状态变更限制。
 
 - **Priority · 优先级**　Preserve the selection on status refresh. · 刷新状态字段时保留已选优先级。

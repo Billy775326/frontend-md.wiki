@@ -116,6 +116,10 @@ Back to matches
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Temporary dialog · 临时弹窗](https://github.com/Billy775326/frontend-md/blob/main/patterns/overlays/dialog.md)　Keep the active command adjacent to search for rapid keyboard execution. For destructive commands, name the exact target before accepting another Enter.
+
+搜索框旁标明当前命令，危险操作另核对目标。
+
 Focus search immediately. Show the highlighted action and shortcut together, with a second decision for destructive commands.
 
 **Trade-off · 取舍**　A nested toolbar forces a pointer detour for common commands.

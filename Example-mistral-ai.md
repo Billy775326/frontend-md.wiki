@@ -126,6 +126,10 @@ Close checklist
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Switch the checklist directly below the hosting choice on the pale surface. When setup creates infrastructure, split provisioning into a confirmed step.
+
+切换托管方式只换清单，实际开通资源单独确认。
+
 Use the warm section for a choice between hosted access and self-managed deployment. Reveal the relevant prerequisites and one next step.
 
 **Trade-off · 取舍**　Two equally prominent hero buttons leave operational requirements unexplained.

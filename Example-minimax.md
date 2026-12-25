@@ -135,6 +135,10 @@ Available
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Use gradient tiles to enter a medium, then compare duration within one format. For mixed media, review deliverables by brief instead of sorting them on one scale.
+
+渐变卡先分媒介，同格式比时长，跨媒介按需求验收。
+
 Start with output type, then align duration, input limits and supported formats for eligible models. Carry the selection into a trial.
 
 **Trade-off · 取舍**　A carousel makes people memorize limits across slides.

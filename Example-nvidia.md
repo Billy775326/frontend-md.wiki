@@ -132,6 +132,10 @@ Studio A leads by 9 fps
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep test conditions beside the bar labels on white. A different test resolution calls for separate groups before reporting a speed ratio.
+
+性能条旁保留测试条件，分辨率不同先分组。
+
 Use aligned bars for a selected workload. Keep resolution, precision and test setup beside results.
 
 **Trade-off · 取舍**　A single victory figure obscures differences in test configuration.

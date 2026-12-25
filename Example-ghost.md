@@ -127,6 +127,10 @@ Subscribers | 0 of 1,208
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Put test delivery beside the draft audience summary. Changing to the full list requires an explicit recipient count and a separate send decision.
+
+测试投递紧邻草稿，群发另核对人数与发送意图。
+
 Keep the reading column clean. Place audience and test delivery in a separate review strip before sending.
 
 **Trade-off · 取舍**　An identical button for test and full delivery obscures audience scope.

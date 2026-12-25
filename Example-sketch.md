@@ -134,6 +134,10 @@ Restore padding
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Offer reset at the changed text property alongside the master. Reserve a whole-instance reset for an explicit review of all overrides.
+
+只在被改文案旁重置，整实例重置先列出覆盖项。
+
 Pair the master and instance at equal scale. Reset individual overrides beside their values.
 
 **Trade-off · 取舍**　A global reset risks replacing intentional customization.

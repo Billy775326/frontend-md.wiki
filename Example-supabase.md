@@ -133,6 +133,10 @@ Oslo → Bergen
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Keep the green save action inside the keyed row editor. Recheck row version on a concurrent edit before replacing someone else’s value.
+
+绿色保存绑定主键，并发修改时先检查版本。
+
 Open a row editor with a pinned primary key and a diff of changed fields. Use one save action for that record.
 
 **Trade-off · 取舍**　A global grid save can commit unrelated drafts.

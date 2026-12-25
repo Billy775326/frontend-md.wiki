@@ -133,6 +133,10 @@ Version matches · 1.2.0
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Put copy under the selected platform and verify in the next terminal step. For managed machines, show the administrator route before offering a local command.
+
+复制后另行验证。受管设备先说明管理员安装路径。
+
 Place a platform selector above a copyable command and expected output. Keep installation and verification as distinct steps.
 
 **Trade-off · 取舍**　A download-only hero leaves developers guessing whether the runtime works.

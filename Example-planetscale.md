@@ -125,6 +125,10 @@ feature | region TEXT
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Place swap between the two branch headings above the monospace diff. Clear pending decisions whose source and destination just reversed.
+
+交换分支时重算增减，清除依赖旧方向的决定。
+
 Keep source and target pinned above a schema diff. Group changed columns under their table.
 
 **Trade-off · 取舍**　A count of changed tables alone hides destructive column changes.

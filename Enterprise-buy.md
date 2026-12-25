@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Give the purchasing approver a distinct decision after the quotation handoff. A pending order can identify its next owner without implying approval.
+
+询价交接后标明下一处理人，批准独立于转单。
+
 - **Quotation · 发送与确认**　Name the document type in the send action. · 发送时写明发的是询价单还是采购单。
 
 - **Approval · 批准入口**　Explain the approval handoff when confirmation is pending. · 进入待批准后提示下一步由谁处理。

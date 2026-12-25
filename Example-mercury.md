@@ -137,6 +137,10 @@ Check first character
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Let each extracted field reveal the matching invoice region. On small screens alternate field and crop, keeping the correction draft through both views.
+
+识别字段定位发票原文，窄屏往返保留更正草稿。
+
 Put the invoice beside extracted values, with a link from each field to its source line.
 
 **Trade-off · 取舍**　A summary total alone cannot expose a misread reference.

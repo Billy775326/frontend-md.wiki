@@ -139,6 +139,10 @@ Hourly usage
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Label the peak interval on the cool usage axis. A range crossing midnight needs both dates and the reporting zone in the detail.
+
+峰值绑定时间区间，跨日同时标明两端日期和时区。
+
 Align usage intervals with warehouse names. Let a selected interval reveal contributing queries and units.
 
 **Trade-off · 取舍**　An aggregate chart alone cannot explain a short spike.

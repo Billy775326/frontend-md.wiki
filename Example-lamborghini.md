@@ -122,6 +122,10 @@ Gold selected
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Keep named swatches below the car silhouette and hold lighting steady. To review paint under another light, change lighting independently of paint.
+
+色名避开车身，独立切换光照以核对漆面。
+
 Keep viewing angle and lighting fixed while swapping labeled finishes. Offer a text list alongside swatches.
 
 **Trade-off · 取舍**　Moving the camera with every color change confounds finish and reflection.

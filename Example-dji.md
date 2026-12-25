@@ -127,6 +127,10 @@ Current · Summit
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Bind capture settings to the selected square sample. A composite assembled from several cameras needs per-shot metadata.
+
+样片与参数成对切换，多机拼接按镜头标注。
+
 Pair a sample shot with its capture settings and link to the matching hardware configuration.
 
 **Trade-off · 取舍**　A gallery without settings makes visually similar examples hard to reproduce.

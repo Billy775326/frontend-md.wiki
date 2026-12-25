@@ -46,6 +46,8 @@ In the gallery select **5 highlights**, then [Anthropic](https://github.com/Bill
 
 In [Cohere](https://github.com/Billy775326/frontend-md/wiki/Example-cohere), try **Compare recall** before changing the dataset. On **Support tickets** only one run is available. Returning to **Product manuals** restores the comparison. Check whether you can explain why the result disappeared. Each of the 134 walkthroughs includes a question you can put to a participant.
 
+[Workspace navigation](https://github.com/Billy775326/frontend-md/wiki/Workspace-navigation) shows how to keep a note and a filter while collapsing the sidebar. Read **Control choice and limits** under Review on any case page before reusing its controls.
+
 <a name="project"></a>
 
 ## Use in a project

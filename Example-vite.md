@@ -137,6 +137,10 @@ Inspect transform
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Tie keyboard selection on the timing grid to one plugin segment. Use separate scales only if each scale is named before comparing traces.
+
+键盘逐段核对插件耗时，异尺度先标出口径。
+
 Align timings on a shared scale. Select a segment for the plugin and elapsed time, with a textual breakdown below.
 
 **Trade-off · 取舍**　A single animated total conceals where time was spent.

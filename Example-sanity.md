@@ -130,6 +130,10 @@ v17 → pending
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Keep the revision badge on the preview side of the dark editor. If the preview lags, retain its own revision until the new render arrives.
+
+预览标明实际渲染版本，迟到响应不能冒充新稿。
+
 Pair editable fields with a preview. Mark the revision rendered in the preview and indicate pending changes.
 
 **Trade-off · 取舍**　An unlabeled live preview can make unsaved edits appear published.

@@ -129,6 +129,10 @@ Color ideas
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Return to an item · 原位返回](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/return.md)　Anchor return to the focused pin after the masonry columns reflow. If the pin disappears, move to the next saved item in reading order.
+
+瀑布流重排后按图返回，图片消失则聚焦相邻收藏。
+
 Keep a visible Save action with a board chooser. Restore the same item after preview even when nearby images load.
 
 **Trade-off · 取舍**　Hover-only actions disappear for touch and keyboard users.

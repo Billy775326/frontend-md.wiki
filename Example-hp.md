@@ -127,6 +127,10 @@ Desktop OS 5 · Matching package
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Attach the blue lookup action to model and OS together. A detected device may prefill them, but a manual change retires its downloads.
+
+设备和系统共同决定下载，手动换机清空旧结果。
+
 Accept a model name or identifier, then show the matched product and operating system above relevant resources.
 
 **Trade-off · 取舍**　A single generic download list mixes incompatible revisions.

@@ -129,6 +129,10 @@ Write | None
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Temporary dialog · 临时弹窗](https://github.com/Billy775326/frontend-md/blob/main/patterns/overlays/dialog.md)　Return from authorization to the blue connector trigger. If the provider changes the signed-in account, show the new identity before linking it.
+
+取消授权回到连接按钮，服务商换账号后重核身份。
+
 Show the destination account and requested capabilities before connection. Keep a test action beside the confirmed account.
 
 **Trade-off · 取舍**　An instant connect tile obscures which workspace receives access.

@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Reveal the destination selector inside the return action. Rejection has different consequences and must never reuse a pending return reason silently.
+
+仅退回操作展开目标节点，拒绝不能默认沿用退回理由。
+
 - **Task queue · 待办定位**　Retain the current filters and row when returning from task detail. · 办理后恢复筛选与行位置，移出待办时明确下一条任务。
 
 - **Return task · 退回节点**　Show the destination in the final action. Keep the reason if the target changes. · 确认动作显示目标节点，节点失效时保留理由并重新选择。

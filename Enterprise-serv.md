@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep urgency and impact as the two matrix axes. If policy allows a manual override, record that choice separately from the calculated priority.
+
+紧急度与影响面对应矩阵两轴，人工覆盖单列记录。
+
 - **Urgency · 紧急度**　Explain when the ticket template locks urgency. · 锁定时说明工单模板限制。
 
 - **Impact · 影响范围**　Clarify who is affected separately from time pressure. · 单独说明受影响对象，避免与时效混淆。

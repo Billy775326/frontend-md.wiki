@@ -13,6 +13,7 @@
 
 1. [Layouts](https://github.com/Billy775326/frontend-md/wiki/UI) · [桌面与手机布局](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN)
 2. [Recovery](https://github.com/Billy775326/frontend-md/wiki/UX) · [重试与恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN)
+3. [Workspace navigation · 工作区导航](https://github.com/Billy775326/frontend-md/wiki/Workspace-navigation)
 
 ### Project resources · 项目资料
 

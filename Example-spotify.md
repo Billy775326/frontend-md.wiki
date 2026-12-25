@@ -123,6 +123,10 @@ Move Echo to next
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Queue decisions · 队列处理](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/queue.md)　Keep the play bar fixed while reordering the dark queue. When a track ends mid-move, resolve the next item by queue entry ID.
+
+移动队列不中断播放，切歌时按队列条目标识核对。
+
 Keep the current track and transport fixed while reordering upcoming tracks. Offer keyboard move actions.
 
 **Trade-off · 取舍**　Moving the active player together with the list can interrupt control of playback.

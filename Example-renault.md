@@ -128,6 +128,10 @@ Choose touring
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Show the replacement beside the yellow package selection before changing it. If several packages conflict, review the entire removal list together.
+
+黄色选项旁预告替换，多项冲突集中核对移除范围。
+
 Show dependencies next to each package and preview any displaced options before accepting a change.
 
 **Trade-off · 取舍**　Silently deselecting incompatible extras makes the summary unpredictable.

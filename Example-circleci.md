@@ -128,6 +128,10 @@ checkout.spec · Timeout waiting for order summary
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Open the previous failure from its pale history row while a retry runs. A new commit starts another comparison group even on the same branch.
+
+重试保留旧失败入口，新提交重新分组。
+
 Line up attempts by commit and expose the selected failure output below.
 
 **Trade-off · 取舍**　A single green badge for the last retry conceals earlier failures.

@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Keep completion available on the allocated view only when the transfer qualifies. Undo should reopen that view with its allocation context.
+
+分配页签保留完结条件，撤销后回到原分配上下文。
+
 - **Editability · 可编辑状态**　State the lock reason next to the lines. · 在明细旁解释锁定原因。
 
 - **Allocation tab · 分配页签**　Keep the current tab selected when its label changes. · 改名时保留当前页签。

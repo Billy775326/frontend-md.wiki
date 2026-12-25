@@ -126,6 +126,10 @@ Fictional instruments · Simulation
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Hold the yellow watch selection in place during price updates. Reorder on an explicit sort, then follow the symbol through the move.
+
+行情刷新不移行，主动重排后焦点跟随交易对。
+
 Use emphasis for the watched instrument and align timestamps with values. Mark delayed rows explicitly.
 
 **Trade-off · 取舍**　A continuously resorted grid moves targets beneath the pointer.

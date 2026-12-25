@@ -124,6 +124,10 @@ Local draft · Edition 41
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep the build identifier beside the white preview. A newer build can offer a switch, but its review must start with its own evidence.
+
+预览锁定构建，新版本可切换且须独立验收。
+
 Show a preview and its build status together. Open the selected preview in a separate tab with its version visible.
 
 **Trade-off · 取舍**　A global latest link can replace the build under review.

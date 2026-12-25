@@ -135,6 +135,10 @@ Sunset · Sold out
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Bind add-to-bag to the size and color pair under the product image. If stock changes on submit, retain the combination for correction.
+
+按尺码配色组合加购，提交时缺货保留原组合。
+
 Show size availability beside each selected color. Keep the size guide within reach of the selector.
 
 **Trade-off · 取舍**　A product-wide stock badge hides unavailable combinations.

@@ -118,6 +118,10 @@ Portable systems · 1996 collection
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Keep a text model index beneath the retro bands when images fail. For reused model names, add a year before the destination link.
+
+图片不可用仍能按文字查找，同名型号加年份。
+
 Keep a text index and model identifiers inside the period styling. Stack categories in reading order when space is narrow.
 
 **Trade-off · 取舍**　An image map would make names unsearchable and keyboard navigation unreliable.

@@ -139,6 +139,10 @@ April minus May
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep each allowance beside its own unit and renewal date. Shared family limits need a separate group before individual totals can be read.
+
+各额度独立标明单位和重置日期，家庭共享额度另列。
+
 Use distinct labeled meters for data, minutes and roaming. Keep the reset date adjacent to each allowance.
 
 **Trade-off · 取舍**　An aggregate percentage mixes unrelated units and periods.

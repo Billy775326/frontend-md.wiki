@@ -125,6 +125,10 @@ Unsent
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep the handoff recipient beside the warm conversation preview. An external message must start from its own draft after cancelling an internal transfer.
+
+转交预览紧邻接收人，取消后内外草稿仍隔离。
+
 Keep the transcript beside a short handoff summary. Show recipient and included messages before transfer.
 
 **Trade-off · 取舍**　An instant transfer button may pass an incomplete conversation.

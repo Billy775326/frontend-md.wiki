@@ -131,6 +131,10 @@ Plan B minus plan A · USD
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Place the period control above all mint comparison groups. Split the results when an offer cannot be calculated over that term.
+
+周期统一控制比较组，不支持该期限的方案单列。
+
 Share one set of assumptions across options and expose the cost breakdown under each total.
 
 **Trade-off · 取舍**　Separate calculators can silently compare different periods.

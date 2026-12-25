@@ -125,6 +125,10 @@ Studio II · Adapter | Different connector
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep the device generation above accessory rows beneath the hero. Require a model number when generation alone cannot establish compatibility.
+
+先选代际再查配件，代际不足以判定时核对型号。
+
 Start from a device family and expose compatibility fields in a shared grid. Keep the selected accessory visible.
 
 **Trade-off · 取舍**　Photography alone cannot establish connector or generation support.

@@ -130,6 +130,10 @@ Collection 04 · $79
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Open sample products inside the light theme preview. Moving a trial onto a live shop requires a separately named publish action and target.
+
+浅色预览内试装，正式发布另核对目标店铺。
+
 Separate theme browsing from previewing the merchant's own inventory. Label the live theme and the draft throughout.
 
 **Trade-off · 取舍**　A gallery thumbnail cannot reveal how long item names will wrap.

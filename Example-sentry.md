@@ -135,6 +135,10 @@ Selected: Login
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Let the highlighted issue own its stack trace. When a group splits, require an event choice before attributing the trace to either group.
+
+堆栈跟随问题组，分组拆分后先确认事件归属。
+
 Use emphasis for the active error group. Keep affected users and event counts in separate columns with a sample stack below.
 
 **Trade-off · 取舍**　Ranking by raw event count alone can bury broad impact.

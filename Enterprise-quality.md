@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Separate corrective and preventive inputs from the linked review status. Saving a preventive plan leaves closure to the review process.
+
+纠正与预防分别录入，保存计划不代替评审关闭。
+
 - **Context · 目标与程序**　Show the linked procedure beside the goal. · 将关联程序放在目标旁便于核对。
 
 - **Action · 措施类型**　Distinguish the required choice from computed status. · 把必选类型与只读状态分组。

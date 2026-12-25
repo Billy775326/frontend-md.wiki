@@ -132,6 +132,10 @@ Everyday Plus | $500
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep the green application entry with its selected terms. Browsing another offer in the blue navigation must trigger a fresh terms check.
+
+申请紧跟所选条款，换产品后重新核对。
+
 Align conditions across options and place a single application step after selection.
 
 **Trade-off · 取舍**　Repeating the strongest action beside every condition interrupts comparison.

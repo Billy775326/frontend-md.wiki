@@ -139,6 +139,10 @@ Coverage · Recorded days
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Let the selected date identify the earthy summary and chart point. Missing measurements need a gap and reason even when neighboring days have values.
+
+日期联动摘要与图点，缺测处断开并说明。
+
 Link a short daily summary to its dated trend points. Show missing readings as gaps with an explanation.
 
 **Trade-off · 取舍**　A continuous line across missing days implies measurements that never happened.

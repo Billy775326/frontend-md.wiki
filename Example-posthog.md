@@ -123,6 +123,10 @@ Saved · 00:06
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Playback and time · 播放与时间定位](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/playhead.md)　Let an event in the warm side list seek the recording. If that interval is redacted, keep the event available and explain the gap.
+
+事件定位录屏，脱敏区间保留事件并解释缺口。
+
 Keep illustration outside the replay. Link timeline markers to an event list with precise times.
 
 **Trade-off · 取舍**　A separate event browser breaks playback context.

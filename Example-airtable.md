@@ -131,6 +131,10 @@ Story | Stage | Owner
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Let the colored view switcher change presentation around the same record. If a gallery filter excludes an edited row, explain where to find it in the grid.
+
+按记录切视图。被画廊过滤的行可回表格定位。
+
 Use colored view selectors above a quiet grid. Keep one selected record when switching to a gallery.
 
 **Trade-off · 取舍**　Separate record copies for each view make edits look inconsistent.

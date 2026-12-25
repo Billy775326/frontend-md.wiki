@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep revoke on the direct grant row and show the inherited route beneath it. To remove inherited access, review the parent assignment and affected members separately.
+
+直接授权可在行内撤回。继承权限须回到来源核对受影响成员。
+
 - **Role origins · 角色来源**　Show an origin label for each instance, even for matching names. · 同名角色逐行标出来源，避免去重后丢失继承关系。
 
 - **Selection rules · 选择限制**　Explain the disabled selection and warn that removing a direct assignment can leave effective access. · 在禁用选择处解释继承关系，移除直接授权前提醒可能仍有有效权限。

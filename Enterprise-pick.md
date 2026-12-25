@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Give reserved and moved units different labels at the transfer decision. Recount availability if another picker consumes stock before confirmation.
+
+调拨区分已预留与已移动，并发占用后先复核可用量。
+
 - **Transfer · 调拨方向**　Preserve both endpoints while scrolling. · 横向浏览时同时保留调拨起点与终点。
 
 - **Reserve · 预留与确认**　Explain why stock can be reserved before validating a movement. · 在预留旁说明与实际确认移动的区别。

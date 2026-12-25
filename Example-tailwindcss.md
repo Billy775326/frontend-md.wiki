@@ -132,6 +132,10 @@ One column · base
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Pair drag with a numeric width near the monospace rule list. At a breakpoint, distinguish the active rule from other matching classes.
+
+拖动和数值输入并存，边界处标明实际生效规则。
+
 Let users select a class and resize the specimen. Highlight the active breakpoint and corresponding rule together.
 
 **Trade-off · 取舍**　Static swatches cannot show when a class takes effect.

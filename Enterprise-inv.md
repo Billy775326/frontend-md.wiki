@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep both reference designators beside the quantity delta when filtering BOM differences. Equal counts alone cannot establish interchangeability.
+
+物料差异同时保留两侧位号，数量相等仍需工程确认。
+
 - **Criteria · 差异字段**　Distinguish consumption changes from reference-only edits. · 区分用量变化和纯位号变动。
 
 - **Matching · 重复零件**　Expose row references so reviewers can check the pairing. · 并排保留位号，让评审者核对重复行配对。

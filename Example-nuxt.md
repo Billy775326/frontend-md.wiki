@@ -129,6 +129,10 @@ module add image-tools legacy-charts
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Maintain one framework version above the dark module grid. If a module only supports a different major, explain that route beside its install command.
+
+框架版本控制整个目录，跨主版本安装就地说明。
+
 Expose version compatibility and maintenance status on each result. Put setup commands in the selected module panel.
 
 **Trade-off · 取舍**　A logo wall alone makes unsupported modules appear interchangeable.

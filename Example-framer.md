@@ -119,6 +119,10 @@ North journal
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Place the width input beside the board ruler, clear of the preview. Separate a fixed design width from fit-to-window scaling when the board overflows.
+
+宽度输入跟随标尺，画板溢出时分清设计宽度与显示比例。
+
 Put width handles outside the artboard and pair them with an editable pixel value. Keep the active section centered.
 
 **Trade-off · 取舍**　Device presets alone miss failures between standard widths.

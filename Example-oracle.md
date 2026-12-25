@@ -124,6 +124,10 @@ One quantity mismatch
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Align source values by purchase line across the warm panels. One invoice spanning several receipts needs a receipt breakdown before showing a variance.
+
+三单按采购行对齐，多次收货先展开构成再判差异。
+
 Align order, receipt and invoice values. Expand a mismatch in place with its source document.
 
 **Trade-off · 取舍**　Separate tabs force operators to memorize amounts.

@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep the current approval stage on the leave card when opening an attachment. Recheck reviewer eligibility if the stage advances while reading.
+
+展开附件保留审批阶段，期间流程推进须重核资格。
+
 - **Duration · 时段**　Keep morning and afternoon explicit on short requests. · 短假保留上下午标识。
 
 - **Evidence · 附件**　Return to the same card after preview. · 预览后回到原卡片，保留审核位置。

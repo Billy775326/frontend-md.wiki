@@ -123,6 +123,10 @@ Pinned · 00:16
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Playback and time · 播放与时间定位](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/playhead.md)　Anchor the comment action to the video time at draft creation. Seeking during composition only changes the anchor on explicit request.
+
+评论锚定起草时刻，拖动后需主动重定时间。
+
 Anchor comments to playback time. Pause when drafting and offer a link back to the exact frame.
 
 **Trade-off · 取舍**　A general discussion below the video forces people to describe positions manually.

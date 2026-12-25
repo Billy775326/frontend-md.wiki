@@ -127,6 +127,10 @@ Clip 04 · Studio tour
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Pair the amber panel highlight with a named keyboard selection. When animation is disabled, show the destination immediately and keep focus on the selector.
+
+琥珀选中态配文字，关闭动画时立即切换并保留焦点。
+
 Pair the illuminated section with a text label and visible focus. Offer direct links to categories without animation.
 
 **Trade-off · 取舍**　A hover-driven animated console makes category changes inaccessible on touch.

@@ -123,6 +123,10 @@ Remove saved story
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Return to an item · 原位返回](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/return.md)　Keep the compact feed item as the return anchor when the lead story changes. If it becomes the lead, follow the article ID across both placements.
+
+头条更新后按文章返回，原条目升为头条也能定位。
+
 Separate the lead story from a compact chronological stream with explicit times and read state.
 
 **Trade-off · 取舍**　Applying headline scale to every item erases editorial hierarchy.

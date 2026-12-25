@@ -122,6 +122,10 @@ Ready to send · 2 attachments
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Keep retry on the failed attachment chip above the floating composer. If files form a single signed package, validate and retry the package together.
+
+散件逐个重传，签名包按整体校验与重试。
+
 Keep file chips and individual upload progress attached to the prompt. Explain which pending file blocks sending.
 
 **Trade-off · 取舍**　Hiding uploads in the rail would separate them from the question they qualify.

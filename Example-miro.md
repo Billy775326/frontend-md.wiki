@@ -137,6 +137,10 @@ Move an idea without losing its votes.
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Keep votes remaining in the yellow session bar as the board pans. Duplicating an object should start a fresh vote count even when labels match.
+
+余票固定在会话栏，复制对象不继承票数。
+
 Pin a session strip with time and remaining votes. Put vote controls on eligible objects with keyboard alternatives.
 
 **Trade-off · 取舍**　A detached ballot of object names loses spatial meaning.

@@ -121,6 +121,10 @@ Report · Methods and data appendix
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Return to an item · 原位返回](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/return.md)　Return from the feature image to its archive year and active filters. A permanent citation needs a dated article link independent of that browsing state.
+
+浏览返回原年份与筛选，引用使用文章固定链接。
+
 Feature one release, then offer a dated index filtered by subject and content type. Keep the active year when returning from an article.
 
 **Trade-off · 取舍**　An image-only masonry layout makes chronological lookup slow.

@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Give the tree disclosure and department checkbox separate names. A collapsed branch keeps its selection in the submitted scope summary.
+
+展开与勾选各自命名，折叠分支仍计入提交范围。
+
 - **Role · 角色定位**　Keep the role code visible while editing a long tree. · 浏览长树时固定角色标识。
 
 - **Departments · 部门树**　Separate expansion from selection and announce selection changes. · 展开与全选拉开距离，播报选中变化。

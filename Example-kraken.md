@@ -129,6 +129,10 @@ $101 · Alert
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Put a readable threshold sentence beneath the purple direction selector. Recompute its wording after a unit change before enabling save.
+
+阈值方向写成完整语句，换单位后再核对。
+
 Group instrument, direction and threshold into a readable condition. Preview the alert sentence before saving.
 
 **Trade-off · 取舍**　An isolated numeric input leaves the comparison direction ambiguous.

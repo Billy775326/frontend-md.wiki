@@ -135,6 +135,10 @@ Latest output
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Let the stage index jump to an error line without enabling tail mode. After log rotation, identify the original build before offering newer output.
+
+跳错行时暂停跟随，日志轮换后先标明原构建。
+
 Use stage anchors in the contents list. Jump to the first error with neighboring lines and a stable line link.
 
 **Trade-off · 取舍**　A modal per log section makes adjacent context hard to compare.

@@ -128,6 +128,10 @@ Sector 2
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Playback and time · 播放与时间定位](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/playhead.md)　Let a sector on the dark track seek the replay. Without a matching lap timestamp, leave timing readable and disable that jump.
+
+赛段联动同圈视频，时间戳缺失时仅展示计时。
+
 Keep a track outline beside split times. Selecting a sector seeks the recording and marks the corresponding segment.
 
 **Trade-off · 取舍**　A looping highlight reel hides exact sector boundaries.

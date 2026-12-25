@@ -163,11 +163,19 @@ Hide plan
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Let the selected dark row own a single reading pane. At phone width open that plan in sequence and return to its row. For comparing totals, switch to a grid.
+
+详情归属选中行，窄屏逐条阅读并原位返回。跨行比总量改用表格。
+
 Keep the selected plan beside a compact task list.
 
 **Trade-off · 取舍**　A wide comparison grid would reduce the room for reading a plan. For side-by-side run comparisons, choose the table profile instead. A dark theme alone does not justify a split view.
 
 **Check in your project · 项目验收**　Move between two tasks without dismissing a layer. Filter the current task away and verify that the previous plan and its actions disappear. Repeat at narrow width and confirm focus returns.
+
+**Reference and proposed test · 参考依据与验证提案**　[Linear Inbox](https://linear.app/docs/inbox)　Inbox actions can target one selected notification. A monitoring plan adds a different decision. Finish a run in the background while the reviewer reads it. The human review marker must remain unchanged.
+
+后台执行结束时，人工审阅标记仍应保持原状。
 
 **Study prompt · 用户验证**　Ask someone to review support, inspect active work, then correct the prior decision. Record wrong-record actions, unintentional focus transfers and whether they can name the remaining task without reopening the queue.
 

@@ -130,6 +130,10 @@ Approved baseline · 45
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep the blue approval action under the target branch and reviewed revision. Invalidate pending approval when the head changes during review.
+
+批准绑定目标分支和修订，新提交到达后重新审核。
+
 Keep the target branch and revision above the diff. Place approval after review with unresolved comments in reach.
 
 **Trade-off · 取舍**　An approval button on every file suggests a misleading scope.

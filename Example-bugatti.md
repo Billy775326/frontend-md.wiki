@@ -120,6 +120,10 @@ Driver side · Front wheel
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Use the numbered detail index as a second way into the black stage. A different camera angle invalidates a hotspot unless it has a mapped counterpart.
+
+细节可按编号进入，切视角后只沿用有对应点的标记。
+
 Offer a small numbered detail index and full-resolution inspection with a return to the same view.
 
 **Trade-off · 取舍**　Permanent text overlays compete with surface finishes.

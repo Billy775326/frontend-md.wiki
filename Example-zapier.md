@@ -137,6 +137,10 @@ Change source field
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Keep mapping and sample output together in the warm step sequence. After an upstream edit, mark only dependent steps for another test.
+
+映射与样本同一步展示，上游变更只标记受影响的下游。
+
 Show a sample input, mapping and test result in the selected step. Mark dependent previews stale after upstream edits.
 
 **Trade-off · 取舍**　One run-all action makes side effects difficult to isolate.

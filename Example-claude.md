@@ -144,6 +144,10 @@ Includes pending suggestions. Your decisions are unchanged.
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Let a writer audition one change against the surrounding serif paragraph. Move to a revision history when overlapping edits make an individual undo ambiguous.
+
+段内试读、逐条撤销。多处修改重叠时改用版本对照。
+
 Keep prose in a single column and reveal a before-and-after view for a selected passage. Reserve coral for accepting the revision.
 
 **Trade-off · 取舍**　An accept button on every paragraph distracts from the argument.

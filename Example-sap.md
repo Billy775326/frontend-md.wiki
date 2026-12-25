@@ -126,6 +126,10 @@ Review request
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep the approval decision beside amount and exceptions. When authority is insufficient, replace approval with the eligible escalation route.
+
+金额和例外紧邻审批，越权时提供可用升级路径。
+
 Keep requester, amount and exceptions together. Enable the approval step only for an eligible reviewer.
 
 **Trade-off · 取舍**　Immediate approvals in the list skip the exception context.

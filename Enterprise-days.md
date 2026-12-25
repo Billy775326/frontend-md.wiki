@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Queue decisions · 队列处理](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/queue.md)　Put common actions beside the selected count. Narrowing a mixed batch to pending requests must reveal who leaves the selection before approval.
+
+批量工具栏只放共同动作，缩小范围时先说明被排除人员。
+
 - **Selection · 选集**　Keep the selected scope visible. · 持续显示选择范围。
 
 - **Common actions · 共同动作**　Show which conditions prevent approval. · 说明哪些条件阻止批量批准。

@@ -130,6 +130,10 @@ Production is unchanged
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep promotion outside the black-and-white preview link. Reconfirm the destination when the selected build changes before launch.
+
+预览独立于上线，切换构建后重新确认目标环境。
+
 Keep branch, commit and destination beside each preview link. Isolate promotion behind a target review.
 
 **Trade-off · 取舍**　Identical preview and promotion buttons invite mistakes between environments.

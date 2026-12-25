@@ -122,6 +122,10 @@ Return to 00:08
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Playback and time · 播放与时间定位](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/playhead.md)　Place voice choice beside the waveform so one sentence survives a voice change. Comparing timings across different scripts requires independent playheads.
+
+同句换音色沿用试读文本，不同台词分开定位。
+
 Keep the same sample sentence and timestamp when switching voices. Put play, pause and duration next to the waveform.
 
 **Trade-off · 取舍**　Simultaneous hover playback makes comparison unintelligible and excludes touch.

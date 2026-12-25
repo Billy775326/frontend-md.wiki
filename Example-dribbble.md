@@ -126,6 +126,10 @@ Arun · Identity portfolio
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Return to an item · 原位返回](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/return.md)　Keep save on the white shot tile when opening a creator profile. Switching collections should return to the shot only if it still belongs there.
+
+按作品回到画廊，换收藏夹后先核对归属。
+
 Put a save toggle beside each work and reveal creator details on inspection. Preserve gallery position.
 
 **Trade-off · 取舍**　Persistent contact forms per tile shrink the work being judged.

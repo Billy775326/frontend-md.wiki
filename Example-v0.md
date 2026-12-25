@@ -127,6 +127,10 @@ Restore v1
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Keep the last working preview beside the prompt. When a draft becomes collaborative, open the revision as a copy before offering a restore.
+
+生成失败仍能查看上版。多人改稿先还原到副本。
+
 Keep a preview beside the request. Give each generation its own revision and let a user restore one without losing later drafts.
 
 **Trade-off · 取舍**　Overwriting the preview on every submission removes the basis for comparison.

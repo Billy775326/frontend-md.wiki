@@ -127,6 +127,10 @@ Heading layer
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Attach comment pins to element coordinates within the color canvas. If the element is deleted, surface its thread in a detached list with the old name.
+
+批注跟随元素，元素被删后仍能按原名称查看讨论。
+
 Anchor numbered comments to the selected element. Synchronize a side thread with the canvas marker.
 
 **Trade-off · 取舍**　Absolute screen coordinates detach feedback when the viewport changes.

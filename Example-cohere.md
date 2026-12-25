@@ -127,6 +127,10 @@ Run A leads by 3 percentage points · 1,200 queries
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Let the green dataset heading own the metric selector. If query populations differ, replace the winner with coverage counts before the reader can switch indexes.
+
+指标归属数据集。样本不齐时先看覆盖量，取消排名。
+
 Use one band to identify the dataset, then align model scores underneath. Select two runs to inspect mismatched results.
 
 **Trade-off · 取舍**　Cards with independent scales can make small improvements look large.

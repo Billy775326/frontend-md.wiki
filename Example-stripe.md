@@ -130,6 +130,10 @@ evt_demo_412
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Scope the indigo retry to an endpoint and event ID. Unknown delivery needs reconciliation before a second send, even after bulk filtering.
+
+端点与事件共同限定重试，结果不明先核对投递记录。
+
 Group attempts under one event identifier. Show response status and endpoint beside a scoped retry control.
 
 **Trade-off · 取舍**　A retry at the event-list level can target the wrong destination.

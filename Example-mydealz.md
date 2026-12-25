@@ -128,6 +128,10 @@ Membership required
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Give expiry a separate line from the heat score. Renewed terms warrant a new offer link so comments on the old price remain intelligible.
+
+热度独立于有效期，新条款另开优惠入口。
+
 Keep merchant, conditions and expiry on the card. Separate community opinion from verified availability.
 
 **Trade-off · 取舍**　A vote count alone can make an expired offer look current.

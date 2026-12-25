@@ -124,6 +124,10 @@ Draft · Caption still pending
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Workspace navigation · 工作区导航](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/sidebar.md)　Keep the blocker list beside the white preview while navigating multiple faults. A single field error belongs at its input. Return to the next unresolved element after a fix.
+
+多处发布阻塞可用边栏逐项定位，单个字段错误留在原位。
+
 Keep the preview white and group outstanding issues in the surrounding frame. Link each issue to its exact element.
 
 **Trade-off · 取舍**　One unexplained disabled publish button hides the next useful action.

@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Place the date label in the source picker, keeping order delivery and receipt posting dates separate. Switch sources with the same date in both fields and ask which date filters the lines. Matching and posting require separate checks.
+
+取数面板区分订单交货日与收货过账日。用同一天切换来源，核对日期含义。匹配与过账另验。
+
 - **Invoice header · 发票抬头**　Keep both date labels visible when space is tight. · 窄屏也保留两种日期的完整标签，防止录反。
 
 - **Purchase order · 采购订单**　Explain the billing filter beside an empty list before suggesting a new invoice. · 列表为空时先列出开票进度和状态限制，允许返回调整交货日期。

@@ -135,6 +135,10 @@ Oat drink · Available
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Make the green summary own the store switch. On a store change, recheck unavailable modifiers before asking for a full drink review.
+
+从摘要换店，仅重新核对失效配料。
+
 Keep size, substitutions and selected store in a running order summary. Explain unavailable options after store changes.
 
 **Trade-off · 取舍**　A linear wizard hides the combined impact of several customizations.

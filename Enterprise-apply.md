@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Compare revised dates against the submitted leave request. Returning the end date to its original value removes that difference without restarting approval.
+
+复核修订只看相对原单的变化，日期改回去应消除差异。
+
 - **Request · 日期校验**　Keep the original interval visible during revision. · 修订时保留原时段供核对。
 
 - **Start · 发起选人**　Locate the node with an empty reviewer selection. · 缺审批人时定位到具体节点。

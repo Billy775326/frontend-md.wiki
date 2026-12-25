@@ -128,6 +128,10 @@ Add one coffee
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Let the receipt preview own delivery options beneath the serif shop name. Changing quantity invalidates the previous delivery preview.
+
+收据预览内选送达方式，改数量后更新待发内容。
+
 Keep quantity, adjustments and totals aligned. Offer print and digital delivery after preview.
 
 **Trade-off · 取舍**　A separate receipt wizard repeats information already present in checkout.

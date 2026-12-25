@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Constrain the phone date picker to the leave interval. If the interval shrinks, flag the old half day and require a valid replacement.
+
+手机端半天日期受请假区间约束，越界时让申请人重选。
+
 - **Date range · 起止日期**　Mark the automatic value and keep an explicit choice on further edits. · 标明自动填入的结束日，修改开始日后保留手选日期并就地指出冲突。
 
 - **Half day · 半天假**　Show the allowed interval next to the picker and return focus there if the range invalidates it. · 跨日时就近展示可选范围，区间收窄造成日期失效时把焦点送回日期控件。

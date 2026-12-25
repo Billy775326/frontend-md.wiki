@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/Billy775326/frontend-md/wiki"><strong>English</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Getting-Started-zh-CN"><strong>入门</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories"><strong>分类</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Gallery-Index"><strong>索引</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/UX-Questions"><strong>问题</strong></a></p>
 
-**frontend-md** 是一个前端设计案例库，收录 12 个分类、163 个案例。每组对照都从同一步操作出发，展示在 `DESIGN.md` 的基础上加入 `UX.md` 后，用户能看到什么、如何操作、怎样恢复。
+**frontend-md** 是面向 AI 辅助开发的前端设计与交互知识库，收录 12 个分类、163 个案例。每组对照都从同一步操作出发，展示在 `DESIGN.md` 的基础上加入 `UX.md` 后，用户能看到什么、如何操作、怎样恢复。
 
 **[企业应用与管理后台](https://github.com/Billy775326/frontend-md/wiki/Enterprise-zh-CN)**　按岗位、业务流程和设计语言选择方案。
 
@@ -49,7 +49,7 @@
 
 ## 参见
 
-[表格与详情布局](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [保存失败与恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [六个设计问题](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)
+[工作区导航](https://github.com/Billy775326/frontend-md/wiki/Workspace-navigation) · [表格与详情布局](https://github.com/Billy775326/frontend-md/wiki/UI-zh-CN) · [保存失败与恢复](https://github.com/Billy775326/frontend-md/wiki/UX-zh-CN) · [六个设计问题](https://github.com/Billy775326/frontend-md/blob/main/docs/FRONTEND.zh-CN.md)
 
 ## 参考资料
 

@@ -128,6 +128,10 @@ Tokyo | Next day · 07:30
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep the zone control beside the white slot grid. Recheck both calendar dates when a zone change moves the chosen instant past midnight.
+
+时区紧邻时段，跨日后复核双方日期。
+
 Keep date and time zone beside available slots. Confirm the full local date before booking.
 
 **Trade-off · 取舍**　A separate time-zone settings page hides the basis of the displayed times.

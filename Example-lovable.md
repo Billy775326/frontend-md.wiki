@@ -117,6 +117,10 @@ Your outline
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Treat a sample in the warm prompt area as a reversible preview. Ask before replacing an outline that the author has already edited.
+
+示例可撤回，覆盖手改提纲前先确认。
+
 Start with a short brief and optional examples. Let a person inspect a proposed outline before generating screens.
 
 **Trade-off · 取舍**　A mandatory configuration wizard demands decisions before the idea is clear.

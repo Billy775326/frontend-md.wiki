@@ -128,6 +128,10 @@ Hide argument help
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Reading in context · 连续阅读](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/reading.md)　Keep the copy target inside each monospace command example. Separate commands that require inspecting previous output before the next step.
+
+只复制可执行行，依赖上一步结果的命令分段确认。
+
 Align flags with descriptions. Expand examples under each command and copy only executable text.
 
 **Trade-off · 取舍**　Copying the whole transcript would include prompts and prior output.

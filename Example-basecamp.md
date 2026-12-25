@@ -129,6 +129,10 @@ Reply to May 1
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Bind the yellow answer entry to a dated question. A recurring prompt with identical wording needs a fresh draft each period.
+
+回答绑定提问日期，同文案跨期各自保留草稿。
+
 Group reports by question and date. Highlight unanswered items and offer a reply in context.
 
 **Trade-off · 取舍**　A scorecard turns narrative updates into unexplained completion counts.

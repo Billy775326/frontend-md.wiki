@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Temporary dialog · 临时弹窗](https://github.com/Billy775326/frontend-md/blob/main/patterns/overlays/dialog.md)　List affected assemblies inside the check-in prompt. Cancelling preserves checkout ownership, while skipping the note still requires a named check-in action.
+
+签入弹窗列出级联范围，取消保留签出，跳过说明仍须明确签入。
+
 - **Component state · 部件状态**　Pair the lock icon with the owner and lifecycle state. · 锁图标旁常显签出人与生命周期状态。
 
 - **Cascade check-in · 级联签入**　Separate skipping the note from cancelling the operation. A true cancel must issue no request. · 分开“跳过说明并签入”和“取消签入”，后者不应发出签入请求。

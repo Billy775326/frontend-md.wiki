@@ -128,6 +128,10 @@ Books · −••••
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Bind the colored account switcher to one balance and activity snapshot. Withhold the prior balance if the new account loads in stages.
+
+余额和流水同属所选账户，分段加载时移除旧余额。
+
 Pair each colored selector with a currency code and account label. Update history and balance as one view.
 
 **Trade-off · 取舍**　Color-only account navigation makes similar accounts hard to tell apart.

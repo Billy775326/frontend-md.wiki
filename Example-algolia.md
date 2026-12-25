@@ -128,6 +128,10 @@ No rank changes
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep the query above both ranking columns while tuning weights. A new query resets the reference ranking before any rank movement is shown.
+
+同一查询下调权，换查询先重设排名基线。
+
 Pin a query above paired rankings. Mark moved results with their old and new ranks.
 
 **Trade-off · 取舍**　Reordering a single list hides regressions outside the top result.

@@ -129,6 +129,10 @@ Timeline
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Put keyboard move controls on the gradient chapter in the outline. Detaching a child slide must be a separate operation from moving its parent.
+
+大纲内整章移动，拆出子页需独立操作。
+
 Provide an outline next to the slide preview. Move a section together with its child slides using keyboard controls.
 
 **Trade-off · 取舍**　Thumbnail-only dragging makes section boundaries hard to preserve.

@@ -132,6 +132,10 @@ Paint · Graphite
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Persistent summary · 常驻摘要](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/topbar.md)　Let the compact summary reopen a completed step without leaving the vehicle stage. At checkout, recheck any dependent options that changed price.
+
+摘要返回已选步骤，进入结算前复核受影响的价格。
+
 Anchor a compact summary beside the next step. Provide direct links back to earlier choices without restarting.
 
 **Trade-off · 取舍**　A single forward-only sequence makes late corrections expensive.

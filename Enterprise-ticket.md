@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Place recipient scope next to the shared reply and attachment. Any selection change invalidates the audience preview before sending.
+
+共享回复和附件旁核对接收人，勾选变化后重新预览。
+
 - **Draft · 回复草稿**　Flag a change in recipients before reusing a draft. · 重用草稿时提示接收范围是否变化。
 
 - **Upload · 逐单上传**　Identify any failed attachment by ticket before retrying. · 重试前按工单指出附件失败位置。

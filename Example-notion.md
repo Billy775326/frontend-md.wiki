@@ -126,6 +126,10 @@ Two top-level sections
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Show the destination parent beside a moving block. For a nested document, prevent choosing one of its descendants as the new parent.
+
+移动时预览目标父级，禁止把块移入自己的子树。
+
 Keep editing actions local to the focused block. Show indentation and a destination preview for moves.
 
 **Trade-off · 取舍**　An always-visible toolbar on every block breaks reading continuity.

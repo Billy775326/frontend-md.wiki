@@ -127,6 +127,10 @@ Start inquiry
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Carry the dark service trail into the inquiry form. Recheck regional eligibility when a visitor changes industry halfway through.
+
+咨询沿用服务路径，换行业后复核地区资格。
+
 Narrow by industry, service and region. Keep the chosen practice visible when opening an inquiry form.
 
 **Trade-off · 取舍**　A global inquiry form makes people repeat the context they already selected.

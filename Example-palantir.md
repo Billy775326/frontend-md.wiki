@@ -127,6 +127,10 @@ Close summary
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Link the anomaly heading to a timestamped event. A handoff across access boundaries must preserve the case ID without exposing restricted evidence.
+
+异常定位到事件，跨权限转交保留案件号并隐藏受限证据。
+
 Lead with a concise exception statement and link its evidence to a timeline. Show ownership before reassignment.
 
 **Trade-off · 取舍**　A dashboard of equal-sized counters gives no indication which evidence needs review.

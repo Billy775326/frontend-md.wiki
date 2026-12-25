@@ -126,6 +126,10 @@ Both editions available
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Keep platform choice above the edition contents across light and dark sections. Flag unavailable add-ons before carrying an edition to a new platform.
+
+平台切换后先说明不可用附加项，再沿用版本。
+
 Use one comparison chapter for platform, included content and upgrade conditions. Keep the chosen edition beside the next action.
 
 **Trade-off · 取舍**　Separate trailers for each edition cannot expose content differences efficiently.

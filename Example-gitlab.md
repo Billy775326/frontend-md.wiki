@@ -145,6 +145,10 @@ Build · Reused
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Place retry on the failed square stage and preview dependent jobs. Require a second decision when downstream jobs would deploy externally.
+
+阶段内重试先列依赖，触发外部部署需另行确认。
+
 Connect stages in order. Open the first failed job beside its dependencies and identify the retry scope.
 
 **Trade-off · 取舍**　A single pipeline retry obscures which successful stages would repeat.

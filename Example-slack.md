@@ -137,11 +137,19 @@ Preview only · Nothing posted
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Keep the reply field under its parent message with the purple channel cue in view. Sharing to the channel needs a fresh audience choice on each thread.
+
+回复框归属原消息，切讨论串时分别保存草稿并重新核对分享范围。
+
 Keep the parent message above the thread composer. Separate replying in the thread from explicitly sharing a reply to the channel.
 
 **Trade-off · 取舍**　A single unlabeled composer can send a private draft to a wider audience than intended.
 
 **Check in your project · 项目验收**　Switch between two threads with unsent drafts. Each draft returns under the correct parent and channel sharing stays off.
+
+**Reference and proposed test · 参考依据与验证提案**　[Slack threads](https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions)　Threads organize discussion around a parent message. Try two parents with identical opening words. After a switch, ask the writer to identify the intended audience without revealing the thread ID.
+
+用相同开头的两条消息测试。切换后不用编号提示，让撰写人指出接收范围。
 
 **Study prompt · 用户验证**　In group support chat keep draft and broadcast intent distinct. Ask who could read each message and count accidental audience switches.
 

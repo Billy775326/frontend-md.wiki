@@ -58,6 +58,10 @@ Clear the region and restore the original page size or select Reset. 清除区�
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Return to an item · 原位返回](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/return.md)　Keep chart filters above drill-down rows and reset the page when page size changes. Returning to the chart must restore its filter scope.
+
+下钻沿用图表筛选，改页容量回首页，退出保留图表范围。
+
 - **Chart context · 图表上下文**　Return focus to the originating chart after closing. · 关闭后焦点回到发起图表，保留其过滤状态。
 
 - **Pagination · 分页重算**　Announce the first-page return and retain filter tags through reload. · 播报已回到第一页，重载时保留过滤标签以便核对。

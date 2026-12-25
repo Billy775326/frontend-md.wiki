@@ -151,6 +151,10 @@ hits: 6
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Use the call ancestry to disambiguate repeated node names. When a trace forks, return to the selected invocation before traversing another branch.
+
+重复节点按调用链返回，切分支前定位原调用。
+
 Link graph nodes to timed steps. Selecting one step should reveal its input, output and parent span without replacing the trace.
 
 **Trade-off · 取舍**　A graph alone makes repeated calls to the same tool difficult to distinguish.

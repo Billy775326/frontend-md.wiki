@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/Billy775326/frontend-md/wiki/Home-zh-CN"><strong>中文</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Getting-Started"><strong>Start</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Gallery#user-content-categories"><strong>Gallery</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/Gallery-Index"><strong>Index</strong></a> · <a href="https://github.com/Billy775326/frontend-md/wiki/UX-Questions"><strong>UX</strong></a></p>
 
-**frontend-md** is a library of frontend design decisions. Its 163 examples across 12 categories compare the same task using a visual specification alone and with interaction guidance.
+**frontend-md** is a frontend design and interaction knowledge base for AI-assisted development. Its 163 examples across 12 categories compare the same task using a visual specification alone and with interaction guidance.
 
 **[Enterprise Applications & Administration](https://github.com/Billy775326/frontend-md/wiki/Enterprise)** Browse by role, workflow and design language.
 
@@ -49,7 +49,7 @@ Both views select pin 12. The second keeps the stay dates and price basis visibl
 
 ## See also
 
-[Table and detail layouts](https://github.com/Billy775326/frontend-md/wiki/UI) · [Failed saves and recovery](https://github.com/Billy775326/frontend-md/wiki/UX) · [Six design decisions](https://github.com/Billy775326/frontend-md/blob/main/FRONTEND.md)
+[Workspace navigation](https://github.com/Billy775326/frontend-md/wiki/Workspace-navigation) · [Table and detail layouts](https://github.com/Billy775326/frontend-md/wiki/UI) · [Failed saves and recovery](https://github.com/Billy775326/frontend-md/wiki/UX) · [Six design decisions](https://github.com/Billy775326/frontend-md/blob/main/FRONTEND.md)
 
 ## References
 

@@ -124,6 +124,10 @@ Review before applying
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep the complete change totals above the destruction filter. Changing workspaces invalidates that plan even if the resource names match.
+
+筛删除项仍保留全量统计，换工作区后旧计划失效。
+
 Show environment and affected resources above the plan. Use text and symbols for additions and removals.
 
 **Trade-off · 取舍**　Reusing product colors for severity creates ambiguous warnings.

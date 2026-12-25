@@ -118,6 +118,10 @@ Why do tides change twice a day?
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Give the blue composer one send action. Accept a composition candidate with Enter without submitting. A multiline code prompt should expose an explicit run shortcut.
+
+中文选词留在输入框，多行代码另设明确执行方式。
+
 Expose one editable prompt and a visible Send action. Keep a failed question in place with a retry explanation.
 
 **Trade-off · 取舍**　A launcher full of templates would displace the first input on a phone.

@@ -119,6 +119,10 @@ The length of daylight changes as winter approaches.
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Reading in context · 连续阅读](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/reading.md)　Keep source numbers beside each assertion across line wraps. If sources disagree, expose both excerpts under the claim before collapsing them.
+
+引文跟随主张换行，来源冲突时并列呈现分歧。
+
 Tie each claim to a numbered source. Open evidence alongside the passage or in a returnable sheet on phones.
 
 **Trade-off · 取舍**　A bibliography alone forces readers to reconstruct which source supports a claim.

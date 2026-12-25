@@ -120,6 +120,10 @@ Refresh scores
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Update the compact score in place under the event name. A rescheduled fixture needs explicit confirmation before carrying a selection to a new event ID.
+
+比分原位更新，改期换赛事号先确认选择。
+
 For a read-only score board, anchor the chosen match and pair live indicators with text and update time.
 
 **Trade-off · 取舍**　Automatic rail rotation moves a match away while someone is reading it.

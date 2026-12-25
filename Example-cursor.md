@@ -127,6 +127,10 @@ Reopen unit suggestion
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Offer apply inside the warm diff hunk. Couple related changes when accepting just one would leave an unresolved reference.
+
+按差异块采纳，相互依赖的修改需成组检查。
+
 Keep unchanged lines quiet. Let the reviewer accept a hunk in place and inspect the remaining diff.
 
 **Trade-off · 取舍**　A single full-file replacement hides unrelated edits.

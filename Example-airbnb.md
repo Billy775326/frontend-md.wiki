@@ -136,6 +136,10 @@ Sunrise loft · $320 total · $160 / night
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Return to an item · 原位返回](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/return.md)　Let the map pin and rounded listing share one return target. When dates change, refresh the stay total before restoring the price comparison.
+
+地图与卡片按房源返回，日期变化重算总价。
+
 Keep dates and guests visible above results. Link a saved card to its map marker and stay total.
 
 **Trade-off · 取舍**　A map-only picker hides comparable totals and keyboard navigation.

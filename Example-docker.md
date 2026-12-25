@@ -130,6 +130,10 @@ Full digest required before use.
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Let platform and tag own one dark copy block. A digest pinned to another architecture must disappear while its replacement resolves.
+
+架构或标签变化时先撤下旧摘要再换命令。
+
 Pair platform and tag selectors with a command preview containing the resolved digest.
 
 **Trade-off · 取舍**　A universal copy command hides architecture differences.

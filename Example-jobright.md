@@ -129,6 +129,10 @@ Design engineer | Accessible forms
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Queue decisions · 队列处理](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/queue.md)　Keep dismiss beside the match reasons in the mint group. A recruiter rejecting an applicant needs a recorded decision beyond this personal shortlist.
+
+个人列表可原位撤销忽略。正式拒绝候选人需另留记录。
+
 Group jobs by review state and show a short reason for each match. Place Save alongside the job and offer recovery after dismissal.
 
 **Trade-off · 取舍**　A score-only ranking hides a missing requirement behind a confident number.

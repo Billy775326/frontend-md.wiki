@@ -164,11 +164,19 @@ Illustrative study
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Reading in context · 连续阅读](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/reading.md)　Open a short source under its numbered sentence in the ivory column. For a methods appendix spanning several pages, offer a separate reading route with a return link to that finding.
+
+短引证随句展开。长附录单独阅读，返回时定位原论点。
+
 Let reviewers jump from a finding to its evidence in the same reading column. Return to the cited sentence.
 
 **Trade-off · 取舍**　A tile per finding would separate qualifications from claims.
 
 **Check in your project · 项目验收**　Follow the third citation and return by keyboard. The third claim remains in view.
+
+**Reference and proposed test · 参考依据与验证提案**　[Claude citations](https://platform.claude.com/docs/en/build-with-claude/citations)　Citations provide source references. The reading position is a local decision. Cite one passage twice, open it from the second sentence and verify the return point after increasing the text size.
+
+同段材料引用两次，从第二处进入，放大文字后仍应回到第二处。
 
 **Study prompt · 用户验证**　Give participants the mobile question without naming the link. Record the answer, whether they identify the desktop restriction, and which sentence receives focus after returning. An incorrect confident generalization is a failure even when navigation succeeds.
 

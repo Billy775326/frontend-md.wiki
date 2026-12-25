@@ -142,6 +142,10 @@ Same display and silver finish
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep view controls with the product image and capacity in the configuration group. A review can reopen either choice without committing a purchase.
+
+视角归属产品图，容量归属配置，复核不触发下单。
+
 Keep the current configuration in a concise bar. Align only changed specifications when comparing two variants.
 
 **Trade-off · 取舍**　Full-screen images for every option force repeated scrolling to verify choices.

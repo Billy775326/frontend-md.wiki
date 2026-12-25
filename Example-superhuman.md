@@ -119,6 +119,10 @@ Archive
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Queue decisions · 队列处理](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/queue.md)　Keep undo in the reading surface when archiving the final message. Changing mailbox should identify the original mailbox before restoring anything.
+
+末封归档后仍可撤销，跨邮箱时标明恢复位置。
+
 Keep the active message readable while offering keyboard archive and an immediate undo near the count.
 
 **Trade-off · 取舍**　Persistent action strips on every message interrupt scanning sender and subject.

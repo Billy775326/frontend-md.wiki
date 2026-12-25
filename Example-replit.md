@@ -127,6 +127,10 @@ Attempt 1 · Port 3001 busy
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Let the orange launch action progress from environment creation to first run. Rebuild only when the failing step actually invalidates the environment.
+
+首跑失败复用环境，仅在环境失效时重建。
+
 Let a template seed an editable project brief. Show setup progress separately from the first successful run.
 
 **Trade-off · 取舍**　Using the same completion badge for provisioning and execution hides runtime failures.

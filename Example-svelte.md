@@ -129,6 +129,10 @@ Recover my greeting
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Give each inline code lesson its own reset alongside the output. Shared imports require a list of affected exercises before reset.
+
+单题就地重置，共享依赖先列影响题目。
+
 Place each runnable example after the relevant paragraph. Keep reset local to that exercise.
 
 **Trade-off · 取舍**　A single reset for the lesson would erase unrelated experiments.

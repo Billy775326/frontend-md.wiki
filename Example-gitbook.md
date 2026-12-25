@@ -123,6 +123,10 @@ Return to topic
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Hold the version selector above the white chapter column. Missing chapters return to the closest named parent with a route back to the exact version.
+
+章节缺失回到最近父级，并保留返回原版本的入口。
+
 Keep the documentation version beside the page title. Link to the equivalent section when it exists.
 
 **Trade-off · 取舍**　Sending every version change to the home page loses the reader's task.

@@ -124,6 +124,10 @@ Studio supplies
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep sender and currency against the large amount at phone width. When two requests match, reveal the request ID before any decision.
+
+窄屏金额旁保留请求方和币种，同额同人再核对请求号。
+
 Keep requester identity, currency and purpose adjacent to the amount. Separate declining from continuing.
 
 **Trade-off · 取舍**　An oversize amount alone can hide a mistaken recipient.

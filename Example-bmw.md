@@ -127,6 +127,10 @@ Seats | 5 | 5
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep both model names above the pale specification grid as differences are filtered. A third vehicle needs a fresh check of column legibility.
+
+差异筛选保留双车表头，新增车型先验证列宽。
+
 Pin two trims over aligned features and switch to differences only. Preserve the chosen engine variant.
 
 **Trade-off · 取舍**　Alternating promotional pages require memorizing equipment lists.

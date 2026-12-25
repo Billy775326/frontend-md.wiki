@@ -119,6 +119,10 @@ Save failed · Preview unchanged
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Keep the status picker on the colored cell. A transition that triggers external work needs a consequence preview before saving the row.
+
+状态就地编辑，会触发外部任务时先预览后果。
+
 Put a labeled status picker directly in the status cell. Announce the result and restore the old value on rejection.
 
 **Trade-off · 取舍**　A full editor for each routine change slows sequential updates.

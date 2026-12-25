@@ -132,6 +132,10 @@ No changes · seed 41
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Let the output image own its parameter snapshot. Provide a separate path to copy current edits when a seed diverges from the rendered image.
+
+复现参数归属成图，当前改稿另行复制。
+
 Bind each preview to a frozen input snapshot. Offer a copyable invocation for that snapshot and mark subsequent edits as pending.
 
 **Trade-off · 取舍**　A live code block bound only to current controls can misrepresent an earlier result.

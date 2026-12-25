@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Anchor retry to the failed lead beside its corrected region. Check the last sync result before allowing a repeat after a timeout.
+
+线索行内修正地区并重试，超时先查上次同步结果。
+
 - **Source · 同步来源**　Keep the source and failure type visible after navigation. · 进入详情后保留来源和失败类型。
 
 - **Failure · 失败详情**　Show the reason first and restrict sensitive technical details. · 优先显示原因，限制敏感技术详情的展示。

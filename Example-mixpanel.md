@@ -142,6 +142,10 @@ Hide drop-offs
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Bind cohort and time window to the full funnel. If a step uses a different denominator, annotate that step before comparing conversion.
+
+人群和时间窗控制整条漏斗，异分母在步骤处说明。
+
 Put cohort controls over aligned funnel steps. Selecting a drop reveals its denominator and time window.
 
 **Trade-off · 取舍**　An isolated percentage card hides the population being counted.

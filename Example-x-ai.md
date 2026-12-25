@@ -128,6 +128,10 @@ String accepted
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Keep the version outline and migration notes in one reading order. Comparing two breaking changes warrants a side-by-side diff with both version names.
+
+切版本就近看迁移说明，跨版本核对改用双列差异。
+
 Use a version selector above a compact change summary. Put compatibility notes beside the affected feature and link to the prior version.
 
 **Trade-off · 取舍**　A separate promotional page per version obscures migration differences.

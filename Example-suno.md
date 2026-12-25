@@ -121,6 +121,10 @@ Night train · Instrumental
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Playback and time · 播放与时间定位](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/playhead.md)　Group audition controls by prompt and stop the prior take. If a shorter variant ends before the current offset, show the new start explicitly.
+
+按提示词分组试听，短版本超出时长需明确新起点。
+
 Group takes by prompt. Synchronize a single playback position across candidates and keep the chosen take labeled.
 
 **Trade-off · 取舍**　Independent auto-playing cards prevent meaningful listening comparisons.

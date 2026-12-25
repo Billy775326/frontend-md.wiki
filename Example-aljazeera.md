@@ -122,6 +122,10 @@ Platform opens to visitors
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Collect arrivals in the orange live strip while the reader is deep in an update. Corrections to that update should appear beside it immediately.
+
+新增消息在直播条排队，当前消息的勘误就地显示。
+
 Separate verified updates by timestamp. Offer a new-updates control above the current reading position.
 
 **Trade-off · 取舍**　Prepending live paragraphs automatically can displace the reader mid-sentence.

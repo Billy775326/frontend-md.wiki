@@ -139,6 +139,10 @@ Sign in to save · Free to explore
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Delay account choice until the visitor tries to keep the sample. A private conversation needs an identity check before its first message.
+
+公开试聊可延后登录。私人对话先确认身份。
+
 Give a sample exchange the foreground. Offer a clearly labeled sign-in step when a visitor chooses to keep a conversation.
 
 **Trade-off · 取舍**　A registration overlay on entry hides the tone people came to sample.

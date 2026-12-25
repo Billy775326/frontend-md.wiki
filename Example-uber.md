@@ -126,6 +126,10 @@ Gate A · West · Bus stop
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Canvas tools · 画布工具](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/canvas.md)　Let the address field select an entrance without dragging the map. If several doors share an address, request a named entrance before confirmation.
+
+地址可替代拖图，同址多门再核对入口。
+
 Keep the pickup label and address visible while the pin moves. Provide a searchable text alternative to dragging.
 
 **Trade-off · 取舍**　A pin alone cannot distinguish nearby entrances with the same street address.

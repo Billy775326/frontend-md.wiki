@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Preview the surviving opportunity and owning team together. Changing the assignee requires a fresh membership check before merging.
+
+合并前核对保留商机与团队，更换负责人后重新检查归属。
+
 - **Merge dialog · 候选对照**　Keep ownership visible while scrolling long candidate lists. · 滚动候选时保留归属栏，防止把某行负责人当成合并结果。
 
 - **Eligibility · 可选范围**　Explain exclusions before asking the reviewer to confirm. · 确认前说明排除原因，允许返回核对原选集。

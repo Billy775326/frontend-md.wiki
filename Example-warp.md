@@ -127,6 +127,10 @@ Current   ~/projects/shore
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Let a history block populate the warm terminal editor. A different working directory calls for a visible path check before execution.
+
+历史命令先回填，路径变化先核对工作目录。
+
 Keep command and output in a block. Copy a prior command into an editable prompt showing the current directory.
 
 **Trade-off · 取舍**　Executing immediately from history could affect a different directory.

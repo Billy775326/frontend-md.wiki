@@ -119,6 +119,10 @@ Retry hotel
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Retry boundary · 重试范围](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/retry.md)　Anchor attachment progress to the expense row. Before retrying a timed-out upload, check whether the receipt already exists for that expense.
+
+费用行内显示进度，超时重传前先查凭据是否已存在。
+
 Filter expenses missing evidence and attach a receipt to the selected charge. Show upload progress within that record.
 
 **Trade-off · 取舍**　A single undifferentiated upload area risks attaching files to the wrong expense.

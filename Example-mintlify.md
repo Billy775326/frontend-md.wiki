@@ -136,6 +136,10 @@ Example request · No network connection
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Switch code languages inside the parameter example. If a binding lacks an option, keep the entered value and identify the unsupported parameter.
+
+语言切换限于示例，不支持的参数保留输入并说明。
+
 Keep parameter definitions beside an editable example and response. Preserve inputs when changing code languages.
 
 **Trade-off · 取舍**　Opening a separate sandbox loses the documentation context.

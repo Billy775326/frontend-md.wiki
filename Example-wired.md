@@ -126,6 +126,10 @@ North +13 · West +4 weekly services
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Reading in context · 连续阅读](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/reading.md)　Open a figure from its magazine paragraph and return to that reference. When the same plate is cited twice, track the invoking link separately.
+
+放大插图后回到引用段，同图多引时按触发链接返回。
+
 Use a readable body column with section anchors. Place extended captions beside figures with a route back into the argument.
 
 **Trade-off · 取舍**　Repeated full-width promotion panels interrupt continuity.

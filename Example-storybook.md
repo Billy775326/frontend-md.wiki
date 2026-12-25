@@ -131,6 +131,10 @@ Ready for a PDF.
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Workspace navigation · 工作区导航](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/sidebar.md)　Scope the catalog toggle to the story tree. Hide the tree in isolated canvas mode while keeping the story and viewport in the share link.
+
+开关归属故事树。独立画布收起目录，链接仍保留变体与视口。
+
 Keep the story tree beside an isolated canvas. Encode the selected variant and viewport in its shareable link.
 
 **Trade-off · 取舍**　A gallery of static thumbnails cannot expose focus and error transitions.

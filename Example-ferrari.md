@@ -126,6 +126,10 @@ Monza · 1984 | Chassis notes and pit log
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Anchor seasons in the light record sections so video can be skipped. A race spanning classifications needs an event link beneath its season.
+
+按赛季直达浅色史料区，跨组别比赛提供独立赛事入口。
+
 Use a season index to enter a story. Keep race dates and linked vehicle notes beside each chapter.
 
 **Trade-off · 取舍**　A continuous video timeline prevents direct access to a particular season.

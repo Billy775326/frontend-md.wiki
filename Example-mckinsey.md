@@ -138,6 +138,10 @@ Illustrative sample · 100 teams
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Reading in context · 连续阅读](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/reading.md)　Anchor methodology to the numbered exhibit below the headline. After a period switch, keep the old source only if its coverage still matches.
+
+图表编号关联口径，切时期后核对来源范围。
+
 Pair each exhibit with a numbered reference, method and source. Offer an accessible data view within the article.
 
 **Trade-off · 取舍**　A standalone slide gallery divorces figures from their assumptions.

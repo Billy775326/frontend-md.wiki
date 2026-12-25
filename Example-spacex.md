@@ -123,6 +123,10 @@ June 14 · 22:00 Beijing · UTC+08
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Keep mission status and zone in a timeline independent of playback. A replay needs its recorded date alongside any live launch changes.
+
+任务时间线独立于视频，回放时间与实时变更分开。
+
 Give the current milestone a text timeline below the media. Pair countdowns with an absolute time and zone.
 
 **Trade-off · 取舍**　A video-only status page hides changes when playback is unavailable.

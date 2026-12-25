@@ -117,6 +117,10 @@ Remove date
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Let the red capture action accept a title alone. When date detection is wrong, remove only the interpretation and keep the original phrase.
+
+快速记录只需标题，取消日期识别保留原文。
+
 Focus the task name first. Offer date and project as optional chips, with a preview of interpreted dates.
 
 **Trade-off · 取舍**　A required multi-field form interrupts quick capture.

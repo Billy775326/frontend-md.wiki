@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Keep the inventory change at its own point on the purchase timeline. An executed order awaiting receipt still needs a separate stock event.
+
+执行与入库分列时间点，未收货时不能提前计入库存。
+
 - **Order identity · 订单定位**　Keep reference visible horizontally and add text for urgency. · 横向滚动时固定引用号，紧急度补文字。
 
 - **Ordering and receipt · 发出与接收**　Show both labels when comparing delivery windows. · 比较交货窗口时保留两种日期标签，避免只写开始和结束。

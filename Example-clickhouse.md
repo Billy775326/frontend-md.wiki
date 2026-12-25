@@ -131,6 +131,10 @@ q93 · 0.4 s
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Anchor details to the query ID in the yellow metric view. Aggregate rows need a drill-down to a single execution before exposing its text.
+
+按查询标识打开明细，汇总行先选单次执行。
+
 Highlight one selected metric. Align execution time, scanned rows and query ID for comparison.
 
 **Trade-off · 取舍**　Turning every metric yellow gives outliers no visual priority.

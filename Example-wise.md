@@ -134,6 +134,10 @@ Hide conversion
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Review before acting · 操作前复核](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/review.md)　Keep quote expiry between the two bold amounts. Preserve the entered side while a replacement rate changes the other side and fee.
+
+汇率过期保留原输入端，另端金额和费用重新复核。
+
 Show sending and receiving amounts together with labeled fees and expiry. Require review of changed terms.
 
 **Trade-off · 取舍**　A single large rate can obscure the net amount.

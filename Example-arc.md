@@ -124,6 +124,10 @@ Close steps
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Place migration directly on the dated milestone below the signed letter. An expired route should lead to current instructions with its old date intact.
+
+迁移入口紧邻生效时间，过期指引保留日期并转向现行说明。
+
 Place dated milestones in the reading path and a migration link beside the relevant deadline.
 
 **Trade-off · 取舍**　A feature carousel would obscure the effective date.

@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Temporary dialog · 临时弹窗](https://github.com/Billy775326/frontend-md/blob/main/patterns/overlays/dialog.md)　Keep the identity source beside the locked role. A removal dialog names the organization and restores the member row on cancellation.
+
+角色锁定处展示身份来源，移除确认标明组织，取消回成员行。
+
 - **Role picker · 角色选择**　Keep role scope visible during edits. · 修改时保留角色范围。
 
 - **Synchronization · 身份同步**　Explain the lock without hover. · 直接显示锁定原因。

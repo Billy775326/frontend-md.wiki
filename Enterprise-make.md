@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Link the production prompt back to components before continuing without them. A scheduling change alone cannot establish completed output.
+
+无组件提示可返回核对，改排程不代表完工。
+
 - **Plan · 排程**　Name the missing prerequisite for scheduling. · 排程不可用时提示缺少的前提。
 
 - **Produce · 生产确认**　Offer a way back to component review before proceeding. · 在确认前提供返回核对组件的入口。

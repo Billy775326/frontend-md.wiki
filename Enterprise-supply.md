@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Pair the quantity lock with its replenishment mode. Preserve the manual number during automatic calculation and revalidate it on return.
+
+补货数量锁定说明归属模式，切回手动后复核原值。
+
 - **Forecast · 预测风险**　Keep outstanding receipts visible before ordering. · 下单前就近展示未到货背景。
 
 - **Override · 手动覆盖**　Explain the active rule beside the locked quantity. · 锁定数量时标明当前补货规则。

@@ -130,6 +130,10 @@ Pending · 3 AUR · Settled amount unchanged
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Live updates · 实时变化](https://github.com/Billy775326/frontend-md/blob/main/patterns/feedback/live.md)　Update one pending asset receipt in place. A separate settlement identifier needs a linked history so duplicate-looking amounts stay distinguishable.
+
+同一凭据原位更新，独立结算号需关联历史。
+
 Group activity by asset with unit and timestamp attached to every amount. Open a read-only receipt from the reference.
 
 **Trade-off · 取舍**　Combining balances and pending changes into one number obscures status.

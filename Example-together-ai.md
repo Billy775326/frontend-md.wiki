@@ -134,6 +134,10 @@ Assumption · 600 requests per worker per hour
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Keep units beside both estimates in the light calculation area. A change of billing unit requires a new baseline before displaying savings.
+
+同单位保留估算基线，改计费单位后重新建立基线。
+
 Move workload assumptions and estimated throughput into the same light panel. Label units and preserve a baseline for comparison.
 
 **Trade-off · 取舍**　A prominent headline estimate without its assumptions can be mistaken for measured performance.

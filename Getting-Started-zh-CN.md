@@ -46,6 +46,8 @@
 
 在 [Cohere](https://github.com/Billy775326/frontend-md/wiki/Example-cohere) 中先点 **Compare recall**，再切到 **Support tickets**。这里只有一组实验数据，差值应消失。回到 **Product manuals**，差值恢复。试着解释为什么缺测不能记成零分。每套案例都有可以交给参与者的验证问题。
 
+[工作区导航](https://github.com/Billy775326/frontend-md/wiki/Workspace-navigation)演示收起侧栏时如何保留备注与筛选。套用其他案例前，先读案例设计评审中的**控件与适用边界**。
+
 <a name="project"></a>
 
 ## 接入自己的项目

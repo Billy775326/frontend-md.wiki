@@ -133,6 +133,10 @@ Select a nested field to inspect its type.
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Place copy on the selected tree node with its array index. For a query across all elements, offer a distinct wildcard path.
+
+节点复制保留下标，全数组查询另给通配路径。
+
 Show a collapsible field tree with type labels and a copyable path at the current node.
 
 **Trade-off · 取舍**　Flattening arrays into columns loses nesting and index context.

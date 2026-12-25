@@ -124,6 +124,10 @@ Loop · 04–10 · Simulated
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Playback and time · 播放与时间定位](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/playhead.md)　Anchor in and out controls below the dark frame. For subframe audio edits, change the time scale before allowing finer nudges.
+
+画面下按帧微调，音频精剪先切换时间尺度。
+
 Place in and out handles directly under the preview. Expose timecode fields for precise keyboard edits and a bounded playback loop.
 
 **Trade-off · 取舍**　Persistent tool cards over the image hide framing near the edges.

@@ -134,6 +134,10 @@ id: 117
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Expand one relation from a white model card. Self-relations need a breadcrumb back to the previous occurrence, even when labels repeat.
+
+每次展开一层关系，自引用按访问层级返回。
+
 Show a selected model with its immediate relations. Follow a relation to the matching field and retain a breadcrumb.
 
 **Trade-off · 取舍**　Rendering every relation at once obscures field names in a large schema.

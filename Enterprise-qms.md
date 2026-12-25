@@ -58,6 +58,10 @@ Undo after confirmation to revisit the input. Reset returns this case to its ini
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Scoped input · 输入归属](https://github.com/Billy775326/frontend-md/blob/main/patterns/forms/draft.md)　Locate the missing sample before applying limits. Keep the exact boundary visible with its unit when recording an inclusive result.
+
+先定位漏填样本，判定边界时同时显示单位和是否含端点。
+
 - **Inspection · 检验来源**　Keep the source beside the item before entering readings. · 开始录入时同时展示来源单据与物料，减少跨单误录。
 
 - **Decision scope · 判定层级**　Label the scope of each override and link the summary to the rejected rows. · 分别标出行级和整单人工覆盖，汇总可定位到拒绝行。

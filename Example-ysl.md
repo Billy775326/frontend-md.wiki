@@ -126,6 +126,10 @@ Look 08 saved · Espresso / 40
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Temporary dialog · 临时弹窗](https://github.com/Billy775326/frontend-md/blob/main/patterns/overlays/dialog.md)　Place temporary zoom controls in the image margin. If shoppers compare two fabrics repeatedly, keep both swatches visible outside zoom.
+
+临时放大用留白区，反复比面料时保留两个色样。
+
 Put zoom and material information outside the garment image. Retain the chosen size while examining alternate views.
 
 **Trade-off · 取舍**　Persistent overlays obscure stitching and texture.

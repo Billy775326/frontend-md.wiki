@@ -134,6 +134,10 @@ load("studio/atlas", revision="a19")
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Put copy beside the monospace owner, repository and revision. When the destination follows a moving branch, label that choice separately from the pinned reference.
+
+复制时带命名空间与修订号，跟随分支另选。
+
 Keep namespace, license, task and revision visible together. Pin the revision beside the copy action.
 
 **Trade-off · 取舍**　Logo-led cards obscure differences between similarly named forks.

@@ -129,6 +129,10 @@ B · Excluded | Local partners
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Switching views · 同级视图切换](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/tabs.md)　Keep card type and region above the warm benefit bands. If either invalidates the selected offer, show the exclusion beside its date.
+
+地区和卡种共同筛选，失效原因紧邻权益期限。
+
 Let readers narrow benefits by region and card type. Keep eligibility and expiry beside the benefit name.
 
 **Trade-off · 取舍**　A photo carousel hides exclusions on a separate screen.

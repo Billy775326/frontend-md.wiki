@@ -133,6 +133,10 @@ Arun | Milan → Rome | Milan
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Selection and detail · 选中与详情](https://github.com/Billy775326/frontend-md/blob/main/patterns/layout/inspector.md)　Keep the mapping selection facing the highlighted preview column. For a bulk rename, show all collisions before applying the first mapping.
+
+映射与目标列同步高亮，批改前先列重名冲突。
+
 Pair a field list with a live table preview. Highlight the column affected by a binding and display sample values.
 
 **Trade-off · 取舍**　A detached configuration wizard hides mapping mistakes until the end.

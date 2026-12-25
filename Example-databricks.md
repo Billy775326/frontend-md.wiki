@@ -128,6 +128,10 @@ Trace upstream
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Ancestry and paths · 层级与路径](https://github.com/Billy775326/frontend-md/blob/main/patterns/navigation/breadcrumb.md)　Make each monospace path segment a return point within the pinned dataset revision. Crossing into a different catalog requires a new permission check.
+
+路径逐层返回固定版本，跨目录重新校验权限。
+
 Keep the selected dataset in a fixed header and let people step through upstream jobs with a path back.
 
 **Trade-off · 取舍**　An expanded graph of all branches overwhelms a single investigation.

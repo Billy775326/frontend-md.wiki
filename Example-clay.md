@@ -123,6 +123,10 @@ Keep original city
 
 ## Review · 设计评审
 
+**Control choice and limits · 控件与适用边界**　[Aligned comparison · 对齐比较](https://github.com/Billy775326/frontend-md/blob/main/patterns/tables/comparison.md)　Attach accept to each source-value pair. When fields depend on each other, preview the combined address before committing any part.
+
+按字段采纳来源值，地址等关联字段整组核对。
+
 Give each provider a distinct source card. Show proposed additions beside original values before applying them.
 
 **Trade-off · 取舍**　Automatic overwrite makes conflicting sources impossible to inspect.
