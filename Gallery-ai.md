@@ -133,7 +133,7 @@ A curious visitor wants a local tea recommendation before deciding whether the c
 
 **UX.md**　`Ask Mika for a tip` → `Mika suggests`　·　Undo / 返回　`Hide follow-up`
 
-[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/workspace.js#L45)
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/character.js#L75)
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L1)
 

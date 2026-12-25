@@ -42,22 +42,24 @@ Both pages use the same fictional data. 两版均由本项目实现，使用同�
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Kyoto, Japan
+(character.ai)
+About Mika
+Close preview
 Mika
-Local guide · Kyoto
-What should we see before the crowds?
-Start at the river. The first bakery opens at six.
+Kyoto guide
+A walk through Kyoto
 Sign in to keep this chat
-Your sample is still here.
+Account sync is unavailable in this offline sample. You can keep a text copy on this device.
+Download chat
 Keep exploring
-Morning walks
-Local flavors
-Evening routes
+Guest chat
+Kyoto, Japan
+Fictional guide · Local replies
 ~~~
 
 </details>
 
-[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/character/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/workspace.js#L45)
+[DESIGN.md · 视觉规范](https://github.com/VoltAgent/awesome-design-md/blob/990a5dcc995de6690a4af28ad65c2cad0b2eb475/design-md/character/DESIGN.md) · [Image file · 仓库截图](https://github.com/Billy775326/frontend-md/blob/main/docs/gallery/character-design.png) · [Code · 示例代码](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/character.js#L75)
 
 **Visual reference · 视觉参考**　A pale zinc shell recedes behind a white sign-up card and one near-black pill.
 
@@ -73,19 +75,23 @@ Evening routes
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Kyoto, Japan
-Morning walks
-Local flavors
-Evening routes
+(character.ai)
+About Mika
+Close preview
 Mika
-Local guide · Kyoto
-What should we see before the crowds?
-Start at the river. The first bakery opens at six.
-Ask Mika for a tip
+Kyoto guide
+Trip notes
+A walk through Kyoto
 Sign in to keep this chat
-Your sample is still here.
+Account sync is unavailable in this offline sample. You can keep a text copy on this device.
+Morning walks · 2 messages
+Only this topic is included. Your draft stays in the chat.
+Meet me at the river just after sunrise. We can watch the boats go by, then follow the smell of fresh bread.
+Download chat
 Keep exploring
-Guest session · Closing this prompt keeps the conversation on this page.
+Guest chat · No account needed
+Kyoto, Japan
+Fictional guide · Local replies
 ~~~
 
 </details>
@@ -118,19 +124,27 @@ Reset before each trial. Keep the steps within a trial together. Open **About Mi
 <summary>Text version after the action · 查看操作结果（文字版）</summary>
 
 ~~~text
-Kyoto, Japan
+(character.ai)
+About Mika
+Keep conversation
+Mika
+Kyoto guide
+Trip notes
+A walk through Kyoto
 Morning walks
 Local flavors
 Evening routes
-Mika
-Local guide · Kyoto
+You
 What should we see before the crowds?
-Start at the river. The first bakery opens at six.
-Hide follow-up
+Mika
+Meet me at the river just after sunrise. We can watch the boats go by, then follow the smell of fresh bread.
 Mika suggests
-Follow the river before the shops open.
-Keep conversation
-Sign in to save · Free to explore
+Cross the little bridge first. The path on the far bank catches the morning sun.
+Hide follow-up
+Is there a quieter path?
+Guest chat · No account needed
+Kyoto, Japan
+Fictional guide · Local replies
 ~~~
 
 </details>
