@@ -212,24 +212,24 @@ Shorten the crossing sentence. Try a new ending for the paragraph, compare it wi
 
 </details>
 
-Compute a difference only across matched evaluation sets. On a dataset switch, retire the previous delta as soon as one run is missing. 仅在同一评测集上计算召回率差值。切到工单集时取消差值，缺测不能算零分。
+Check the query set before loading a run. Trace a lead in overall recall to the topic where that run misses more answers. 载入结果前先核对查询集。总分领先时，指出漏答更多的主题，让评测人员逐条核对示例排名。
 
 <details>
 <summary>Try both pages · 试一试　Support tickets</summary>
 
 A retrieval lead must decide whether a win on manuals warrants switching the support index.
 
-深绿分区标明数据集，表格按同一尺度对齐分数，切换数据集后清除失效对比。
+评测负责人能判断两次检索是否用了同一批问题，找到总分掩盖的漏答，并用排名和命中数解释是否适合切换客服索引。
 
 每轮开始前点 **Reset**，同一路径的步骤连续操作。打开 **Evaluation setup**，按 Esc 返回，核对操作结果是否保留。
 
-比较手册召回率，切到工单，解释为什么没有赢家，再切回核对分差。
+对比手册，切到客服工单核对缺测，再返回手册查看总分领先的方案在哪个主题落后。
 
-`Compare recall` → `Support tickets` → `Product manuals`
+`Compare recall` → `Support tickets` → `Product manuals` → `Inspect account access ↓`
 
 **UX.md**　`Compare recall` → `3 percentage points`　·　Undo / 返回　`Hide difference`
 
-[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/scenes/ai.js#L3)
+[Data · 示例数据](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/cohere.js#L135)
 
 [UX code · 交互实现](https://github.com/Billy775326/frontend-md/blob/main/examples/gallery/interactions/ai.js#L20)
 
